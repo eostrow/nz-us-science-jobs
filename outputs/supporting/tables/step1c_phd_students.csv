@@ -1,0 +1,52 @@
+country,year,group,measure,value,pct_since_base,intl_share
+United States,2017,Domestic,"doctoral students, SEH (fall headcount)",164585,0,39.160890860364105
+United States,2017,International,"doctoral students, SEH (fall headcount)",105940,0,39.160890860364105
+United States,2017,Total,"doctoral students, SEH (fall headcount)",270525,0,39.160890860364105
+New Zealand,2017,Domestic,"doctoral students, all fields (enrolled in year)",5125,0,48.07497467071935
+New Zealand,2017,International,"doctoral students, all fields (enrolled in year)",4745,0,48.07497467071935
+New Zealand,2017,Total,"doctoral students, all fields (enrolled in year)",9870,0,48.07497467071935
+United States,2018,Domestic,"doctoral students, SEH (fall headcount)",167291,1.644135249263301,39.62706065767821
+United States,2018,International,"doctoral students, SEH (fall headcount)",109805,3.6482914857466575,39.62706065767821
+United States,2018,Total,"doctoral students, SEH (fall headcount)",277096,2.428980685703719,39.62706065767821
+New Zealand,2018,Domestic,"doctoral students, all fields (enrolled in year)",5115,-0.19512195121951237,48.95104895104895
+New Zealand,2018,International,"doctoral students, all fields (enrolled in year)",4900,3.2665964172813533,48.95104895104895
+New Zealand,2018,Total,"doctoral students, all fields (enrolled in year)",10010,1.4184397163120588,48.95104895104895
+United States,2019,Domestic,"doctoral students, SEH (fall headcount)",169134,2.763921378011358,39.99978715026127
+United States,2019,International,"doctoral students, SEH (fall headcount)",112755,6.432886539550697,39.99978715026127
+United States,2019,Total,"doctoral students, SEH (fall headcount)",281889,4.200720820626569,39.99978715026127
+New Zealand,2019,Domestic,"doctoral students, all fields (enrolled in year)",5130,0.09756097560975618,49.557522123893804
+New Zealand,2019,International,"doctoral students, all fields (enrolled in year)",5040,6.217070600632235,49.557522123893804
+New Zealand,2019,Total,"doctoral students, all fields (enrolled in year)",10170,3.039513677811545,49.557522123893804
+United States,2020,Domestic,"doctoral students, SEH (fall headcount)",172746,4.958532065498078,39.03118216951665
+United States,2020,International,"doctoral students, SEH (fall headcount)",110589,4.388333018689816,39.03118216951665
+United States,2020,Total,"doctoral students, SEH (fall headcount)",283335,4.735237039090667,39.03118216951665
+New Zealand,2020,Domestic,"doctoral students, all fields (enrolled in year)",5080,-0.8780487804878057,48.89336016096579
+New Zealand,2020,International,"doctoral students, all fields (enrolled in year)",4860,2.4236037934667998,48.89336016096579
+New Zealand,2020,Total,"doctoral students, all fields (enrolled in year)",9940,0.7092198581560183,48.89336016096579
+United States,2021,Domestic,"doctoral students, SEH (fall headcount)",177942,8.115563386699876,39.38128315102046
+United States,2021,International,"doctoral students, SEH (fall headcount)",115601,9.119312818576564,39.38128315102046
+United States,2021,Total,"doctoral students, SEH (fall headcount)",293543,8.508640606228624,39.38128315102046
+New Zealand,2021,Domestic,"doctoral students, all fields (enrolled in year)",5445,6.243902439024396,46.22222222222222
+New Zealand,2021,International,"doctoral students, all fields (enrolled in year)",4680,-1.3698630136986356,46.22222222222222
+New Zealand,2021,Total,"doctoral students, all fields (enrolled in year)",10125,2.583586626139822,46.22222222222222
+United States,2022,Domestic,"doctoral students, SEH (fall headcount)",178294,8.32943463863658,40.01339061916474
+United States,2022,International,"doctoral students, SEH (fall headcount)",118929,12.260713611478202,40.01339061916474
+United States,2022,Total,"doctoral students, SEH (fall headcount)",297223,9.868958506607516,40.01339061916474
+New Zealand,2022,Domestic,"doctoral students, all fields (enrolled in year)",5575,8.780487804878057,43.49367088607595
+New Zealand,2022,International,"doctoral students, all fields (enrolled in year)",4295,-9.48366701791359,43.49367088607595
+New Zealand,2022,Total,"doctoral students, all fields (enrolled in year)",9875,0.050658561296867965,43.49367088607595
+United States,2023,Domestic,"doctoral students, SEH (fall headcount)",182199,10.70206883980922,40.696028044227596
+United States,2023,International,"doctoral students, SEH (fall headcount)",125030,18.019633754955635,40.696028044227596
+United States,2023,Total,"doctoral students, SEH (fall headcount)",307229,13.567692449865998,40.696028044227596
+New Zealand,2023,Domestic,"doctoral students, all fields (enrolled in year)",5550,8.292682926829276,44.3609022556391
+New Zealand,2023,International,"doctoral students, all fields (enrolled in year)",4425,-6.743940990516329,44.3609022556391
+New Zealand,2023,Total,"doctoral students, all fields (enrolled in year)",9975,1.0638297872340496,44.3609022556391
+United States,2024,Domestic,"doctoral students, SEH (fall headcount)",181294,10.152200990369709,41.9204992503556
+United States,2024,International,"doctoral students, SEH (fall headcount)",130854,23.5170851425335,41.9204992503556
+United States,2024,Total,"doctoral students, SEH (fall headcount)",312148,15.38600868681268,41.9204992503556
+New Zealand,2024,Domestic,"doctoral students, all fields (enrolled in year)",5435,6.048780487804883,45.866533864541836
+New Zealand,2024,International,"doctoral students, all fields (enrolled in year)",4605,-2.950474183350893,45.866533864541836
+New Zealand,2024,Total,"doctoral students, all fields (enrolled in year)",10040,1.7223910840932222,45.866533864541836
+New Zealand,2025,Domestic,"doctoral students, all fields (enrolled in year)",5190,1.2682926829268304,50.28735632183908
+New Zealand,2025,International,"doctoral students, all fields (enrolled in year)",5250,10.642781875658592,50.28735632183908
+New Zealand,2025,Total,"doctoral students, all fields (enrolled in year)",10440,5.775075987841949,50.28735632183908

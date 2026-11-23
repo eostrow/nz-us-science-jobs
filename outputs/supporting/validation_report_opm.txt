@@ -1,0 +1,8 @@
+Run: 2026-10-16 00:05:47 UTC
+OPM snapshots: before 2024-12, now 2026-08
+All federal civilian staff: 2,312,301 -> 2,024,832 (-12.4%)
+CHECK O1 (information): OPM FedScope Sep 2024 = 2,313,216 (Eos/AGU); our Dec 2024 = 2,312,301 (-0.04%)
+CHECK O2 (information): BLS CES federal excl. USPS Aug 2026 = 2,072.8k (seasonally adjusted, different scope)
+  NSF: 1719 -> 1119 (-34.9%)
+  NIH: 21445 -> 16428 (-23.4%)
+CAVEAT Interior Office of the Secretary: 3078 -> 11630 staff (consolidation of bureau support functions); compare USGS on STEM occupations

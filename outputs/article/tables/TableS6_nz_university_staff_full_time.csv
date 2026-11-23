@@ -1,0 +1,10 @@
+row_type,category,total,full_time,pct_full_time,pct_of_all,mean_fte_not_full_time
+category,Professors,1530,1140,74.5,4.9,0.5
+category,Associate professors,1305,1035,79.3,4.2,0.52
+category,Senior lecturers,2315,1720,74.3,7.5,0.48
+category,Lecturers,1265,740,58.5,4.1,0.5
+category,Other teaching staff (incl. tutors),4015,740,18.4,13,0.3
+subtotal,Subtotal: Academic staff,10430,5375,51.5,33.7,0.37
+category,Research staff,4100,1050,25.6,13.2,0.39
+category,General (non-academic) staff,16425,8140,49.6,53.1,0.44
+total,All university staff,30955,14565,47.1,100,0.41

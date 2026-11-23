@@ -1,0 +1,1729 @@
+rd_type,source,performer,prices,year,status,usd_millions,usd_ppp_m
+All R&D,All sources,All performers,current,1953,final,5160,NA
+All R&D,Federal,Total,current,1953,final,2783,NA
+All R&D,Nonfederal government,Total,current,1953,final,40,NA
+All R&D,Business,Total,current,1953,final,2247,NA
+All R&D,Higher education,Total,current,1953,final,37,NA
+All R&D,Nonprofit,Total,current,1953,final,55,NA
+All R&D,All sources,All performers,current,1954,final,5621,NA
+All R&D,Federal,Total,current,1954,final,3102,NA
+All R&D,Nonfederal government,Total,current,1954,final,45,NA
+All R&D,Business,Total,current,1954,final,2375,NA
+All R&D,Higher education,Total,current,1954,final,40,NA
+All R&D,Nonprofit,Total,current,1954,final,60,NA
+All R&D,All sources,All performers,current,1955,final,6185,NA
+All R&D,Federal,Total,current,1955,final,3507,NA
+All R&D,Nonfederal government,Total,current,1955,final,50,NA
+All R&D,Business,Total,current,1955,final,2522,NA
+All R&D,Higher education,Total,current,1955,final,42,NA
+All R&D,Nonprofit,Total,current,1955,final,64,NA
+All R&D,All sources,All performers,current,1956,final,8501,NA
+All R&D,Federal,Total,current,1956,final,4979,NA
+All R&D,Nonfederal government,Total,current,1956,final,57,NA
+All R&D,Business,Total,current,1956,final,3346,NA
+All R&D,Higher education,Total,current,1956,final,46,NA
+All R&D,Nonprofit,Total,current,1956,final,74,NA
+All R&D,All sources,All performers,current,1957,final,9908,NA
+All R&D,Federal,Total,current,1957,final,6233,NA
+All R&D,Nonfederal government,Total,current,1957,final,64,NA
+All R&D,Business,Total,current,1957,final,3470,NA
+All R&D,Higher education,Total,current,1957,final,51,NA
+All R&D,Nonprofit,Total,current,1957,final,91,NA
+All R&D,All sources,All performers,current,1958,final,10915,NA
+All R&D,Federal,Total,current,1958,final,6974,NA
+All R&D,Nonfederal government,Total,current,1958,final,72,NA
+All R&D,Business,Total,current,1958,final,3707,NA
+All R&D,Higher education,Total,current,1958,final,56,NA
+All R&D,Nonprofit,Total,current,1958,final,107,NA
+All R&D,All sources,All performers,current,1959,final,12490,NA
+All R&D,Federal,Total,current,1959,final,8167,NA
+All R&D,Nonfederal government,Total,current,1959,final,81,NA
+All R&D,Business,Total,current,1959,final,4065,NA
+All R&D,Higher education,Total,current,1959,final,61,NA
+All R&D,Nonprofit,Total,current,1959,final,117,NA
+All R&D,All sources,All performers,current,1960,final,13711,NA
+All R&D,Federal,Total,current,1960,final,8915,NA
+All R&D,Nonfederal government,Total,current,1960,final,90,NA
+All R&D,Business,Total,current,1960,final,4516,NA
+All R&D,Higher education,Total,current,1960,final,67,NA
+All R&D,Nonprofit,Total,current,1960,final,123,NA
+All R&D,All sources,All performers,current,1961,final,14564,NA
+All R&D,Federal,Total,current,1961,final,9484,NA
+All R&D,Nonfederal government,Total,current,1961,final,101,NA
+All R&D,Business,Total,current,1961,final,4757,NA
+All R&D,Higher education,Total,current,1961,final,75,NA
+All R&D,Nonprofit,Total,current,1961,final,148,NA
+All R&D,All sources,All performers,current,1962,final,15636,NA
+All R&D,Federal,Total,current,1962,final,10138,NA
+All R&D,Nonfederal government,Total,current,1962,final,112,NA
+All R&D,Business,Total,current,1962,final,5124,NA
+All R&D,Higher education,Total,current,1962,final,84,NA
+All R&D,Nonprofit,Total,current,1962,final,179,NA
+All R&D,All sources,All performers,current,1963,final,17519,NA
+All R&D,Federal,Total,current,1963,final,11646,NA
+All R&D,Nonfederal government,Total,current,1963,final,125,NA
+All R&D,Business,Total,current,1963,final,5456,NA
+All R&D,Higher education,Total,current,1963,final,96,NA
+All R&D,Nonprofit,Total,current,1963,final,197,NA
+All R&D,All sources,All performers,current,1964,final,19103,NA
+All R&D,Federal,Total,current,1964,final,12765,NA
+All R&D,Nonfederal government,Total,current,1964,final,138,NA
+All R&D,Business,Total,current,1964,final,5888,NA
+All R&D,Higher education,Total,current,1964,final,114,NA
+All R&D,Nonprofit,Total,current,1964,final,200,NA
+All R&D,All sources,All performers,current,1965,final,20253,NA
+All R&D,Federal,Total,current,1965,final,13194,NA
+All R&D,Nonfederal government,Total,current,1965,final,150,NA
+All R&D,Business,Total,current,1965,final,6549,NA
+All R&D,Higher education,Total,current,1965,final,136,NA
+All R&D,Nonprofit,Total,current,1965,final,225,NA
+All R&D,All sources,All performers,current,1966,final,22072,NA
+All R&D,Federal,Total,current,1966,final,14165,NA
+All R&D,Nonfederal government,Total,current,1966,final,160,NA
+All R&D,Business,Total,current,1966,final,7331,NA
+All R&D,Higher education,Total,current,1966,final,165,NA
+All R&D,Nonprofit,Total,current,1966,final,252,NA
+All R&D,All sources,All performers,current,1967,final,23347,NA
+All R&D,Federal,Total,current,1967,final,14564,NA
+All R&D,Nonfederal government,Total,current,1967,final,168,NA
+All R&D,Business,Total,current,1967,final,8146,NA
+All R&D,Higher education,Total,current,1967,final,200,NA
+All R&D,Nonprofit,Total,current,1967,final,271,NA
+All R&D,All sources,All performers,current,1968,final,24667,NA
+All R&D,Federal,Total,current,1968,final,14965,NA
+All R&D,Nonfederal government,Total,current,1968,final,185,NA
+All R&D,Business,Total,current,1968,final,9008,NA
+All R&D,Higher education,Total,current,1968,final,221,NA
+All R&D,Nonprofit,Total,current,1968,final,290,NA
+All R&D,All sources,All performers,current,1969,final,25996,NA
+All R&D,Federal,Total,current,1969,final,15228,NA
+All R&D,Nonfederal government,Total,current,1969,final,208,NA
+All R&D,Business,Total,current,1969,final,10011,NA
+All R&D,Higher education,Total,current,1969,final,233,NA
+All R&D,Nonprofit,Total,current,1969,final,316,NA
+All R&D,All sources,All performers,current,1970,final,26271,NA
+All R&D,Federal,Total,current,1970,final,14984,NA
+All R&D,Nonfederal government,Total,current,1970,final,237,NA
+All R&D,Business,Total,current,1970,final,10449,NA
+All R&D,Higher education,Total,current,1970,final,259,NA
+All R&D,Nonprofit,Total,current,1970,final,343,NA
+All R&D,All sources,All performers,current,1971,final,26952,NA
+All R&D,Federal,Total,current,1971,final,15210,NA
+All R&D,Nonfederal government,Total,current,1971,final,262,NA
+All R&D,Business,Total,current,1971,final,10824,NA
+All R&D,Higher education,Total,current,1971,final,290,NA
+All R&D,Nonprofit,Total,current,1971,final,366,NA
+All R&D,All sources,All performers,current,1972,final,28740,NA
+All R&D,Federal,Total,current,1972,final,16039,NA
+All R&D,Nonfederal government,Total,current,1972,final,282,NA
+All R&D,Business,Total,current,1972,final,11715,NA
+All R&D,Higher education,Total,current,1972,final,312,NA
+All R&D,Nonprofit,Total,current,1972,final,393,NA
+All R&D,All sources,All performers,current,1973,final,30952,NA
+All R&D,Federal,Total,current,1973,final,16587,NA
+All R&D,Nonfederal government,Total,current,1973,final,301,NA
+All R&D,Business,Total,current,1973,final,13299,NA
+All R&D,Higher education,Total,current,1973,final,344,NA
+All R&D,Nonprofit,Total,current,1973,final,421,NA
+All R&D,All sources,All performers,current,1974,final,33359,NA
+All R&D,Federal,Total,current,1974,final,17287,NA
+All R&D,Nonfederal government,Total,current,1974,final,320,NA
+All R&D,Business,Total,current,1974,final,14886,NA
+All R&D,Higher education,Total,current,1974,final,394,NA
+All R&D,Nonprofit,Total,current,1974,final,474,NA
+All R&D,All sources,All performers,current,1975,final,35671,NA
+All R&D,Federal,Total,current,1975,final,18533,NA
+All R&D,Nonfederal government,Total,current,1975,final,348,NA
+All R&D,Business,Total,current,1975,final,15824,NA
+All R&D,Higher education,Total,current,1975,final,432,NA
+All R&D,Nonprofit,Total,current,1975,final,534,NA
+All R&D,All sources,All performers,current,1976,final,39435,NA
+All R&D,Federal,Total,current,1976,final,20292,NA
+All R&D,Nonfederal government,Total,current,1976,final,369,NA
+All R&D,Business,Total,current,1976,final,17702,NA
+All R&D,Higher education,Total,current,1976,final,480,NA
+All R&D,Nonprofit,Total,current,1976,final,592,NA
+All R&D,All sources,All performers,current,1977,final,43338,NA
+All R&D,Federal,Total,current,1977,final,22071,NA
+All R&D,Nonfederal government,Total,current,1977,final,394,NA
+All R&D,Business,Total,current,1977,final,19642,NA
+All R&D,Higher education,Total,current,1977,final,569,NA
+All R&D,Nonprofit,Total,current,1977,final,662,NA
+All R&D,All sources,All performers,current,1978,final,48719,NA
+All R&D,Federal,Total,current,1978,final,24414,NA
+All R&D,Nonfederal government,Total,current,1978,final,443,NA
+All R&D,Business,Total,current,1978,final,22457,NA
+All R&D,Higher education,Total,current,1978,final,679,NA
+All R&D,Nonprofit,Total,current,1978,final,727,NA
+All R&D,All sources,All performers,current,1979,final,55379,NA
+All R&D,Federal,Total,current,1979,final,27225,NA
+All R&D,Nonfederal government,Total,current,1979,final,482,NA
+All R&D,Business,Total,current,1979,final,26097,NA
+All R&D,Higher education,Total,current,1979,final,785,NA
+All R&D,Nonprofit,Total,current,1979,final,791,NA
+All R&D,All sources,All performers,current,1980,final,63224,NA
+All R&D,Federal,Total,current,1980,final,29986,NA
+All R&D,Nonfederal government,Total,current,1980,final,519,NA
+All R&D,Business,Total,current,1980,final,30929,NA
+All R&D,Higher education,Total,current,1980,final,920,NA
+All R&D,Nonprofit,Total,current,1980,final,871,NA
+All R&D,All sources,All performers,current,1981,final,72292,NA
+All R&D,Federal,Total,current,1981,final,33739,NA
+All R&D,Nonfederal government,Total,current,1981,final,581,NA
+All R&D,Business,Total,current,1981,final,35948,NA
+All R&D,Higher education,Total,current,1981,final,1058,NA
+All R&D,Nonprofit,Total,current,1981,final,967,NA
+All R&D,All sources,All performers,current,1982,final,80748,NA
+All R&D,Federal,Total,current,1982,final,37133,NA
+All R&D,Nonfederal government,Total,current,1982,final,621,NA
+All R&D,Business,Total,current,1982,final,40692,NA
+All R&D,Higher education,Total,current,1982,final,1207,NA
+All R&D,Nonprofit,Total,current,1982,final,1095,NA
+All R&D,All sources,All performers,current,1983,final,89949,NA
+All R&D,Federal,Total,current,1983,final,41451,NA
+All R&D,Nonfederal government,Total,current,1983,final,658,NA
+All R&D,Business,Total,current,1983,final,45264,NA
+All R&D,Higher education,Total,current,1983,final,1357,NA
+All R&D,Nonprofit,Total,current,1983,final,1220,NA
+All R&D,All sources,All performers,current,1984,final,102244,NA
+All R&D,Federal,Total,current,1984,final,46470,NA
+All R&D,Nonfederal government,Total,current,1984,final,721,NA
+All R&D,Business,Total,current,1984,final,52187,NA
+All R&D,Higher education,Total,current,1984,final,1514,NA
+All R&D,Nonprofit,Total,current,1984,final,1351,NA
+All R&D,All sources,All performers,current,1985,final,114671,NA
+All R&D,Federal,Total,current,1985,final,52641,NA
+All R&D,Nonfederal government,Total,current,1985,final,834,NA
+All R&D,Business,Total,current,1985,final,57962,NA
+All R&D,Higher education,Total,current,1985,final,1743,NA
+All R&D,Nonprofit,Total,current,1985,final,1491,NA
+All R&D,All sources,All performers,current,1986,final,120249,NA
+All R&D,Federal,Total,current,1986,final,54622,NA
+All R&D,Nonfederal government,Total,current,1986,final,969,NA
+All R&D,Business,Total,current,1986,final,60991,NA
+All R&D,Higher education,Total,current,1986,final,2019,NA
+All R&D,Nonprofit,Total,current,1986,final,1647,NA
+All R&D,All sources,All performers,current,1987,final,126360,NA
+All R&D,Federal,Total,current,1987,final,58609,NA
+All R&D,Nonfederal government,Total,current,1987,final,1065,NA
+All R&D,Business,Total,current,1987,final,62576,NA
+All R&D,Higher education,Total,current,1987,final,2262,NA
+All R&D,Nonprofit,Total,current,1987,final,1849,NA
+All R&D,All sources,All performers,current,1988,final,133881,NA
+All R&D,Federal,Total,current,1988,final,60131,NA
+All R&D,Nonfederal government,Total,current,1988,final,1165,NA
+All R&D,Business,Total,current,1988,final,67977,NA
+All R&D,Higher education,Total,current,1988,final,2527,NA
+All R&D,Nonprofit,Total,current,1988,final,2081,NA
+All R&D,All sources,All performers,current,1989,final,141891,NA
+All R&D,Federal,Total,current,1989,final,60465,NA
+All R&D,Nonfederal government,Total,current,1989,final,1274,NA
+All R&D,Business,Total,current,1989,final,74966,NA
+All R&D,Higher education,Total,current,1989,final,2852,NA
+All R&D,Nonprofit,Total,current,1989,final,2333,NA
+All R&D,All sources,All performers,current,1990,final,151993,NA
+All R&D,Federal,Total,current,1990,final,61610,NA
+All R&D,Nonfederal government,Total,current,1990,final,1399,NA
+All R&D,Business,Total,current,1990,final,83208,NA
+All R&D,Higher education,Total,current,1990,final,3187,NA
+All R&D,Nonprofit,Total,current,1990,final,2589,NA
+All R&D,All sources,All performers,current,1991,final,160876,NA
+All R&D,Federal,Total,current,1991,final,60783,NA
+All R&D,Nonfederal government,Total,current,1991,final,1483,NA
+All R&D,Business,Total,current,1991,final,92300,NA
+All R&D,Higher education,Total,current,1991,final,3458,NA
+All R&D,Nonprofit,Total,current,1991,final,2852,NA
+All R&D,All sources,All performers,current,1992,final,165350,NA
+All R&D,Federal,Total,current,1992,final,60915,NA
+All R&D,Nonfederal government,Total,current,1992,final,1525,NA
+All R&D,Business,Total,current,1992,final,96229,NA
+All R&D,Higher education,Total,current,1992,final,3569,NA
+All R&D,Nonprofit,Total,current,1992,final,3113,NA
+All R&D,All sources,All performers,current,1993,final,165730,NA
+All R&D,Federal,Total,current,1993,final,60528,NA
+All R&D,Nonfederal government,Total,current,1993,final,1557,NA
+All R&D,Business,Total,current,1993,final,96549,NA
+All R&D,Higher education,Total,current,1993,final,3709,NA
+All R&D,Nonprofit,Total,current,1993,final,3388,NA
+All R&D,All sources,All performers,current,1994,final,169207,NA
+All R&D,Federal,Total,current,1994,final,60777,NA
+All R&D,Nonfederal government,Total,current,1994,final,1623,NA
+All R&D,Business,Total,current,1994,final,99204,NA
+All R&D,Higher education,Total,current,1994,final,3938,NA
+All R&D,Nonprofit,Total,current,1994,final,3665,NA
+All R&D,All sources,All performers,current,1995,final,183625,NA
+All R&D,Federal,Total,current,1995,final,62969,NA
+All R&D,Nonfederal government,Total,current,1995,final,1751,NA
+All R&D,Business,Total,current,1995,final,110871,NA
+All R&D,Higher education,Total,current,1995,final,4110,NA
+All R&D,Nonprofit,Total,current,1995,final,3925,NA
+All R&D,All sources,All performers,current,1996,final,197346,NA
+All R&D,Federal,Total,current,1996,final,63394,NA
+All R&D,Nonfederal government,Total,current,1996,final,1861,NA
+All R&D,Business,Total,current,1996,final,123417,NA
+All R&D,Higher education,Total,current,1996,final,4436,NA
+All R&D,Nonprofit,Total,current,1996,final,4239,NA
+All R&D,All sources,All performers,current,1997,final,211894,NA
+All R&D,Federal,Total,current,1997,final,64362,NA
+All R&D,Nonfederal government,Total,current,1997,final,1902,NA
+All R&D,Business,Total,current,1997,final,136208,NA
+All R&D,Higher education,Total,current,1997,final,4852,NA
+All R&D,Nonprofit,Total,current,1997,final,4571,NA
+All R&D,All sources,All performers,current,1998,final,225759,NA
+All R&D,Federal,Total,current,1998,final,65908,NA
+All R&D,Nonfederal government,Total,current,1998,final,1920,NA
+All R&D,Business,Total,current,1998,final,147774,NA
+All R&D,Higher education,Total,current,1998,final,5193,NA
+All R&D,Nonprofit,Total,current,1998,final,4963,NA
+All R&D,All sources,All performers,current,1999,final,244451,NA
+All R&D,Federal,Total,current,1999,final,66817,NA
+All R&D,Nonfederal government,Total,current,1999,final,2036,NA
+All R&D,Business,Total,current,1999,final,164545,NA
+All R&D,Higher education,Total,current,1999,final,5654,NA
+All R&D,Nonprofit,Total,current,1999,final,5399,NA
+All R&D,All sources,All performers,current,2000,final,267950,NA
+All R&D,Federal,Total,current,2000,final,67238,NA
+All R&D,Nonfederal government,Total,current,2000,final,2182,NA
+All R&D,Business,Total,current,2000,final,185975,NA
+All R&D,Higher education,Total,current,2000,final,6270,NA
+All R&D,Nonprofit,Total,current,2000,final,6285,NA
+All R&D,All sources,All performers,current,2001,final,278539,NA
+All R&D,Federal,Total,current,2001,final,73793,NA
+All R&D,Nonfederal government,Total,current,2001,final,2341,NA
+All R&D,Business,Total,current,2001,final,188408,NA
+All R&D,Higher education,Total,current,2001,final,6874,NA
+All R&D,Nonprofit,Total,current,2001,final,7122,NA
+All R&D,All sources,All performers,current,2002,final,277911,NA
+All R&D,Federal,Total,current,2002,final,78873,NA
+All R&D,Nonfederal government,Total,current,2002,final,2553,NA
+All R&D,Business,Total,current,2002,final,180704,NA
+All R&D,Higher education,Total,current,2002,final,7673,NA
+All R&D,Nonprofit,Total,current,2002,final,8109,NA
+All R&D,All sources,All performers,current,2003,final,291365,NA
+All R&D,Federal,Total,current,2003,final,85133,NA
+All R&D,Nonfederal government,Total,current,2003,final,2788,NA
+All R&D,Business,Total,current,2003,final,186171,NA
+All R&D,Higher education,Total,current,2003,final,8286,NA
+All R&D,Nonprofit,Total,current,2003,final,8988,NA
+All R&D,All sources,All performers,current,2004,final,302731,NA
+All R&D,Federal,Total,current,2004,final,90795,NA
+All R&D,Nonfederal government,Total,current,2004,final,2926,NA
+All R&D,Business,Total,current,2004,final,191346,NA
+All R&D,Higher education,Total,current,2004,final,8637,NA
+All R&D,Nonprofit,Total,current,2004,final,9028,NA
+All R&D,All sources,All performers,current,2005,final,325288,NA
+All R&D,Federal,Total,current,2005,final,95413,NA
+All R&D,Nonfederal government,Total,current,2005,final,2977,NA
+All R&D,Business,Total,current,2005,final,207775,NA
+All R&D,Higher education,Total,current,2005,final,9353,NA
+All R&D,Nonprofit,Total,current,2005,final,9771,NA
+All R&D,All sources,All performers,current,2006,final,350908,NA
+All R&D,Federal,Total,current,2006,final,99938,NA
+All R&D,Nonfederal government,Total,current,2006,final,3293,NA
+All R&D,Business,Total,current,2006,final,227182,NA
+All R&D,Higher education,Total,current,2006,final,10176,NA
+All R&D,Nonprofit,Total,current,2006,final,10320,NA
+All R&D,All sources,All performers,current,2007,final,377890,NA
+All R&D,Federal,Total,current,2007,final,105128,NA
+All R&D,Nonfederal government,Total,current,2007,final,3594,NA
+All R&D,Business,Total,current,2007,final,246815,NA
+All R&D,Higher education,Total,current,2007,final,10933,NA
+All R&D,Nonprofit,Total,current,2007,final,11420,NA
+All R&D,All sources,All performers,current,2008,final,404777,NA
+All R&D,Federal,Total,current,2008,final,117615,NA
+All R&D,Nonfederal government,Total,current,2008,final,4221,NA
+All R&D,Business,Total,current,2008,final,258020,NA
+All R&D,Higher education,Total,current,2008,final,11738,NA
+All R&D,Nonprofit,Total,current,2008,final,13184,NA
+All R&D,All sources,All performers,current,2009,final,402932,NA
+All R&D,Federal,Total,current,2009,final,125765,NA
+All R&D,Nonfederal government,Total,current,2009,final,4296,NA
+All R&D,Business,Total,current,2009,final,246610,NA
+All R&D,Higher education,Total,current,2009,final,12056,NA
+All R&D,Nonprofit,Total,current,2009,final,14206,NA
+All R&D,All sources,All performers,current,2010,final,406602,478029.23768565705
+All R&D,Federal,Total,current,2010,final,126617,148859.64158573947
+All R&D,Nonfederal government,Total,current,2010,final,4304,5060.0780099435515
+All R&D,Business,Total,current,2010,final,248127,291715.1432094014
+All R&D,Higher education,Total,current,2010,final,12261,14414.87371745304
+All R&D,Nonprofit,Total,current,2010,final,15294,17980.676831802204
+All R&D,All sources,All performers,current,2011,final,426212,490955.15865668334
+All R&D,Federal,Total,current,2011,final,127014,146307.89025560045
+All R&D,Nonfederal government,Total,current,2011,final,4387,5053.401314432418
+All R&D,Business,Total,current,2011,final,266426,306897.0819692207
+All R&D,Higher education,Total,current,2011,final,13103,15093.393531572367
+All R&D,Nonprofit,Total,current,2011,final,15282,17603.391585857353
+All R&D,All sources,All performers,current,2012,final,433701,490448.79910558084
+All R&D,Federal,Total,current,2012,final,123837,140040.50701943922
+All R&D,Nonfederal government,Total,current,2012,final,4157,4700.924503014518
+All R&D,Business,Total,current,2012,final,275727,311804.62122749194
+All R&D,Higher education,Total,current,2012,final,14283,16151.865450218032
+All R&D,Nonprofit,Total,current,2012,final,15697,17750.8809054171
+All R&D,All sources,All performers,current,2013,final,454235,505073.82733078813
+All R&D,Federal,Total,current,2013,final,120132,133577.3972170842
+All R&D,Nonfederal government,Total,current,2013,final,4243,4717.884463690675
+All R&D,Business,Total,current,2013,final,297188,330449.83454991854
+All R&D,Higher education,Total,current,2013,final,15342,17059.105218463905
+All R&D,Nonprofit,Total,current,2013,final,17330,19269.60588163078
+All R&D,All sources,All performers,current,2014,final,475936,520144.70977165946
+All R&D,Federal,Total,current,2014,final,118367,129361.86559020964
+All R&D,Nonfederal government,Total,current,2014,final,4214,4605.429736304404
+All R&D,Business,Total,current,2014,final,318410,347986.44573722954
+All R&D,Higher education,Total,current,2014,final,16177,17679.64804086292
+All R&D,Nonprofit,Total,current,2014,final,18768,20511.320667052933
+All R&D,All sources,All performers,current,2015,final,494470,535431.2631905255
+All R&D,Federal,Total,current,2015,final,119532,129433.8781962301
+All R&D,Nonfederal government,Total,current,2015,final,4277,4631.301216789447
+All R&D,Business,Total,current,2015,final,333243,360848.42445325357
+All R&D,Higher education,Total,current,2015,final,17261,18690.879191723787
+All R&D,Nonprofit,Total,current,2015,final,20157,21826.780132528613
+All R&D,All sources,All performers,current,2016,final,521689,559587.1673773295
+All R&D,Federal,Total,current,2016,final,118174,126758.76608026723
+All R&D,Nonfederal government,Total,current,2016,final,4995,5357.862444961962
+All R&D,Business,Total,current,2016,final,360291,386464.3880195776
+All R&D,Higher education,Total,current,2016,final,18877,20248.322196906298
+All R&D,Nonprofit,Total,current,2016,final,19351,20756.755990482266
+All R&D,All sources,All performers,current,2017,final,553531,583296.6385477267
+All R&D,Federal,Total,current,2017,final,122436,129019.88730031282
+All R&D,Nonfederal government,Total,current,2017,final,5075,5347.903623518308
+All R&D,Business,Total,current,2017,final,386533,407318.4692235275
+All R&D,Higher education,Total,current,2017,final,19968,21041.7614885544
+All R&D,Nonprofit,Total,current,2017,final,19519,20568.61691181357
+All R&D,All sources,All performers,current,2018,final,603844,622064.3634928757
+All R&D,Federal,Total,current,2018,final,131017,134970.3014549223
+All R&D,Nonfederal government,Total,current,2018,final,5250,5408.413279485426
+All R&D,Business,Total,current,2018,final,426472,439340.3482149921
+All R&D,Higher education,Total,current,2018,final,21064,21699.584251253527
+All R&D,Nonprofit,Total,current,2018,final,20042,20646.746466180364
+All R&D,All sources,All performers,current,2019,final,665269,674215.1104080868
+All R&D,Federal,Total,current,2019,final,135646,137470.08032302023
+All R&D,Nonfederal government,Total,current,2019,final,5471,5544.570495608006
+All R&D,Business,Total,current,2019,final,482199,488683.3025793612
+All R&D,Higher education,Total,current,2019,final,21942,22237.06192919592
+All R&D,Nonprofit,Total,current,2019,final,20011,20280.095080901447
+All R&D,All sources,All performers,current,2020,final,716484,716484
+All R&D,Federal,Total,current,2020,final,147988,147988
+All R&D,Nonfederal government,Total,current,2020,final,5673,5673
+All R&D,Business,Total,current,2020,final,520324,520324
+All R&D,Higher education,Total,current,2020,final,22644,22644
+All R&D,Nonprofit,Total,current,2020,final,19855,19855
+All R&D,All sources,All performers,current,2021,final,788728,754309.0817708657
+All R&D,Federal,Total,current,2021,final,147260,140833.79236134343
+All R&D,Nonfederal government,Total,current,2021,final,5733,5482.820396628968
+All R&D,Business,Total,current,2021,final,590946,565157.9944368222
+All R&D,Higher education,Total,current,2021,final,23873,22831.217744413632
+All R&D,Nonprofit,Total,current,2021,final,20916,20003.256831657334
+All R&D,All sources,All performers,current,2022,final,891877,796318.6269972121
+All R&D,Federal,Total,current,2022,final,164505,146879.44159808624
+All R&D,Nonfederal government,Total,current,2022,final,6011,5366.963456710108
+All R&D,Business,Total,current,2022,final,673126,601005.2643090083
+All R&D,Higher education,Total,current,2022,final,26611,23759.81775852815
+All R&D,Nonprofit,Total,current,2022,final,21624,19307.139874879285
+All R&D,All sources,All performers,current,2023,preliminary,937235,806957.6736379623
+All R&D,Federal,Total,current,2023,preliminary,173369,149270.40168254482
+All R&D,Nonfederal government,Total,current,2023,preliminary,6710,5777.298105715991
+All R&D,Business,Total,current,2023,preliminary,703858,606020.4903268325
+All R&D,Higher education,Total,current,2023,preliminary,29532,25426.9996509694
+All R&D,Nonprofit,Total,current,2023,preliminary,23766,20462.483871899592
+All R&D,All sources,All performers,current,2024,estimate,993432,834624.7238041108
+All R&D,Federal,Total,current,2024,estimate,185877,156163.21981427688
+All R&D,Nonfederal government,Total,current,2024,estimate,7258,6097.756308806477
+All R&D,Business,Total,current,2024,estimate,743018,624241.2092941266
+All R&D,Higher education,Total,current,2024,estimate,31831,26742.584880906445
+All R&D,Nonprofit,Total,current,2024,estimate,25447,21379.11336321279
+Basic research,All sources,All performers,current,1953,final,460,NA
+Basic research,Federal,Total,current,1953,final,265,NA
+Basic research,Nonfederal government,Total,current,1953,final,7,NA
+Basic research,Business,Total,current,1953,final,154,NA
+Basic research,Higher education,Total,current,1953,final,6,NA
+Basic research,Nonprofit,Total,current,1953,final,28,NA
+Basic research,All sources,All performers,current,1954,final,509,NA
+Basic research,Federal,Total,current,1954,final,291,NA
+Basic research,Nonfederal government,Total,current,1954,final,10,NA
+Basic research,Business,Total,current,1954,final,169,NA
+Basic research,Higher education,Total,current,1954,final,8,NA
+Basic research,Nonprofit,Total,current,1954,final,31,NA
+Basic research,All sources,All performers,current,1955,final,570,NA
+Basic research,Federal,Total,current,1955,final,318,NA
+Basic research,Nonfederal government,Total,current,1955,final,14,NA
+Basic research,Business,Total,current,1955,final,192,NA
+Basic research,Higher education,Total,current,1955,final,12,NA
+Basic research,Nonprofit,Total,current,1955,final,35,NA
+Basic research,All sources,All performers,current,1956,final,718,NA
+Basic research,Federal,Total,current,1956,final,392,NA
+Basic research,Nonfederal government,Total,current,1956,final,19,NA
+Basic research,Business,Total,current,1956,final,251,NA
+Basic research,Higher education,Total,current,1956,final,15,NA
+Basic research,Nonprofit,Total,current,1956,final,41,NA
+Basic research,All sources,All performers,current,1957,final,813,NA
+Basic research,Federal,Total,current,1957,final,451,NA
+Basic research,Nonfederal government,Total,current,1957,final,25,NA
+Basic research,Business,Total,current,1957,final,268,NA
+Basic research,Higher education,Total,current,1957,final,20,NA
+Basic research,Nonprofit,Total,current,1957,final,50,NA
+Basic research,All sources,All performers,current,1958,final,943,NA
+Basic research,Federal,Total,current,1958,final,537,NA
+Basic research,Nonfederal government,Total,current,1958,final,31,NA
+Basic research,Business,Total,current,1958,final,292,NA
+Basic research,Higher education,Total,current,1958,final,24,NA
+Basic research,Nonprofit,Total,current,1958,final,59,NA
+Basic research,All sources,All performers,current,1959,final,1087,NA
+Basic research,Federal,Total,current,1959,final,665,NA
+Basic research,Nonfederal government,Total,current,1959,final,38,NA
+Basic research,Business,Total,current,1959,final,290,NA
+Basic research,Higher education,Total,current,1959,final,28,NA
+Basic research,Nonprofit,Total,current,1959,final,66,NA
+Basic research,All sources,All performers,current,1960,final,1286,NA
+Basic research,Federal,Total,current,1960,final,794,NA
+Basic research,Nonfederal government,Total,current,1960,final,45,NA
+Basic research,Business,Total,current,1960,final,343,NA
+Basic research,Higher education,Total,current,1960,final,33,NA
+Basic research,Nonprofit,Total,current,1960,final,71,NA
+Basic research,All sources,All performers,current,1961,final,1511,NA
+Basic research,Federal,Total,current,1961,final,972,NA
+Basic research,Nonfederal government,Total,current,1961,final,54,NA
+Basic research,Business,Total,current,1961,final,361,NA
+Basic research,Higher education,Total,current,1961,final,40,NA
+Basic research,Nonprofit,Total,current,1961,final,85,NA
+Basic research,All sources,All performers,current,1962,final,1824,NA
+Basic research,Federal,Total,current,1962,final,1218,NA
+Basic research,Nonfederal government,Total,current,1962,final,64,NA
+Basic research,Business,Total,current,1962,final,394,NA
+Basic research,Higher education,Total,current,1962,final,48,NA
+Basic research,Nonprofit,Total,current,1962,final,101,NA
+Basic research,All sources,All performers,current,1963,final,2115,NA
+Basic research,Federal,Total,current,1963,final,1446,NA
+Basic research,Nonfederal government,Total,current,1963,final,75,NA
+Basic research,Business,Total,current,1963,final,425,NA
+Basic research,Higher education,Total,current,1963,final,58,NA
+Basic research,Nonprofit,Total,current,1963,final,113,NA
+Basic research,All sources,All performers,current,1964,final,2396,NA
+Basic research,Federal,Total,current,1964,final,1693,NA
+Basic research,Nonfederal government,Total,current,1964,final,84,NA
+Basic research,Business,Total,current,1964,final,434,NA
+Basic research,Higher education,Total,current,1964,final,70,NA
+Basic research,Nonprofit,Total,current,1964,final,115,NA
+Basic research,All sources,All performers,current,1965,final,2664,NA
+Basic research,Federal,Total,current,1965,final,1900,NA
+Basic research,Nonfederal government,Total,current,1965,final,94,NA
+Basic research,Business,Total,current,1965,final,462,NA
+Basic research,Higher education,Total,current,1965,final,86,NA
+Basic research,Nonprofit,Total,current,1965,final,122,NA
+Basic research,All sources,All performers,current,1966,final,2930,NA
+Basic research,Federal,Total,current,1966,final,2075,NA
+Basic research,Nonfederal government,Total,current,1966,final,104,NA
+Basic research,Business,Total,current,1966,final,512,NA
+Basic research,Higher education,Total,current,1966,final,106,NA
+Basic research,Nonprofit,Total,current,1966,final,133,NA
+Basic research,All sources,All performers,current,1967,final,3168,NA
+Basic research,Federal,Total,current,1967,final,2280,NA
+Basic research,Nonfederal government,Total,current,1967,final,114,NA
+Basic research,Business,Total,current,1967,final,495,NA
+Basic research,Higher education,Total,current,1967,final,136,NA
+Basic research,Nonprofit,Total,current,1967,final,144,NA
+Basic research,All sources,All performers,current,1968,final,3376,NA
+Basic research,Federal,Total,current,1968,final,2399,NA
+Basic research,Nonfederal government,Total,current,1968,final,131,NA
+Basic research,Business,Total,current,1968,final,537,NA
+Basic research,Higher education,Total,current,1968,final,156,NA
+Basic research,Nonprofit,Total,current,1968,final,154,NA
+Basic research,All sources,All performers,current,1969,final,3491,NA
+Basic research,Federal,Total,current,1969,final,2457,NA
+Basic research,Nonfederal government,Total,current,1969,final,153,NA
+Basic research,Business,Total,current,1969,final,541,NA
+Basic research,Higher education,Total,current,1969,final,171,NA
+Basic research,Nonprofit,Total,current,1969,final,170,NA
+Basic research,All sources,All performers,current,1970,final,3594,NA
+Basic research,Federal,Total,current,1970,final,2501,NA
+Basic research,Nonfederal government,Total,current,1970,final,179,NA
+Basic research,Business,Total,current,1970,final,531,NA
+Basic research,Higher education,Total,current,1970,final,196,NA
+Basic research,Nonprofit,Total,current,1970,final,187,NA
+Basic research,All sources,All performers,current,1971,final,3720,NA
+Basic research,Federal,Total,current,1971,final,2559,NA
+Basic research,Nonfederal government,Total,current,1971,final,194,NA
+Basic research,Business,Total,current,1971,final,551,NA
+Basic research,Higher education,Total,current,1971,final,214,NA
+Basic research,Nonprofit,Total,current,1971,final,204,NA
+Basic research,All sources,All performers,current,1972,final,3850,NA
+Basic research,Federal,Total,current,1972,final,2656,NA
+Basic research,Nonfederal government,Total,current,1972,final,195,NA
+Basic research,Business,Total,current,1972,final,565,NA
+Basic research,Higher education,Total,current,1972,final,216,NA
+Basic research,Nonprofit,Total,current,1972,final,218,NA
+Basic research,All sources,All performers,current,1973,final,4099,NA
+Basic research,Federal,Total,current,1973,final,2847,NA
+Basic research,Nonfederal government,Total,current,1973,final,196,NA
+Basic research,Business,Total,current,1973,final,607,NA
+Basic research,Higher education,Total,current,1973,final,223,NA
+Basic research,Nonprofit,Total,current,1973,final,227,NA
+Basic research,All sources,All performers,current,1974,final,4511,NA
+Basic research,Federal,Total,current,1974,final,3146,NA
+Basic research,Nonfederal government,Total,current,1974,final,204,NA
+Basic research,Business,Total,current,1974,final,656,NA
+Basic research,Higher education,Total,current,1974,final,250,NA
+Basic research,Nonprofit,Total,current,1974,final,254,NA
+Basic research,All sources,All performers,current,1975,final,4875,NA
+Basic research,Federal,Total,current,1975,final,3415,NA
+Basic research,Nonfederal government,Total,current,1975,final,212,NA
+Basic research,Business,Total,current,1975,final,704,NA
+Basic research,Higher education,Total,current,1975,final,264,NA
+Basic research,Nonprofit,Total,current,1975,final,280,NA
+Basic research,All sources,All performers,current,1976,final,5373,NA
+Basic research,Federal,Total,current,1976,final,3793,NA
+Basic research,Nonfederal government,Total,current,1976,final,218,NA
+Basic research,Business,Total,current,1976,final,774,NA
+Basic research,Higher education,Total,current,1976,final,283,NA
+Basic research,Nonprofit,Total,current,1976,final,305,NA
+Basic research,All sources,All performers,current,1977,final,6008,NA
+Basic research,Federal,Total,current,1977,final,4235,NA
+Basic research,Nonfederal government,Total,current,1977,final,232,NA
+Basic research,Business,Total,current,1977,final,862,NA
+Basic research,Higher education,Total,current,1977,final,334,NA
+Basic research,Nonprofit,Total,current,1977,final,346,NA
+Basic research,All sources,All performers,current,1978,final,6959,NA
+Basic research,Federal,Total,current,1978,final,4950,NA
+Basic research,Nonfederal government,Total,current,1978,final,260,NA
+Basic research,Business,Total,current,1978,final,970,NA
+Basic research,Higher education,Total,current,1978,final,398,NA
+Basic research,Nonprofit,Total,current,1978,final,380,NA
+Basic research,All sources,All performers,current,1979,final,7836,NA
+Basic research,Federal,Total,current,1979,final,5558,NA
+Basic research,Nonfederal government,Total,current,1979,final,286,NA
+Basic research,Business,Total,current,1979,final,1107,NA
+Basic research,Higher education,Total,current,1979,final,466,NA
+Basic research,Nonprofit,Total,current,1979,final,419,NA
+Basic research,All sources,All performers,current,1980,final,8747,NA
+Basic research,Federal,Total,current,1980,final,6147,NA
+Basic research,Nonfederal government,Total,current,1980,final,307,NA
+Basic research,Business,Total,current,1980,final,1286,NA
+Basic research,Higher education,Total,current,1980,final,544,NA
+Basic research,Nonprofit,Total,current,1980,final,463,NA
+Basic research,All sources,All performers,current,1981,final,9658,NA
+Basic research,Federal,Total,current,1981,final,6591,NA
+Basic research,Nonfederal government,Total,current,1981,final,338,NA
+Basic research,Business,Total,current,1981,final,1600,NA
+Basic research,Higher education,Total,current,1981,final,615,NA
+Basic research,Nonprofit,Total,current,1981,final,512,NA
+Basic research,All sources,All performers,current,1982,final,10651,NA
+Basic research,Federal,Total,current,1982,final,7121,NA
+Basic research,Nonfederal government,Total,current,1982,final,368,NA
+Basic research,Business,Total,current,1982,final,1854,NA
+Basic research,Higher education,Total,current,1982,final,716,NA
+Basic research,Nonprofit,Total,current,1982,final,591,NA
+Basic research,All sources,All performers,current,1983,final,11880,NA
+Basic research,Federal,Total,current,1983,final,7853,NA
+Basic research,Nonfederal government,Total,current,1983,final,396,NA
+Basic research,Business,Total,current,1983,final,2146,NA
+Basic research,Higher education,Total,current,1983,final,816,NA
+Basic research,Nonprofit,Total,current,1983,final,668,NA
+Basic research,All sources,All performers,current,1984,final,13332,NA
+Basic research,Federal,Total,current,1984,final,8651,NA
+Basic research,Nonfederal government,Total,current,1984,final,436,NA
+Basic research,Business,Total,current,1984,final,2584,NA
+Basic research,Higher education,Total,current,1984,final,915,NA
+Basic research,Nonprofit,Total,current,1984,final,746,NA
+Basic research,All sources,All performers,current,1985,final,14748,NA
+Basic research,Federal,Total,current,1985,final,9407,NA
+Basic research,Nonfederal government,Total,current,1985,final,514,NA
+Basic research,Business,Total,current,1985,final,2915,NA
+Basic research,Higher education,Total,current,1985,final,1075,NA
+Basic research,Nonprofit,Total,current,1985,final,837,NA
+Basic research,All sources,All performers,current,1986,final,17154,NA
+Basic research,Federal,Total,current,1986,final,10220,NA
+Basic research,Nonfederal government,Total,current,1986,final,606,NA
+Basic research,Business,Total,current,1986,final,4130,NA
+Basic research,Higher education,Total,current,1986,final,1262,NA
+Basic research,Nonprofit,Total,current,1986,final,936,NA
+Basic research,All sources,All performers,current,1987,final,18481,NA
+Basic research,Federal,Total,current,1987,final,11090,NA
+Basic research,Nonfederal government,Total,current,1987,final,659,NA
+Basic research,Business,Total,current,1987,final,4282,NA
+Basic research,Higher education,Total,current,1987,final,1399,NA
+Basic research,Nonprofit,Total,current,1987,final,1052,NA
+Basic research,All sources,All performers,current,1988,final,19787,NA
+Basic research,Federal,Total,current,1988,final,12097,NA
+Basic research,Nonfederal government,Total,current,1988,final,705,NA
+Basic research,Business,Total,current,1988,final,4275,NA
+Basic research,Higher education,Total,current,1988,final,1530,NA
+Basic research,Nonprofit,Total,current,1988,final,1180,NA
+Basic research,All sources,All performers,current,1989,final,21891,NA
+Basic research,Federal,Total,current,1989,final,13392,NA
+Basic research,Nonfederal government,Total,current,1989,final,766,NA
+Basic research,Business,Total,current,1989,final,4692,NA
+Basic research,Higher education,Total,current,1989,final,1714,NA
+Basic research,Nonprofit,Total,current,1989,final,1327,NA
+Basic research,All sources,All performers,current,1990,final,23029,NA
+Basic research,Federal,Total,current,1990,final,14057,NA
+Basic research,Nonfederal government,Total,current,1990,final,847,NA
+Basic research,Business,Total,current,1990,final,4710,NA
+Basic research,Higher education,Total,current,1990,final,1929,NA
+Basic research,Nonprofit,Total,current,1990,final,1486,NA
+Basic research,All sources,All performers,current,1991,final,27140,NA
+Basic research,Federal,Total,current,1991,final,15283,NA
+Basic research,Nonfederal government,Total,current,1991,final,912,NA
+Basic research,Business,Total,current,1991,final,7157,NA
+Basic research,Higher education,Total,current,1991,final,2127,NA
+Basic research,Nonprofit,Total,current,1991,final,1660,NA
+Basic research,All sources,All performers,current,1992,final,27604,NA
+Basic research,Federal,Total,current,1992,final,15710,NA
+Basic research,Nonfederal government,Total,current,1992,final,941,NA
+Basic research,Business,Total,current,1992,final,6925,NA
+Basic research,Higher education,Total,current,1992,final,2203,NA
+Basic research,Nonprofit,Total,current,1992,final,1824,NA
+Basic research,All sources,All performers,current,1993,final,28743,NA
+Basic research,Federal,Total,current,1993,final,16399,NA
+Basic research,Nonfederal government,Total,current,1993,final,952,NA
+Basic research,Business,Total,current,1993,final,7136,NA
+Basic research,Higher education,Total,current,1993,final,2268,NA
+Basic research,Nonprofit,Total,current,1993,final,1987,NA
+Basic research,All sources,All performers,current,1994,final,29651,NA
+Basic research,Federal,Total,current,1994,final,16770,NA
+Basic research,Nonfederal government,Total,current,1994,final,992,NA
+Basic research,Business,Total,current,1994,final,7323,NA
+Basic research,Higher education,Total,current,1994,final,2406,NA
+Basic research,Nonprofit,Total,current,1994,final,2160,NA
+Basic research,All sources,All performers,current,1995,final,29610,NA
+Basic research,Federal,Total,current,1995,final,16990,NA
+Basic research,Nonfederal government,Total,current,1995,final,1070,NA
+Basic research,Business,Total,current,1995,final,6715,NA
+Basic research,Higher education,Total,current,1995,final,2511,NA
+Basic research,Nonprofit,Total,current,1995,final,2326,NA
+Basic research,All sources,All performers,current,1996,final,32799,NA
+Basic research,Federal,Total,current,1996,final,18063,NA
+Basic research,Nonfederal government,Total,current,1996,final,1149,NA
+Basic research,Business,Total,current,1996,final,8309,NA
+Basic research,Higher education,Total,current,1996,final,2740,NA
+Basic research,Nonprofit,Total,current,1996,final,2539,NA
+Basic research,All sources,All performers,current,1997,final,36717,NA
+Basic research,Federal,Total,current,1997,final,19254,NA
+Basic research,Nonfederal government,Total,current,1997,final,1233,NA
+Basic research,Business,Total,current,1997,final,10376,NA
+Basic research,Higher education,Total,current,1997,final,3150,NA
+Basic research,Nonprofit,Total,current,1997,final,2704,NA
+Basic research,All sources,All performers,current,1998,final,34842,NA
+Basic research,Federal,Total,current,1998,final,20473,NA
+Basic research,Nonfederal government,Total,current,1998,final,1292,NA
+Basic research,Business,Total,current,1998,final,6606,NA
+Basic research,Higher education,Total,current,1998,final,3495,NA
+Basic research,Nonprofit,Total,current,1998,final,2976,NA
+Basic research,All sources,All performers,current,1999,final,38282,NA
+Basic research,Federal,Total,current,1999,final,22364,NA
+Basic research,Nonfederal government,Total,current,1999,final,1386,NA
+Basic research,Business,Total,current,1999,final,7429,NA
+Basic research,Higher education,Total,current,1999,final,3848,NA
+Basic research,Nonprofit,Total,current,1999,final,3255,NA
+Basic research,All sources,All performers,current,2000,final,42033,NA
+Basic research,Federal,Total,current,2000,final,24295,NA
+Basic research,Nonfederal government,Total,current,2000,final,1501,NA
+Basic research,Business,Total,current,2000,final,8134,NA
+Basic research,Higher education,Total,current,2000,final,4314,NA
+Basic research,Nonprofit,Total,current,2000,final,3790,NA
+Basic research,All sources,All performers,current,2001,final,46363,NA
+Basic research,Federal,Total,current,2001,final,26323,NA
+Basic research,Nonfederal government,Total,current,2001,final,1615,NA
+Basic research,Business,Total,current,2001,final,9400,NA
+Basic research,Higher education,Total,current,2001,final,4759,NA
+Basic research,Nonprofit,Total,current,2001,final,4267,NA
+Basic research,All sources,All performers,current,2002,final,50400,NA
+Basic research,Federal,Total,current,2002,final,29724,NA
+Basic research,Nonfederal government,Total,current,2002,final,1761,NA
+Basic research,Business,Total,current,2002,final,8739,NA
+Basic research,Higher education,Total,current,2002,final,5311,NA
+Basic research,Nonprofit,Total,current,2002,final,4865,NA
+Basic research,All sources,All performers,current,2003,final,54823,NA
+Basic research,Federal,Total,current,2003,final,32842,NA
+Basic research,Nonfederal government,Total,current,2003,final,1910,NA
+Basic research,Business,Total,current,2003,final,9017,NA
+Basic research,Higher education,Total,current,2003,final,5692,NA
+Basic research,Nonprofit,Total,current,2003,final,5363,NA
+Basic research,All sources,All performers,current,2004,final,56379,NA
+Basic research,Federal,Total,current,2004,final,34124,NA
+Basic research,Nonfederal government,Total,current,2004,final,2013,NA
+Basic research,Business,Total,current,2004,final,8878,NA
+Basic research,Higher education,Total,current,2004,final,5965,NA
+Basic research,Nonprofit,Total,current,2004,final,5399,NA
+Basic research,All sources,All performers,current,2005,final,59899,NA
+Basic research,Federal,Total,current,2005,final,35561,NA
+Basic research,Nonfederal government,Total,current,2005,final,2080,NA
+Basic research,Business,Total,current,2005,final,9828,NA
+Basic research,Higher education,Total,current,2005,final,6568,NA
+Basic research,Nonprofit,Total,current,2005,final,5861,NA
+Basic research,All sources,All performers,current,2006,final,61552,NA
+Basic research,Federal,Total,current,2006,final,36368,NA
+Basic research,Nonfederal government,Total,current,2006,final,2232,NA
+Basic research,Business,Total,current,2006,final,9424,NA
+Basic research,Higher education,Total,current,2006,final,7288,NA
+Basic research,Nonprofit,Total,current,2006,final,6239,NA
+Basic research,All sources,All performers,current,2007,final,66488,NA
+Basic research,Federal,Total,current,2007,final,37962,NA
+Basic research,Nonfederal government,Total,current,2007,final,2449,NA
+Basic research,Business,Total,current,2007,final,11206,NA
+Basic research,Higher education,Total,current,2007,final,7932,NA
+Basic research,Nonprofit,Total,current,2007,final,6939,NA
+Basic research,All sources,All performers,current,2008,final,70468,NA
+Basic research,Federal,Total,current,2008,final,37821,NA
+Basic research,Nonfederal government,Total,current,2008,final,2645,NA
+Basic research,Business,Total,current,2008,final,13794,NA
+Basic research,Higher education,Total,current,2008,final,8467,NA
+Basic research,Nonprofit,Total,current,2008,final,7741,NA
+Basic research,All sources,All performers,current,2009,final,74383,NA
+Basic research,Federal,Total,current,2009,final,39250,NA
+Basic research,Nonfederal government,Total,current,2009,final,2541,NA
+Basic research,Business,Total,current,2009,final,16156,NA
+Basic research,Higher education,Total,current,2009,final,8243,NA
+Basic research,Nonprofit,Total,current,2009,final,8194,NA
+Basic research,All sources,All performers,current,2010,final,76435,89862.23575511975
+Basic research,Federal,Total,current,2010,final,40133,47183.11123909493
+Basic research,Nonfederal government,Total,current,2010,final,2368,2783.9834404150397
+Basic research,Business,Total,current,2010,final,17450,20515.41851150441
+Basic research,Higher education,Total,current,2010,final,7989,9392.417105352935
+Basic research,Nonprofit,Total,current,2010,final,8496,9988.481127435041
+Basic research,All sources,All performers,current,2011,final,73669,84859.59002346064
+Basic research,Federal,Total,current,2011,final,39299,45268.66155821281
+Basic research,Nonfederal government,Total,current,2011,final,2339,2694.3026383536417
+Basic research,Business,Total,current,2011,final,14900,17163.364391393443
+Basic research,Higher education,Total,current,2011,final,8490,9779.661992142974
+Basic research,Nonprofit,Total,current,2011,final,8640,9952.447539707338
+Basic research,All sources,All performers,current,2012,final,73971,83649.76820122369
+Basic research,Federal,Total,current,2012,final,38239,43242.39886234596
+Basic research,Nonfederal government,Total,current,2012,final,2283,2581.720144426785
+Basic research,Business,Total,current,2012,final,15303,17305.32780121029
+Basic research,Higher education,Total,current,2012,final,9234,10442.226812806364
+Basic research,Nonprofit,Total,current,2012,final,8912,10078.0945804343
+Basic research,All sources,All performers,current,2013,final,79214,88079.77843667056
+Basic research,Federal,Total,current,2013,final,36285,40346.08479024656
+Basic research,Nonfederal government,Total,current,2013,final,2293,2549.6368313086778
+Basic research,Business,Total,current,2013,final,21044,23399.283679921416
+Basic research,Higher education,Total,current,2013,final,9896,11003.57875387295
+Basic research,Nonprofit,Total,current,2013,final,9696,10781.19438132095
+Basic research,All sources,All performers,current,2014,final,82841,90535.92899506245
+Basic research,Federal,Total,current,2014,final,37040,40480.5689209101
+Basic research,Nonfederal government,Total,current,2014,final,2321,2536.592885135862
+Basic research,Business,Total,current,2014,final,22757,24870.850619145545
+Basic research,Higher education,Total,current,2014,final,10319,11277.510547917691
+Basic research,Nonprofit,Total,current,2014,final,10405,11371.498909883087
+Basic research,All sources,All performers,current,2015,final,84380,91369.93141751076
+Basic research,Federal,Total,current,2015,final,37240,40324.91403162006
+Basic research,Nonfederal government,Total,current,2015,final,2375,2571.7419663022997
+Basic research,Business,Total,current,2015,final,22766,24651.906359931854
+Basic research,Higher education,Total,current,2015,final,10953,11860.33252922488
+Basic research,Nonprofit,Total,current,2015,final,11046,11961.036530431664
+Basic research,All sources,All performers,current,2016,final,87449,93801.74433422995
+Basic research,Federal,Total,current,2016,final,38887,41711.95133077794
+Basic research,Nonfederal government,Total,current,2016,final,2610,2799.603800070214
+Basic research,Business,Total,current,2016,final,25928,27811.543037632382
+Basic research,Higher education,Total,current,2016,final,11706,12556.38394008503
+Basic research,Nonprofit,Total,current,2016,final,8319,8923.33487079851
+Basic research,All sources,All performers,current,2017,final,90052,94894.46642464447
+Basic research,Federal,Total,current,2017,final,39275,41386.97828841016
+Basic research,Nonfederal government,Total,current,2017,final,2659,2801.985366489691
+Basic research,Business,Total,current,2017,final,26936,28384.45950799786
+Basic research,Higher education,Total,current,2017,final,12369,13034.132003802553
+Basic research,Nonprofit,Total,current,2017,final,8814,9287.965032057215
+Basic research,All sources,All performers,current,2018,final,97720,100668.59917548874
+Basic research,Federal,Total,current,2018,final,42347,43624.77659930845
+Basic research,Nonfederal government,Total,current,2018,final,2739,2821.6464709543966
+Basic research,Business,Total,current,2018,final,30172,31082.408660692243
+Basic research,Higher education,Total,current,2018,final,13084,13478.79606643568
+Basic research,Nonprofit,Total,current,2018,final,9378,9660.971378097967
+Basic research,All sources,All performers,current,2019,final,104794,106203.20243406057
+Basic research,Federal,Total,current,2019,final,44471,45069.017457536764
+Basic research,Nonfederal government,Total,current,2019,final,2850,2888.3249702947937
+Basic research,Business,Total,current,2019,final,34049,34506.86909247981
+Basic research,Higher education,Total,current,2019,final,13709,13893.349830796958
+Basic research,Nonprofit,Total,current,2019,final,9714,9844.627635594255
+Basic research,All sources,All performers,current,2020,final,111557,111557
+Basic research,Federal,Total,current,2020,final,45946,45946
+Basic research,Nonfederal government,Total,current,2020,final,2988,2988
+Basic research,Business,Total,current,2020,final,38270,38270
+Basic research,Higher education,Total,current,2020,final,14161,14161
+Basic research,Nonprofit,Total,current,2020,final,10193,10193
+Basic research,All sources,All performers,current,2021,final,118551,113377.61047283461
+Basic research,Federal,Total,current,2021,final,47378,45310.49446214674
+Basic research,Nonfederal government,Total,current,2021,final,2999,2868.1280951491844
+Basic research,Business,Total,current,2021,final,42619,40759.17015243851
+Basic research,Higher education,Total,current,2021,final,14942,14289.953317012043
+Basic research,Nonprofit,Total,current,2021,final,10613,10149.864446088128
+Basic research,All sources,All performers,current,2022,final,130165,116218.73204835657
+Basic research,Federal,Total,current,2022,final,52866,47201.778423296724
+Basic research,Nonfederal government,Total,current,2022,final,3249,2900.8924090585833
+Basic research,Business,Total,current,2022,final,45765,40861.60083119915
+Basic research,Higher education,Total,current,2022,final,16762,14966.069116848252
+Basic research,Nonprofit,Total,current,2022,final,11523,10288.391267953848
+Basic research,All sources,All performers,current,2023,preliminary,138138,118936.57313374004
+Basic research,Federal,Total,current,2023,preliminary,56113,48313.193532942096
+Basic research,Nonfederal government,Total,current,2023,preliminary,3624,3120.257576023063
+Basic research,Business,Total,current,2023,preliminary,47073,40529.769557432024
+Basic research,Higher education,Total,current,2023,preliminary,18540,15962.907135614678
+Basic research,Nonprofit,Total,current,2023,preliminary,12789,11011.306329955562
+Basic research,All sources,All performers,current,2024,estimate,144808,121659.39591700859
+Basic research,Federal,Total,current,2024,estimate,57802,48561.93306167429
+Basic research,Nonfederal government,Total,current,2024,estimate,3911,3285.798418812639
+Basic research,Business,Total,current,2024,estimate,49611,41680.323537640965
+Basic research,Higher education,Total,current,2024,estimate,19921,16736.484352126456
+Basic research,Nonprofit,Total,current,2024,estimate,13564,11395.69668953583
+Applied research,All sources,All performers,current,1953,final,1289,NA
+Applied research,Federal,Total,current,1953,final,756,NA
+Applied research,Nonfederal government,Total,current,1953,final,30,NA
+Applied research,Business,Total,current,1953,final,456,NA
+Applied research,Higher education,Total,current,1953,final,28,NA
+Applied research,Nonprofit,Total,current,1953,final,20,NA
+Applied research,All sources,All performers,current,1954,final,1378,NA
+Applied research,Federal,Total,current,1954,final,785,NA
+Applied research,Nonfederal government,Total,current,1954,final,32,NA
+Applied research,Business,Total,current,1954,final,513,NA
+Applied research,Higher education,Total,current,1954,final,28,NA
+Applied research,Nonprofit,Total,current,1954,final,21,NA
+Applied research,All sources,All performers,current,1955,final,1502,NA
+Applied research,Federal,Total,current,1955,final,838,NA
+Applied research,Nonfederal government,Total,current,1955,final,32,NA
+Applied research,Business,Total,current,1955,final,583,NA
+Applied research,Higher education,Total,current,1955,final,27,NA
+Applied research,Nonprofit,Total,current,1955,final,22,NA
+Applied research,All sources,All performers,current,1956,final,1929,NA
+Applied research,Federal,Total,current,1956,final,1026,NA
+Applied research,Nonfederal government,Total,current,1956,final,33,NA
+Applied research,Business,Total,current,1956,final,818,NA
+Applied research,Higher education,Total,current,1956,final,27,NA
+Applied research,Nonprofit,Total,current,1956,final,25,NA
+Applied research,All sources,All performers,current,1957,final,2413,NA
+Applied research,Federal,Total,current,1957,final,1304,NA
+Applied research,Nonfederal government,Total,current,1957,final,34,NA
+Applied research,Business,Total,current,1957,final,1018,NA
+Applied research,Higher education,Total,current,1957,final,27,NA
+Applied research,Nonprofit,Total,current,1957,final,31,NA
+Applied research,All sources,All performers,current,1958,final,2759,NA
+Applied research,Federal,Total,current,1958,final,1497,NA
+Applied research,Nonfederal government,Total,current,1958,final,35,NA
+Applied research,Business,Total,current,1958,final,1163,NA
+Applied research,Higher education,Total,current,1958,final,27,NA
+Applied research,Nonprofit,Total,current,1958,final,37,NA
+Applied research,All sources,All performers,current,1959,final,2940,NA
+Applied research,Federal,Total,current,1959,final,1630,NA
+Applied research,Nonfederal government,Total,current,1959,final,37,NA
+Applied research,Business,Total,current,1959,final,1206,NA
+Applied research,Higher education,Total,current,1959,final,28,NA
+Applied research,Nonprofit,Total,current,1959,final,39,NA
+Applied research,All sources,All performers,current,1960,final,3065,NA
+Applied research,Federal,Total,current,1960,final,1732,NA
+Applied research,Nonfederal government,Total,current,1960,final,39,NA
+Applied research,Business,Total,current,1960,final,1226,NA
+Applied research,Higher education,Total,current,1960,final,29,NA
+Applied research,Nonprofit,Total,current,1960,final,40,NA
+Applied research,All sources,All performers,current,1961,final,3123,NA
+Applied research,Federal,Total,current,1961,final,1811,NA
+Applied research,Nonfederal government,Total,current,1961,final,40,NA
+Applied research,Business,Total,current,1961,final,1195,NA
+Applied research,Higher education,Total,current,1961,final,30,NA
+Applied research,Nonprofit,Total,current,1961,final,48,NA
+Applied research,All sources,All performers,current,1962,final,3698,NA
+Applied research,Federal,Total,current,1962,final,2098,NA
+Applied research,Nonfederal government,Total,current,1962,final,41,NA
+Applied research,Business,Total,current,1962,final,1471,NA
+Applied research,Higher education,Total,current,1962,final,30,NA
+Applied research,Nonprofit,Total,current,1962,final,58,NA
+Applied research,All sources,All performers,current,1963,final,3864,NA
+Applied research,Federal,Total,current,1963,final,2244,NA
+Applied research,Nonfederal government,Total,current,1963,final,42,NA
+Applied research,Business,Total,current,1963,final,1483,NA
+Applied research,Higher education,Total,current,1963,final,32,NA
+Applied research,Nonprofit,Total,current,1963,final,63,NA
+Applied research,All sources,All performers,current,1964,final,4201,NA
+Applied research,Federal,Total,current,1964,final,2462,NA
+Applied research,Nonfederal government,Total,current,1964,final,45,NA
+Applied research,Business,Total,current,1964,final,1593,NA
+Applied research,Higher education,Total,current,1964,final,37,NA
+Applied research,Nonprofit,Total,current,1964,final,65,NA
+Applied research,All sources,All performers,current,1965,final,4374,NA
+Applied research,Federal,Total,current,1965,final,2553,NA
+Applied research,Nonfederal government,Total,current,1965,final,46,NA
+Applied research,Business,Total,current,1965,final,1654,NA
+Applied research,Higher education,Total,current,1965,final,42,NA
+Applied research,Nonprofit,Total,current,1965,final,79,NA
+Applied research,All sources,All performers,current,1966,final,4653,NA
+Applied research,Federal,Total,current,1966,final,2625,NA
+Applied research,Nonfederal government,Total,current,1966,final,47,NA
+Applied research,Business,Total,current,1966,final,1842,NA
+Applied research,Higher education,Total,current,1966,final,48,NA
+Applied research,Nonprofit,Total,current,1966,final,91,NA
+Applied research,All sources,All performers,current,1967,final,4848,NA
+Applied research,Federal,Total,current,1967,final,2763,NA
+Applied research,Nonfederal government,Total,current,1967,final,46,NA
+Applied research,Business,Total,current,1967,final,1890,NA
+Applied research,Higher education,Total,current,1967,final,54,NA
+Applied research,Nonprofit,Total,current,1967,final,96,NA
+Applied research,All sources,All performers,current,1968,final,5137,NA
+Applied research,Federal,Total,current,1968,final,2811,NA
+Applied research,Nonfederal government,Total,current,1968,final,46,NA
+Applied research,Business,Total,current,1968,final,2125,NA
+Applied research,Higher education,Total,current,1968,final,55,NA
+Applied research,Nonprofit,Total,current,1968,final,101,NA
+Applied research,All sources,All performers,current,1969,final,5454,NA
+Applied research,Federal,Total,current,1969,final,2924,NA
+Applied research,Nonfederal government,Total,current,1969,final,48,NA
+Applied research,Business,Total,current,1969,final,2320,NA
+Applied research,Higher education,Total,current,1969,final,54,NA
+Applied research,Nonprofit,Total,current,1969,final,109,NA
+Applied research,All sources,All performers,current,1970,final,5752,NA
+Applied research,Federal,Total,current,1970,final,3100,NA
+Applied research,Nonfederal government,Total,current,1970,final,51,NA
+Applied research,Business,Total,current,1970,final,2429,NA
+Applied research,Higher education,Total,current,1970,final,56,NA
+Applied research,Nonprofit,Total,current,1970,final,117,NA
+Applied research,All sources,All performers,current,1971,final,5833,NA
+Applied research,Federal,Total,current,1971,final,3091,NA
+Applied research,Nonfederal government,Total,current,1971,final,61,NA
+Applied research,Business,Total,current,1971,final,2494,NA
+Applied research,Higher education,Total,current,1971,final,67,NA
+Applied research,Nonprofit,Total,current,1971,final,121,NA
+Applied research,All sources,All performers,current,1972,final,6147,NA
+Applied research,Federal,Total,current,1972,final,3243,NA
+Applied research,Nonfederal government,Total,current,1972,final,74,NA
+Applied research,Business,Total,current,1972,final,2618,NA
+Applied research,Higher education,Total,current,1972,final,82,NA
+Applied research,Nonprofit,Total,current,1972,final,131,NA
+Applied research,All sources,All performers,current,1973,final,6655,NA
+Applied research,Federal,Total,current,1973,final,3429,NA
+Applied research,Nonfederal government,Total,current,1973,final,88,NA
+Applied research,Business,Total,current,1973,final,2894,NA
+Applied research,Higher education,Total,current,1973,final,100,NA
+Applied research,Nonprofit,Total,current,1973,final,145,NA
+Applied research,All sources,All performers,current,1974,final,7344,NA
+Applied research,Federal,Total,current,1974,final,3634,NA
+Applied research,Nonfederal government,Total,current,1974,final,96,NA
+Applied research,Business,Total,current,1974,final,3333,NA
+Applied research,Higher education,Total,current,1974,final,118,NA
+Applied research,Nonprofit,Total,current,1974,final,163,NA
+Applied research,All sources,All performers,current,1975,final,8091,NA
+Applied research,Federal,Total,current,1975,final,4125,NA
+Applied research,Nonfederal government,Total,current,1975,final,113,NA
+Applied research,Business,Total,current,1975,final,3520,NA
+Applied research,Higher education,Total,current,1975,final,141,NA
+Applied research,Nonprofit,Total,current,1975,final,192,NA
+Applied research,All sources,All performers,current,1976,final,8976,NA
+Applied research,Federal,Total,current,1976,final,4464,NA
+Applied research,Nonfederal government,Total,current,1976,final,127,NA
+Applied research,Business,Total,current,1976,final,4001,NA
+Applied research,Higher education,Total,current,1976,final,166,NA
+Applied research,Nonprofit,Total,current,1976,final,218,NA
+Applied research,All sources,All performers,current,1977,final,9662,NA
+Applied research,Federal,Total,current,1977,final,4683,NA
+Applied research,Nonfederal government,Total,current,1977,final,134,NA
+Applied research,Business,Total,current,1977,final,4410,NA
+Applied research,Higher education,Total,current,1977,final,194,NA
+Applied research,Nonprofit,Total,current,1977,final,241,NA
+Applied research,All sources,All performers,current,1978,final,10704,NA
+Applied research,Federal,Total,current,1978,final,5080,NA
+Applied research,Nonfederal government,Total,current,1978,final,151,NA
+Applied research,Business,Total,current,1978,final,4982,NA
+Applied research,Higher education,Total,current,1978,final,232,NA
+Applied research,Nonprofit,Total,current,1978,final,259,NA
+Applied research,All sources,All performers,current,1979,final,12097,NA
+Applied research,Federal,Total,current,1979,final,5602,NA
+Applied research,Nonfederal government,Total,current,1979,final,161,NA
+Applied research,Business,Total,current,1979,final,5797,NA
+Applied research,Higher education,Total,current,1979,final,263,NA
+Applied research,Nonprofit,Total,current,1979,final,273,NA
+Applied research,All sources,All performers,current,1980,final,13729,NA
+Applied research,Federal,Total,current,1980,final,6252,NA
+Applied research,Nonfederal government,Total,current,1980,final,174,NA
+Applied research,Business,Total,current,1980,final,6698,NA
+Applied research,Higher education,Total,current,1980,final,308,NA
+Applied research,Nonprofit,Total,current,1980,final,298,NA
+Applied research,All sources,All performers,current,1981,final,16329,NA
+Applied research,Federal,Total,current,1981,final,6905,NA
+Applied research,Nonfederal government,Total,current,1981,final,199,NA
+Applied research,Business,Total,current,1981,final,8531,NA
+Applied research,Higher education,Total,current,1981,final,363,NA
+Applied research,Nonprofit,Total,current,1981,final,332,NA
+Applied research,All sources,All performers,current,1982,final,18218,NA
+Applied research,Federal,Total,current,1982,final,7689,NA
+Applied research,Nonfederal government,Total,current,1982,final,207,NA
+Applied research,Business,Total,current,1982,final,9553,NA
+Applied research,Higher education,Total,current,1982,final,402,NA
+Applied research,Nonprofit,Total,current,1982,final,367,NA
+Applied research,All sources,All performers,current,1983,final,20298,NA
+Applied research,Federal,Total,current,1983,final,8738,NA
+Applied research,Nonfederal government,Total,current,1983,final,215,NA
+Applied research,Business,Total,current,1983,final,10501,NA
+Applied research,Higher education,Total,current,1983,final,443,NA
+Applied research,Nonprofit,Total,current,1983,final,401,NA
+Applied research,All sources,All performers,current,1984,final,22451,NA
+Applied research,Federal,Total,current,1984,final,9499,NA
+Applied research,Nonfederal government,Total,current,1984,final,234,NA
+Applied research,Business,Total,current,1984,final,11788,NA
+Applied research,Higher education,Total,current,1984,final,491,NA
+Applied research,Nonprofit,Total,current,1984,final,438,NA
+Applied research,All sources,All performers,current,1985,final,25401,NA
+Applied research,Federal,Total,current,1985,final,10930,NA
+Applied research,Nonfederal government,Total,current,1985,final,262,NA
+Applied research,Business,Total,current,1985,final,13191,NA
+Applied research,Higher education,Total,current,1985,final,547,NA
+Applied research,Nonprofit,Total,current,1985,final,471,NA
+Applied research,All sources,All performers,current,1986,final,27240,NA
+Applied research,Federal,Total,current,1986,final,10409,NA
+Applied research,Nonfederal government,Total,current,1986,final,298,NA
+Applied research,Business,Total,current,1986,final,15402,NA
+Applied research,Higher education,Total,current,1986,final,620,NA
+Applied research,Nonprofit,Total,current,1986,final,510,NA
+Applied research,All sources,All performers,current,1987,final,27951,NA
+Applied research,Federal,Total,current,1987,final,10829,NA
+Applied research,Nonfederal government,Total,current,1987,final,333,NA
+Applied research,Business,Total,current,1987,final,15511,NA
+Applied research,Higher education,Total,current,1987,final,707,NA
+Applied research,Nonprofit,Total,current,1987,final,571,NA
+Applied research,All sources,All performers,current,1988,final,29528,NA
+Applied research,Federal,Total,current,1988,final,10749,NA
+Applied research,Nonfederal government,Total,current,1988,final,377,NA
+Applied research,Business,Total,current,1988,final,16938,NA
+Applied research,Higher education,Total,current,1988,final,818,NA
+Applied research,Nonprofit,Total,current,1988,final,647,NA
+Applied research,All sources,All performers,current,1989,final,32277,NA
+Applied research,Federal,Total,current,1989,final,11753,NA
+Applied research,Nonfederal government,Total,current,1989,final,417,NA
+Applied research,Business,Total,current,1989,final,18452,NA
+Applied research,Higher education,Total,current,1989,final,933,NA
+Applied research,Nonprofit,Total,current,1989,final,722,NA
+Applied research,All sources,All performers,current,1990,final,34897,NA
+Applied research,Federal,Total,current,1990,final,13695,NA
+Applied research,Nonfederal government,Total,current,1990,final,453,NA
+Applied research,Business,Total,current,1990,final,18930,NA
+Applied research,Higher education,Total,current,1990,final,1031,NA
+Applied research,Nonprofit,Total,current,1990,final,788,NA
+Applied research,All sources,All performers,current,1991,final,38631,NA
+Applied research,Federal,Total,current,1991,final,14280,NA
+Applied research,Nonfederal government,Total,current,1991,final,468,NA
+Applied research,Business,Total,current,1991,final,21946,NA
+Applied research,Higher education,Total,current,1991,final,1091,NA
+Applied research,Nonprofit,Total,current,1991,final,847,NA
+Applied research,All sources,All performers,current,1992,final,37936,NA
+Applied research,Federal,Total,current,1992,final,13690,NA
+Applied research,Nonfederal government,Total,current,1992,final,479,NA
+Applied research,Business,Total,current,1992,final,21736,NA
+Applied research,Higher education,Total,current,1992,final,1120,NA
+Applied research,Nonprofit,Total,current,1992,final,911,NA
+Applied research,All sources,All performers,current,1993,final,37283,NA
+Applied research,Federal,Total,current,1993,final,14075,NA
+Applied research,Nonfederal government,Total,current,1993,final,496,NA
+Applied research,Business,Total,current,1993,final,20547,NA
+Applied research,Higher education,Total,current,1993,final,1181,NA
+Applied research,Nonprofit,Total,current,1993,final,984,NA
+Applied research,All sources,All performers,current,1994,final,36618,NA
+Applied research,Federal,Total,current,1994,final,13800,NA
+Applied research,Nonfederal government,Total,current,1994,final,517,NA
+Applied research,Business,Total,current,1994,final,19995,NA
+Applied research,Higher education,Total,current,1994,final,1256,NA
+Applied research,Nonprofit,Total,current,1994,final,1049,NA
+Applied research,All sources,All performers,current,1995,final,40936,NA
+Applied research,Federal,Total,current,1995,final,13543,NA
+Applied research,Nonfederal government,Total,current,1995,final,559,NA
+Applied research,Business,Total,current,1995,final,24418,NA
+Applied research,Higher education,Total,current,1995,final,1311,NA
+Applied research,Nonprofit,Total,current,1995,final,1104,NA
+Applied research,All sources,All performers,current,1996,final,43170,NA
+Applied research,Federal,Total,current,1996,final,13958,NA
+Applied research,Nonfederal government,Total,current,1996,final,584,NA
+Applied research,Business,Total,current,1996,final,26076,NA
+Applied research,Higher education,Total,current,1996,final,1390,NA
+Applied research,Nonprofit,Total,current,1996,final,1162,NA
+Applied research,All sources,All performers,current,1997,final,46516,NA
+Applied research,Federal,Total,current,1997,final,12852,NA
+Applied research,Nonfederal government,Total,current,1997,final,548,NA
+Applied research,Business,Total,current,1997,final,30502,NA
+Applied research,Higher education,Total,current,1997,final,1396,NA
+Applied research,Nonprofit,Total,current,1997,final,1219,NA
+Applied research,All sources,All performers,current,1998,final,46247,NA
+Applied research,Federal,Total,current,1998,final,12751,NA
+Applied research,Nonfederal government,Total,current,1998,final,515,NA
+Applied research,Business,Total,current,1998,final,30303,NA
+Applied research,Higher education,Total,current,1998,final,1393,NA
+Applied research,Nonprofit,Total,current,1998,final,1285,NA
+Applied research,All sources,All performers,current,1999,final,51853,NA
+Applied research,Federal,Total,current,1999,final,13869,NA
+Applied research,Nonfederal government,Total,current,1999,final,533,NA
+Applied research,Business,Total,current,1999,final,34586,NA
+Applied research,Higher education,Total,current,1999,final,1480,NA
+Applied research,Nonprofit,Total,current,1999,final,1385,NA
+Applied research,All sources,All performers,current,2000,final,56503,NA
+Applied research,Federal,Total,current,2000,final,15450,NA
+Applied research,Nonfederal government,Total,current,2000,final,558,NA
+Applied research,Business,Total,current,2000,final,37293,NA
+Applied research,Higher education,Total,current,2000,final,1604,NA
+Applied research,Nonprofit,Total,current,2000,final,1598,NA
+Applied research,All sources,All performers,current,2001,final,64201,NA
+Applied research,Federal,Total,current,2001,final,18781,NA
+Applied research,Nonfederal government,Total,current,2001,final,594,NA
+Applied research,Business,Total,current,2001,final,41260,NA
+Applied research,Higher education,Total,current,2001,final,1734,NA
+Applied research,Nonprofit,Total,current,2001,final,1832,NA
+Applied research,All sources,All performers,current,2002,final,50540,NA
+Applied research,Federal,Total,current,2002,final,18949,NA
+Applied research,Nonfederal government,Total,current,2002,final,649,NA
+Applied research,Business,Total,current,2002,final,26917,NA
+Applied research,Higher education,Total,current,2002,final,1937,NA
+Applied research,Nonprofit,Total,current,2002,final,2089,NA
+Applied research,All sources,All performers,current,2003,final,60983,NA
+Applied research,Federal,Total,current,2003,final,22101,NA
+Applied research,Nonfederal government,Total,current,2003,final,721,NA
+Applied research,Business,Total,current,2003,final,33710,NA
+Applied research,Higher education,Total,current,2003,final,2127,NA
+Applied research,Nonprofit,Total,current,2003,final,2324,NA
+Applied research,All sources,All performers,current,2004,final,69322,NA
+Applied research,Federal,Total,current,2004,final,22540,NA
+Applied research,Nonfederal government,Total,current,2004,final,749,NA
+Applied research,Business,Total,current,2004,final,41521,NA
+Applied research,Higher education,Total,current,2004,final,2190,NA
+Applied research,Nonprofit,Total,current,2004,final,2322,NA
+Applied research,All sources,All performers,current,2005,final,69768,NA
+Applied research,Federal,Total,current,2005,final,23376,NA
+Applied research,Nonfederal government,Total,current,2005,final,734,NA
+Applied research,Business,Total,current,2005,final,40894,NA
+Applied research,Higher education,Total,current,2005,final,2283,NA
+Applied research,Nonprofit,Total,current,2005,final,2481,NA
+Applied research,All sources,All performers,current,2006,final,76499,NA
+Applied research,Federal,Total,current,2006,final,24682,NA
+Applied research,Nonfederal government,Total,current,2006,final,894,NA
+Applied research,Business,Total,current,2006,final,45978,NA
+Applied research,Higher education,Total,current,2006,final,2368,NA
+Applied research,Nonprofit,Total,current,2006,final,2579,NA
+Applied research,All sources,All performers,current,2007,final,83662,NA
+Applied research,Federal,Total,current,2007,final,27788,NA
+Applied research,Nonfederal government,Total,current,2007,final,968,NA
+Applied research,Business,Total,current,2007,final,49625,NA
+Applied research,Higher education,Total,current,2007,final,2461,NA
+Applied research,Nonprofit,Total,current,2007,final,2821,NA
+Applied research,All sources,All performers,current,2008,final,74729,NA
+Applied research,Federal,Total,current,2008,final,25254,NA
+Applied research,Nonfederal government,Total,current,2008,final,1160,NA
+Applied research,Business,Total,current,2008,final,42377,NA
+Applied research,Higher education,Total,current,2008,final,2682,NA
+Applied research,Nonprofit,Total,current,2008,final,3258,NA
+Applied research,All sources,All performers,current,2009,final,72590,NA
+Applied research,Federal,Total,current,2009,final,30579,NA
+Applied research,Nonfederal government,Total,current,2009,final,1312,NA
+Applied research,Business,Total,current,2009,final,34278,NA
+Applied research,Higher education,Total,current,2009,final,2919,NA
+Applied research,Nonprofit,Total,current,2009,final,3502,NA
+Applied research,All sources,All performers,current,2010,final,78908,92769.66440720859
+Applied research,Federal,Total,current,2010,final,29532,34719.84753477067
+Applied research,Nonfederal government,Total,current,2010,final,1404,1650.6388303812143
+Applied research,Business,Total,current,2010,final,41137,48363.48259643306
+Applied research,Higher education,Total,current,2010,final,3083,3624.5865484795468
+Applied research,Nonprofit,Total,current,2010,final,3751,4409.933228461492
+Applied research,All sources,All performers,current,2011,final,81727,94141.62963861824
+Applied research,Federal,Total,current,2011,final,29414,33882.093973721254
+Applied research,Nonfederal government,Total,current,2011,final,1410,1624.184147105017
+Applied research,Business,Total,current,2011,final,43788,50439.55704498899
+Applied research,Higher education,Total,current,2011,final,3332,3838.142963229728
+Applied research,Nonprofit,Total,current,2011,final,3783,4357.6515095732475
+Applied research,All sources,All performers,current,2012,final,86635,97970.79488060206
+Applied research,Federal,Total,current,2012,final,30023,33951.37270964755
+Applied research,Nonfederal government,Total,current,2012,final,1385,1566.2209373767398
+Applied research,Business,Total,current,2012,final,47724,53968.46788113179
+Applied research,Higher education,Total,current,2012,final,3592,4061.99682820018
+Applied research,Nonprofit,Total,current,2012,final,3912,4423.867369687947
+Applied research,All sources,All performers,current,2013,final,88001,97850.23584474267
+Applied research,Federal,Total,current,2013,final,32283,35896.173495481045
+Applied research,Nonfederal government,Total,current,2013,final,1418,1576.7052013936784
+Applied research,Business,Total,current,2013,final,46119,51280.72438862839
+Applied research,Higher education,Total,current,2013,final,3850,4280.899171625996
+Applied research,Nonprofit,Total,current,2013,final,4332,4816.845509476316
+Applied research,All sources,All performers,current,2014,final,91635,100146.78544998911
+Applied research,Federal,Total,current,2014,final,33226,36312.294356537765
+Applied research,Nonfederal government,Total,current,2014,final,1392,1521.299998323619
+Applied research,Business,Total,current,2014,final,48161,52634.5755885516
+Applied research,Higher education,Total,current,2014,final,4129,4512.534262268839
+Applied research,Nonprofit,Total,current,2014,final,4727,5166.08124430729
+Applied research,All sources,All performers,current,2015,final,97087,105129.56306627004
+Applied research,Federal,Total,current,2015,final,34445,37298.37980180325
+Applied research,Nonfederal government,Total,current,2015,final,1397,1512.7256955470789
+Applied research,Business,Total,current,2015,final,51722,56006.58441308949
+Applied research,Higher education,Total,current,2015,final,4453,4821.88083197648
+Applied research,Nonprofit,Total,current,2015,final,5070,5489.992323853751
+Applied research,All sources,All performers,current,2016,final,109482,117435.33457443953
+Applied research,Federal,Total,current,2016,final,36059,38678.51089146814
+Applied research,Nonfederal government,Total,current,2016,final,1726,1851.3855015023714
+Applied research,Business,Total,current,2016,final,59425,63741.937095468384
+Applied research,Higher education,Total,current,2016,final,5044,5410.422056534161
+Applied research,Nonprofit,Total,current,2016,final,7227,7752.006384332351
+Applied research,All sources,All performers,current,2017,final,113332,119426.32777548314
+Applied research,Federal,Total,current,2017,final,38234,40289.999436768274
+Applied research,Nonfederal government,Total,current,2017,final,1765,1859.9113094600618
+Applied research,Business,Total,current,2017,final,60776,64044.17549220664
+Applied research,Higher education,Total,current,2017,final,5383,5672.466050324937
+Applied research,Nonprofit,Total,current,2017,final,7174,7559.775486723221
+Applied research,All sources,All performers,current,2018,final,118284,121853.09644774365
+Applied research,Federal,Total,current,2018,final,40145,41356.33354379856
+Applied research,Nonfederal government,Total,current,2018,final,1827,1882.1278212609282
+Applied research,Business,Total,current,2018,final,63548,65465.49468280759
+Applied research,Higher education,Total,current,2018,final,5668,5839.025993928266
+Applied research,Nonprofit,Total,current,2018,final,7095,7309.084231990304
+Applied research,All sources,All performers,current,2019,final,130144,131894.09295931426
+Applied research,Federal,Total,current,2019,final,42080,42645.864824563134
+Applied research,Nonfederal government,Total,current,2019,final,1894,1919.4692960485402
+Applied research,Business,Total,current,2019,final,73353,74339.40405124001
+Applied research,Higher education,Total,current,2019,final,5917,5996.568017275192
+Applied research,Nonprofit,Total,current,2019,final,6900,6992.786770187396
+Applied research,All sources,All performers,current,2020,final,132395,132395
+Applied research,Federal,Total,current,2020,final,43386,43386
+Applied research,Nonfederal government,Total,current,2020,final,1923,1923
+Applied research,Business,Total,current,2020,final,74738,74738
+Applied research,Higher education,Total,current,2020,final,6111,6111
+Applied research,Nonprofit,Total,current,2020,final,6237,6237
+Applied research,All sources,All performers,current,2021,final,143760,137486.52716193625
+Applied research,Federal,Total,current,2021,final,41970,40138.491548319864
+Applied research,Nonfederal government,Total,current,2021,final,1913,1829.5195218474125
+Applied research,Business,Total,current,2021,final,87305,83495.13949549836
+Applied research,Higher education,Total,current,2021,final,6384,6105.411723718705
+Applied research,Nonprofit,Total,current,2021,final,6188,5917.964872551902
+Applied research,All sources,All performers,current,2022,final,161692,144367.83484318265
+Applied research,Federal,Total,current,2022,final,47295,42227.67204876137
+Applied research,Nonfederal government,Total,current,2022,final,1961,1750.8925866924844
+Applied research,Business,Total,current,2022,final,99477,88818.73628067735
+Applied research,Higher education,Total,current,2022,final,7027,6274.106173731814
+Applied research,Nonprofit,Total,current,2022,final,5930,5294.642039309756
+Applied research,All sources,All performers,current,2023,preliminary,174076,149879.12742930208
+Applied research,Federal,Total,current,2023,preliminary,48372,41648.20625479791
+Applied research,Nonfederal government,Total,current,2023,preliminary,2181,1877.8371339145422
+Applied research,Business,Total,current,2023,preliminary,109130,93960.73655391746
+Applied research,Higher education,Total,current,2023,preliminary,7761,6682.207242691775
+Applied research,Nonprofit,Total,current,2023,preliminary,6633,5711.001242207775
+Applied research,All sources,All performers,current,2024,estimate,180439,151594.52336797077
+Applied research,Federal,Total,current,2024,estimate,47803,40161.3453885197
+Applied research,Nonfederal government,Total,current,2024,estimate,2357,1980.2165362161568
+Applied research,Business,Total,current,2024,estimate,114778,96429.90818575225
+Applied research,Higher education,Total,current,2024,estimate,8355,7019.392940214676
+Applied research,Nonprofit,Total,current,2024,estimate,7147,6004.500460049586
+Experimental development,All sources,All performers,current,1953,final,3412,NA
+Experimental development,Federal,Total,current,1953,final,1762,NA
+Experimental development,Nonfederal government,Total,current,1953,final,3,NA
+Experimental development,Business,Total,current,1953,final,1637,NA
+Experimental development,Higher education,Total,current,1953,final,3,NA
+Experimental development,Nonprofit,Total,current,1953,final,7,NA
+Experimental development,All sources,All performers,current,1954,final,3734,NA
+Experimental development,Federal,Total,current,1954,final,2027,NA
+Experimental development,Nonfederal government,Total,current,1954,final,3,NA
+Experimental development,Business,Total,current,1954,final,1693,NA
+Experimental development,Higher education,Total,current,1954,final,3,NA
+Experimental development,Nonprofit,Total,current,1954,final,8,NA
+Experimental development,All sources,All performers,current,1955,final,4113,NA
+Experimental development,Federal,Total,current,1955,final,2351,NA
+Experimental development,Nonfederal government,Total,current,1955,final,4,NA
+Experimental development,Business,Total,current,1955,final,1748,NA
+Experimental development,Higher education,Total,current,1955,final,3,NA
+Experimental development,Nonprofit,Total,current,1955,final,8,NA
+Experimental development,All sources,All performers,current,1956,final,5854,NA
+Experimental development,Federal,Total,current,1956,final,3561,NA
+Experimental development,Nonfederal government,Total,current,1956,final,4,NA
+Experimental development,Business,Total,current,1956,final,2277,NA
+Experimental development,Higher education,Total,current,1956,final,4,NA
+Experimental development,Nonprofit,Total,current,1956,final,9,NA
+Experimental development,All sources,All performers,current,1957,final,6681,NA
+Experimental development,Federal,Total,current,1957,final,4477,NA
+Experimental development,Nonfederal government,Total,current,1957,final,5,NA
+Experimental development,Business,Total,current,1957,final,2185,NA
+Experimental development,Higher education,Total,current,1957,final,4,NA
+Experimental development,Nonprofit,Total,current,1957,final,10,NA
+Experimental development,All sources,All performers,current,1958,final,7213,NA
+Experimental development,Federal,Total,current,1958,final,4940,NA
+Experimental development,Nonfederal government,Total,current,1958,final,6,NA
+Experimental development,Business,Total,current,1958,final,2252,NA
+Experimental development,Higher education,Total,current,1958,final,4,NA
+Experimental development,Nonprofit,Total,current,1958,final,11,NA
+Experimental development,All sources,All performers,current,1959,final,8463,NA
+Experimental development,Federal,Total,current,1959,final,5871,NA
+Experimental development,Nonfederal government,Total,current,1959,final,6,NA
+Experimental development,Business,Total,current,1959,final,2569,NA
+Experimental development,Higher education,Total,current,1959,final,5,NA
+Experimental development,Nonprofit,Total,current,1959,final,12,NA
+Experimental development,All sources,All performers,current,1960,final,9360,NA
+Experimental development,Federal,Total,current,1960,final,6390,NA
+Experimental development,Nonfederal government,Total,current,1960,final,6,NA
+Experimental development,Business,Total,current,1960,final,2948,NA
+Experimental development,Higher education,Total,current,1960,final,5,NA
+Experimental development,Nonprofit,Total,current,1960,final,12,NA
+Experimental development,All sources,All performers,current,1961,final,9930,NA
+Experimental development,Federal,Total,current,1961,final,6701,NA
+Experimental development,Nonfederal government,Total,current,1961,final,7,NA
+Experimental development,Business,Total,current,1961,final,3201,NA
+Experimental development,Higher education,Total,current,1961,final,5,NA
+Experimental development,Nonprofit,Total,current,1961,final,16,NA
+Experimental development,All sources,All performers,current,1962,final,10114,NA
+Experimental development,Federal,Total,current,1962,final,6822,NA
+Experimental development,Nonfederal government,Total,current,1962,final,8,NA
+Experimental development,Business,Total,current,1962,final,3259,NA
+Experimental development,Higher education,Total,current,1962,final,6,NA
+Experimental development,Nonprofit,Total,current,1962,final,20,NA
+Experimental development,All sources,All performers,current,1963,final,11539,NA
+Experimental development,Federal,Total,current,1963,final,7955,NA
+Experimental development,Nonfederal government,Total,current,1963,final,8,NA
+Experimental development,Business,Total,current,1963,final,3548,NA
+Experimental development,Higher education,Total,current,1963,final,6,NA
+Experimental development,Nonprofit,Total,current,1963,final,22,NA
+Experimental development,All sources,All performers,current,1964,final,12506,NA
+Experimental development,Federal,Total,current,1964,final,8610,NA
+Experimental development,Nonfederal government,Total,current,1964,final,8,NA
+Experimental development,Business,Total,current,1964,final,3861,NA
+Experimental development,Higher education,Total,current,1964,final,7,NA
+Experimental development,Nonprofit,Total,current,1964,final,21,NA
+Experimental development,All sources,All performers,current,1965,final,13215,NA
+Experimental development,Federal,Total,current,1965,final,8742,NA
+Experimental development,Nonfederal government,Total,current,1965,final,9,NA
+Experimental development,Business,Total,current,1965,final,4433,NA
+Experimental development,Higher education,Total,current,1965,final,8,NA
+Experimental development,Nonprofit,Total,current,1965,final,24,NA
+Experimental development,All sources,All performers,current,1966,final,14490,NA
+Experimental development,Federal,Total,current,1966,final,9466,NA
+Experimental development,Nonfederal government,Total,current,1966,final,9,NA
+Experimental development,Business,Total,current,1966,final,4977,NA
+Experimental development,Higher education,Total,current,1966,final,10,NA
+Experimental development,Nonprofit,Total,current,1966,final,28,NA
+Experimental development,All sources,All performers,current,1967,final,15332,NA
+Experimental development,Federal,Total,current,1967,final,9521,NA
+Experimental development,Nonfederal government,Total,current,1967,final,9,NA
+Experimental development,Business,Total,current,1967,final,5762,NA
+Experimental development,Higher education,Total,current,1967,final,10,NA
+Experimental development,Nonprofit,Total,current,1967,final,31,NA
+Experimental development,All sources,All performers,current,1968,final,16154,NA
+Experimental development,Federal,Total,current,1968,final,9756,NA
+Experimental development,Nonfederal government,Total,current,1968,final,8,NA
+Experimental development,Business,Total,current,1968,final,6346,NA
+Experimental development,Higher education,Total,current,1968,final,9,NA
+Experimental development,Nonprofit,Total,current,1968,final,35,NA
+Experimental development,All sources,All performers,current,1969,final,17051,NA
+Experimental development,Federal,Total,current,1969,final,9848,NA
+Experimental development,Nonfederal government,Total,current,1969,final,7,NA
+Experimental development,Business,Total,current,1969,final,7150,NA
+Experimental development,Higher education,Total,current,1969,final,8,NA
+Experimental development,Nonprofit,Total,current,1969,final,38,NA
+Experimental development,All sources,All performers,current,1970,final,16925,NA
+Experimental development,Federal,Total,current,1970,final,9382,NA
+Experimental development,Nonfederal government,Total,current,1970,final,6,NA
+Experimental development,Business,Total,current,1970,final,7489,NA
+Experimental development,Higher education,Total,current,1970,final,7,NA
+Experimental development,Nonprofit,Total,current,1970,final,40,NA
+Experimental development,All sources,All performers,current,1971,final,17399,NA
+Experimental development,Federal,Total,current,1971,final,9561,NA
+Experimental development,Nonfederal government,Total,current,1971,final,8,NA
+Experimental development,Business,Total,current,1971,final,7780,NA
+Experimental development,Higher education,Total,current,1971,final,9,NA
+Experimental development,Nonprofit,Total,current,1971,final,42,NA
+Experimental development,All sources,All performers,current,1972,final,18743,NA
+Experimental development,Federal,Total,current,1972,final,10141,NA
+Experimental development,Nonfederal government,Total,current,1972,final,12,NA
+Experimental development,Business,Total,current,1972,final,8533,NA
+Experimental development,Higher education,Total,current,1972,final,14,NA
+Experimental development,Nonprofit,Total,current,1972,final,44,NA
+Experimental development,All sources,All performers,current,1973,final,20197,NA
+Experimental development,Federal,Total,current,1973,final,10311,NA
+Experimental development,Nonfederal government,Total,current,1973,final,18,NA
+Experimental development,Business,Total,current,1973,final,9798,NA
+Experimental development,Higher education,Total,current,1973,final,20,NA
+Experimental development,Nonprofit,Total,current,1973,final,51,NA
+Experimental development,All sources,All performers,current,1974,final,21504,NA
+Experimental development,Federal,Total,current,1974,final,10506,NA
+Experimental development,Nonfederal government,Total,current,1974,final,20,NA
+Experimental development,Business,Total,current,1974,final,10896,NA
+Experimental development,Higher education,Total,current,1974,final,25,NA
+Experimental development,Nonprofit,Total,current,1974,final,57,NA
+Experimental development,All sources,All performers,current,1975,final,22706,NA
+Experimental development,Federal,Total,current,1975,final,10993,NA
+Experimental development,Nonfederal government,Total,current,1975,final,22,NA
+Experimental development,Business,Total,current,1975,final,11600,NA
+Experimental development,Higher education,Total,current,1975,final,27,NA
+Experimental development,Nonprofit,Total,current,1975,final,63,NA
+Experimental development,All sources,All performers,current,1976,final,25085,NA
+Experimental development,Federal,Total,current,1976,final,12035,NA
+Experimental development,Nonfederal government,Total,current,1976,final,24,NA
+Experimental development,Business,Total,current,1976,final,12927,NA
+Experimental development,Higher education,Total,current,1976,final,31,NA
+Experimental development,Nonprofit,Total,current,1976,final,68,NA
+Experimental development,All sources,All performers,current,1977,final,27667,NA
+Experimental development,Federal,Total,current,1977,final,13153,NA
+Experimental development,Nonfederal government,Total,current,1977,final,28,NA
+Experimental development,Business,Total,current,1977,final,14370,NA
+Experimental development,Higher education,Total,current,1977,final,40,NA
+Experimental development,Nonprofit,Total,current,1977,final,76,NA
+Experimental development,All sources,All performers,current,1978,final,31056,NA
+Experimental development,Federal,Total,current,1978,final,14383,NA
+Experimental development,Nonfederal government,Total,current,1978,final,32,NA
+Experimental development,Business,Total,current,1978,final,16504,NA
+Experimental development,Higher education,Total,current,1978,final,49,NA
+Experimental development,Nonprofit,Total,current,1978,final,88,NA
+Experimental development,All sources,All performers,current,1979,final,35445,NA
+Experimental development,Federal,Total,current,1979,final,16064,NA
+Experimental development,Nonfederal government,Total,current,1979,final,34,NA
+Experimental development,Business,Total,current,1979,final,19193,NA
+Experimental development,Higher education,Total,current,1979,final,56,NA
+Experimental development,Nonprofit,Total,current,1979,final,99,NA
+Experimental development,All sources,All performers,current,1980,final,40748,NA
+Experimental development,Federal,Total,current,1980,final,17587,NA
+Experimental development,Nonfederal government,Total,current,1980,final,38,NA
+Experimental development,Business,Total,current,1980,final,22945,NA
+Experimental development,Higher education,Total,current,1980,final,68,NA
+Experimental development,Nonprofit,Total,current,1980,final,110,NA
+Experimental development,All sources,All performers,current,1981,final,46305,NA
+Experimental development,Federal,Total,current,1981,final,20242,NA
+Experimental development,Nonfederal government,Total,current,1981,final,44,NA
+Experimental development,Business,Total,current,1981,final,25817,NA
+Experimental development,Higher education,Total,current,1981,final,80,NA
+Experimental development,Nonprofit,Total,current,1981,final,123,NA
+Experimental development,All sources,All performers,current,1982,final,51879,NA
+Experimental development,Federal,Total,current,1982,final,22323,NA
+Experimental development,Nonfederal government,Total,current,1982,final,46,NA
+Experimental development,Business,Total,current,1982,final,29286,NA
+Experimental development,Higher education,Total,current,1982,final,88,NA
+Experimental development,Nonprofit,Total,current,1982,final,137,NA
+Experimental development,All sources,All performers,current,1983,final,57771,NA
+Experimental development,Federal,Total,current,1983,final,24859,NA
+Experimental development,Nonfederal government,Total,current,1983,final,47,NA
+Experimental development,Business,Total,current,1983,final,32617,NA
+Experimental development,Higher education,Total,current,1983,final,97,NA
+Experimental development,Nonprofit,Total,current,1983,final,151,NA
+Experimental development,All sources,All performers,current,1984,final,66461,NA
+Experimental development,Federal,Total,current,1984,final,28320,NA
+Experimental development,Nonfederal government,Total,current,1984,final,51,NA
+Experimental development,Business,Total,current,1984,final,37815,NA
+Experimental development,Higher education,Total,current,1984,final,108,NA
+Experimental development,Nonprofit,Total,current,1984,final,167,NA
+Experimental development,All sources,All performers,current,1985,final,74522,NA
+Experimental development,Federal,Total,current,1985,final,32304,NA
+Experimental development,Nonfederal government,Total,current,1985,final,57,NA
+Experimental development,Business,Total,current,1985,final,41857,NA
+Experimental development,Higher education,Total,current,1985,final,120,NA
+Experimental development,Nonprofit,Total,current,1985,final,183,NA
+Experimental development,All sources,All performers,current,1986,final,75855,NA
+Experimental development,Federal,Total,current,1986,final,33993,NA
+Experimental development,Nonfederal government,Total,current,1986,final,65,NA
+Experimental development,Business,Total,current,1986,final,41460,NA
+Experimental development,Higher education,Total,current,1986,final,136,NA
+Experimental development,Nonprofit,Total,current,1986,final,201,NA
+Experimental development,All sources,All performers,current,1987,final,79929,NA
+Experimental development,Federal,Total,current,1987,final,36691,NA
+Experimental development,Nonfederal government,Total,current,1987,final,73,NA
+Experimental development,Business,Total,current,1987,final,42784,NA
+Experimental development,Higher education,Total,current,1987,final,155,NA
+Experimental development,Nonprofit,Total,current,1987,final,226,NA
+Experimental development,All sources,All performers,current,1988,final,84567,NA
+Experimental development,Federal,Total,current,1988,final,37285,NA
+Experimental development,Nonfederal government,Total,current,1988,final,83,NA
+Experimental development,Business,Total,current,1988,final,46765,NA
+Experimental development,Higher education,Total,current,1988,final,180,NA
+Experimental development,Nonprofit,Total,current,1988,final,254,NA
+Experimental development,All sources,All performers,current,1989,final,87723,NA
+Experimental development,Federal,Total,current,1989,final,35320,NA
+Experimental development,Nonfederal government,Total,current,1989,final,91,NA
+Experimental development,Business,Total,current,1989,final,51822,NA
+Experimental development,Higher education,Total,current,1989,final,205,NA
+Experimental development,Nonprofit,Total,current,1989,final,285,NA
+Experimental development,All sources,All performers,current,1990,final,94067,NA
+Experimental development,Federal,Total,current,1990,final,33859,NA
+Experimental development,Nonfederal government,Total,current,1990,final,99,NA
+Experimental development,Business,Total,current,1990,final,59568,NA
+Experimental development,Higher education,Total,current,1990,final,226,NA
+Experimental development,Nonprofit,Total,current,1990,final,315,NA
+Experimental development,All sources,All performers,current,1991,final,95105,NA
+Experimental development,Federal,Total,current,1991,final,31220,NA
+Experimental development,Nonfederal government,Total,current,1991,final,103,NA
+Experimental development,Business,Total,current,1991,final,63197,NA
+Experimental development,Higher education,Total,current,1991,final,239,NA
+Experimental development,Nonprofit,Total,current,1991,final,345,NA
+Experimental development,All sources,All performers,current,1992,final,99811,NA
+Experimental development,Federal,Total,current,1992,final,31514,NA
+Experimental development,Nonfederal government,Total,current,1992,final,105,NA
+Experimental development,Business,Total,current,1992,final,67567,NA
+Experimental development,Higher education,Total,current,1992,final,246,NA
+Experimental development,Nonprofit,Total,current,1992,final,378,NA
+Experimental development,All sources,All performers,current,1993,final,99705,NA
+Experimental development,Federal,Total,current,1993,final,30055,NA
+Experimental development,Nonfederal government,Total,current,1993,final,109,NA
+Experimental development,Business,Total,current,1993,final,68866,NA
+Experimental development,Higher education,Total,current,1993,final,259,NA
+Experimental development,Nonprofit,Total,current,1993,final,416,NA
+Experimental development,All sources,All performers,current,1994,final,102938,NA
+Experimental development,Federal,Total,current,1994,final,30208,NA
+Experimental development,Nonfederal government,Total,current,1994,final,114,NA
+Experimental development,Business,Total,current,1994,final,71886,NA
+Experimental development,Higher education,Total,current,1994,final,276,NA
+Experimental development,Nonprofit,Total,current,1994,final,455,NA
+Experimental development,All sources,All performers,current,1995,final,113079,NA
+Experimental development,Federal,Total,current,1995,final,32436,NA
+Experimental development,Nonfederal government,Total,current,1995,final,123,NA
+Experimental development,Business,Total,current,1995,final,79738,NA
+Experimental development,Higher education,Total,current,1995,final,288,NA
+Experimental development,Nonprofit,Total,current,1995,final,495,NA
+Experimental development,All sources,All performers,current,1996,final,121377,NA
+Experimental development,Federal,Total,current,1996,final,31373,NA
+Experimental development,Nonfederal government,Total,current,1996,final,128,NA
+Experimental development,Business,Total,current,1996,final,89032,NA
+Experimental development,Higher education,Total,current,1996,final,305,NA
+Experimental development,Nonprofit,Total,current,1996,final,538,NA
+Experimental development,All sources,All performers,current,1997,final,128661,NA
+Experimental development,Federal,Total,current,1997,final,32256,NA
+Experimental development,Nonfederal government,Total,current,1997,final,120,NA
+Experimental development,Business,Total,current,1997,final,95331,NA
+Experimental development,Higher education,Total,current,1997,final,306,NA
+Experimental development,Nonprofit,Total,current,1997,final,648,NA
+Experimental development,All sources,All performers,current,1998,final,144669,NA
+Experimental development,Federal,Total,current,1998,final,32684,NA
+Experimental development,Nonfederal government,Total,current,1998,final,113,NA
+Experimental development,Business,Total,current,1998,final,110865,NA
+Experimental development,Higher education,Total,current,1998,final,306,NA
+Experimental development,Nonprofit,Total,current,1998,final,702,NA
+Experimental development,All sources,All performers,current,1999,final,154315,NA
+Experimental development,Federal,Total,current,1999,final,30584,NA
+Experimental development,Nonfederal government,Total,current,1999,final,117,NA
+Experimental development,Business,Total,current,1999,final,122530,NA
+Experimental development,Higher education,Total,current,1999,final,325,NA
+Experimental development,Nonprofit,Total,current,1999,final,759,NA
+Experimental development,All sources,All performers,current,2000,final,169414,NA
+Experimental development,Federal,Total,current,2000,final,27493,NA
+Experimental development,Nonfederal government,Total,current,2000,final,123,NA
+Experimental development,Business,Total,current,2000,final,140549,NA
+Experimental development,Higher education,Total,current,2000,final,352,NA
+Experimental development,Nonprofit,Total,current,2000,final,897,NA
+Experimental development,All sources,All performers,current,2001,final,167975,NA
+Experimental development,Federal,Total,current,2001,final,28690,NA
+Experimental development,Nonfederal government,Total,current,2001,final,132,NA
+Experimental development,Business,Total,current,2001,final,137749,NA
+Experimental development,Higher education,Total,current,2001,final,381,NA
+Experimental development,Nonprofit,Total,current,2001,final,1024,NA
+Experimental development,All sources,All performers,current,2002,final,176971,NA
+Experimental development,Federal,Total,current,2002,final,30199,NA
+Experimental development,Nonfederal government,Total,current,2002,final,143,NA
+Experimental development,Business,Total,current,2002,final,145048,NA
+Experimental development,Higher education,Total,current,2002,final,425,NA
+Experimental development,Nonprofit,Total,current,2002,final,1155,NA
+Experimental development,All sources,All performers,current,2003,final,175559,NA
+Experimental development,Federal,Total,current,2003,final,30190,NA
+Experimental development,Nonfederal government,Total,current,2003,final,158,NA
+Experimental development,Business,Total,current,2003,final,143443,NA
+Experimental development,Higher education,Total,current,2003,final,467,NA
+Experimental development,Nonprofit,Total,current,2003,final,1301,NA
+Experimental development,All sources,All performers,current,2004,final,177030,NA
+Experimental development,Federal,Total,current,2004,final,34131,NA
+Experimental development,Nonfederal government,Total,current,2004,final,164,NA
+Experimental development,Business,Total,current,2004,final,140947,NA
+Experimental development,Higher education,Total,current,2004,final,481,NA
+Experimental development,Nonprofit,Total,current,2004,final,1307,NA
+Experimental development,All sources,All performers,current,2005,final,195621,NA
+Experimental development,Federal,Total,current,2005,final,36475,NA
+Experimental development,Nonfederal government,Total,current,2005,final,163,NA
+Experimental development,Business,Total,current,2005,final,157053,NA
+Experimental development,Higher education,Total,current,2005,final,501,NA
+Experimental development,Nonprofit,Total,current,2005,final,1428,NA
+Experimental development,All sources,All performers,current,2006,final,212857,NA
+Experimental development,Federal,Total,current,2006,final,38888,NA
+Experimental development,Nonfederal government,Total,current,2006,final,167,NA
+Experimental development,Business,Total,current,2006,final,171780,NA
+Experimental development,Higher education,Total,current,2006,final,520,NA
+Experimental development,Nonprofit,Total,current,2006,final,1502,NA
+Experimental development,All sources,All performers,current,2007,final,227740,NA
+Experimental development,Federal,Total,current,2007,final,39378,NA
+Experimental development,Nonfederal government,Total,current,2007,final,177,NA
+Experimental development,Business,Total,current,2007,final,185985,NA
+Experimental development,Higher education,Total,current,2007,final,540,NA
+Experimental development,Nonprofit,Total,current,2007,final,1660,NA
+Experimental development,All sources,All performers,current,2008,final,259579,NA
+Experimental development,Federal,Total,current,2008,final,54540,NA
+Experimental development,Nonfederal government,Total,current,2008,final,417,NA
+Experimental development,Business,Total,current,2008,final,201848,NA
+Experimental development,Higher education,Total,current,2008,final,589,NA
+Experimental development,Nonprofit,Total,current,2008,final,2185,NA
+Experimental development,All sources,All performers,current,2009,final,255959,NA
+Experimental development,Federal,Total,current,2009,final,55936,NA
+Experimental development,Nonfederal government,Total,current,2009,final,443,NA
+Experimental development,Business,Total,current,2009,final,196175,NA
+Experimental development,Higher education,Total,current,2009,final,895,NA
+Experimental development,Nonprofit,Total,current,2009,final,2509,NA
+Experimental development,All sources,All performers,current,2010,final,251259,295397.3375233287
+Experimental development,Federal,Total,current,2010,final,56952,66956.68281187388
+Experimental development,Nonfederal government,Total,current,2010,final,532,625.4557391472978
+Experimental development,Business,Total,current,2010,final,189540,222836.24210146393
+Experimental development,Higher education,Total,current,2010,final,1190,1399.045732303166
+Experimental development,Nonprofit,Total,current,2010,final,3047,3582.2624759056694
+Experimental development,All sources,All performers,current,2011,final,270816,311953.93899460445
+Experimental development,Federal,Total,current,2011,final,58299,67154.83091636552
+Experimental development,Nonfederal government,Total,current,2011,final,638,734.9145289737595
+Experimental development,Business,Total,current,2011,final,207738,239294.16053283832
+Experimental development,Higher education,Total,current,2011,final,1282,1476.7404798500934
+Experimental development,Nonprofit,Total,current,2011,final,2859,3293.2925365767683
+Experimental development,All sources,All performers,current,2012,final,273095,308828.23602375505
+Experimental development,Federal,Total,current,2012,final,55575,62846.73544744572
+Experimental development,Nonfederal government,Total,current,2012,final,489,552.9834212109934
+Experimental development,Business,Total,current,2012,final,212701,240531.956390592
+Experimental development,Higher education,Total,current,2012,final,1458,1648.7726546536367
+Experimental development,Nonprofit,Total,current,2012,final,2872,3247.7881098527055
+Experimental development,All sources,All performers,current,2013,final,287020,319143.8130493749
+Experimental development,Federal,Total,current,2013,final,51563,57334.027009493824
+Experimental development,Nonfederal government,Total,current,2013,final,532,591.5424309883194
+Experimental development,Business,Total,current,2013,final,230026,255770.93840323153
+Experimental development,Higher education,Total,current,2013,final,1597,1775.7392148277183
+Experimental development,Nonprofit,Total,current,2013,final,3303,3672.6779126962765
+Experimental development,All sources,All performers,current,2014,final,301460,329461.9953266079
+Experimental development,Federal,Total,current,2014,final,48101,52569.00231276178
+Experimental development,Nonfederal government,Total,current,2014,final,501,547.5368528449233
+Experimental development,Business,Total,current,2014,final,247492,270481.0195295324
+Experimental development,Higher education,Total,current,2014,final,1729,1889.6032306763918
+Experimental development,Nonprofit,Total,current,2014,final,3637,3974.833400792387
+Experimental development,All sources,All performers,current,2015,final,313003,338931.7687067447
+Experimental development,Federal,Total,current,2015,final,47848,51811.667201529446
+Experimental development,Nonfederal government,Total,current,2015,final,504,545.7507162174143
+Experimental development,Business,Total,current,2015,final,258754,280188.8508415096
+Experimental development,Higher education,Total,current,2015,final,1855,2008.6658305224278
+Experimental development,Nonprofit,Total,current,2015,final,4042,4376.834116965851
+Experimental development,All sources,All performers,current,2016,final,324758,348350.08846866
+Experimental development,Federal,Total,current,2016,final,43228,46368.30385802116
+Experimental development,Nonfederal government,Total,current,2016,final,659,706.873143389376
+Experimental development,Business,Total,current,2016,final,274939,294911.98053161096
+Experimental development,Higher education,Total,current,2016,final,2127,2281.5162002871057
+Experimental development,Nonprofit,Total,current,2016,final,3805,4081.414735351404
+Experimental development,All sources,All performers,current,2017,final,350147,368975.844347599
+Experimental development,Federal,Total,current,2017,final,44927,47342.90957513439
+Experimental development,Nonfederal government,Total,current,2017,final,651,686.0069475685553
+Experimental development,Business,Total,current,2017,final,298821,314889.83422332304
+Experimental development,Higher education,Total,current,2017,final,2216,2335.1634344269105
+Experimental development,Nonprofit,Total,current,2017,final,3531,3720.8763930331324
+Experimental development,All sources,All performers,current,2018,final,387841,399543.69804360135
+Experimental development,Federal,Total,current,2018,final,48524,49988.1611378573
+Experimental development,Nonfederal government,Total,current,2018,final,684,704.6389872701012
+Experimental development,Business,Total,current,2018,final,332750,342790.3845235763
+Experimental development,Higher education,Total,current,2018,final,2312,2381.7621908895817
+Experimental development,Nonprofit,Total,current,2018,final,3569,3676.6908560920924
+Experimental development,All sources,All performers,current,2019,final,430332,436118.8284620699
+Experimental development,Federal,Total,current,2019,final,49094,49754.18459356232
+Experimental development,Nonfederal government,Total,current,2019,final,726,735.7627819066738
+Experimental development,Business,Total,current,2019,final,374797,379837.02943564137
+Experimental development,Higher education,Total,current,2019,final,2316,2347.1440811237694
+Experimental development,Nonprofit,Total,current,2019,final,3397,3442.6806751197946
+Experimental development,All sources,All performers,current,2020,final,472533,472533
+Experimental development,Federal,Total,current,2020,final,58656,58656
+Experimental development,Nonfederal government,Total,current,2020,final,761,761
+Experimental development,Business,Total,current,2020,final,407318,407318
+Experimental development,Higher education,Total,current,2020,final,2373,2373
+Experimental development,Nonprofit,Total,current,2020,final,3425,3425
+Experimental development,All sources,All performers,current,2021,final,526415,503443.0314131237
+Experimental development,Federal,Total,current,2021,final,57910,55382.89362790573
+Experimental development,Nonfederal government,Total,current,2021,final,820,784.2164181468261
+Experimental development,Business,Total,current,2021,final,461024,440905.5975118565
+Experimental development,Higher education,Total,current,2021,final,2546,2434.8963421973403
+Experimental development,Nonprofit,Total,current,2021,final,4116,3936.383874502849
+Experimental development,All sources,All performers,current,2022,final,600025,535736.5243906976
+Experimental development,Federal,Total,current,2022,final,64343,57449.09826902321
+Experimental development,Nonfederal government,Total,current,2022,final,802,716.0713179639839
+Experimental development,Business,Total,current,2022,final,527885,471325.82005413674
+Experimental development,Higher education,Total,current,2022,final,2821,2518.7496109431404
+Experimental development,Nonprofit,Total,current,2022,final,4171,3724.106567615682
+Experimental development,All sources,All performers,current,2023,preliminary,625019,538140.2510784655
+Experimental development,Federal,Total,current,2023,preliminary,68883,59308.140896577446
+Experimental development,Nonfederal government,Total,current,2023,preliminary,905,779.2033957783864
+Experimental development,Business,Total,current,2023,preliminary,547656,471530.84521371045
+Experimental development,Higher education,Total,current,2023,preliminary,3231,2781.885272662946
+Experimental development,Nonprofit,Total,current,2023,preliminary,4345,3741.037297963634
+Experimental development,All sources,All performers,current,2024,estimate,668183,561369.1242335682
+Experimental development,Federal,Total,current,2024,estimate,80272,67439.94136408287
+Experimental development,Nonfederal government,Total,current,2024,estimate,990,831.7413537776815
+Experimental development,Business,Total,current,2024,estimate,578629,486130.9775707334
+Experimental development,Higher education,Total,current,2024,estimate,3556,2987.5477313469046
+Experimental development,Nonprofit,Total,current,2024,estimate,4737,3979.756356408967

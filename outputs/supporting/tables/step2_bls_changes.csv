@@ -1,0 +1,5 @@
+series_id,label,first_period,first,marker_period,at_marker,latest_period,latest,pct_first_to_latest,pct_marker_to_latest
+CES6054170001,Scientific research & development services (private),2019-01,712.6,2025-01,933.9,2026-09,918.3,28.86612405276452,-1.6704143912624536
+CES6561130001,"Private colleges, universities & professional schools",2019-01,1837.2,2025-01,1845.8,2026-08,1797.4,-2.166340082734597,-2.6221692491060766
+CES9091000001,"Federal government, all",2019-01,2808,2025-01,3010,2026-09,2682,-4.487179487179482,-10.897009966777404
+CES9092161101,State government education,2019-01,2486.5,2025-01,2653.1,2026-09,2601.8,4.6370400160868686,-1.9335871244958613

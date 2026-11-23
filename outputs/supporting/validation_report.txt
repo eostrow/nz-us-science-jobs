@@ -1,0 +1,23 @@
+Run: 2026-11-10 20:42:11 UTC
+R version 4.3.3 (2024-02-29)
+CHECK NZ 2025 university headcount = 30,950: 30950 | FTE = 21,245: 21245 | ratio = 20.5: 20.46
+CHECK US EAP FT + PT == total after blank->0: 100% of rows
+US PANEL N = 277 institutions (of 279 R1/R2 in HD2024, 2021 Carnegie), reporting staff in every year 2016-2024. Dropped 2: Air Force Institute of Technology-Graduate School of Engineering & Management; Pennsylvania State University-Main Campus
+US R1/R2 institutions reporting staff, by year (unbalanced): 2016:278, 2017:278, 2018:278, 2019:278, 2020:277, 2021:277, 2022:278, 2023:278, 2024:278
+CHECK category reporting breaks (>100 people and >50% in one year): flagged Early/mid academic ranks 17; Other / part-time teaching 26; Research staff 20; Senior academic ranks 3. Largest effect of excluding them: 9.6 percentage points (Research staff 2016-24). Sign changes: Other / part-time teaching 2022-23; Other / part-time teaching 2023-24. Main results keep all 277 institutions; ranges in step1b_us_sensitivity_reporting_breaks.csv.
+CHECK US FT instructional EAP vs S_IS (difference by year): 2016 0, 2017 0, 2018 0, 2019 0, 2020 0, 2021 0, 2022 0, 2023 0, 2024 0
+CHECK vs NCES Digest 314.10 (Fall 2023, % difference): Faculty (instruction/research/public service) +0.27%; Graduate assistants +0.02%; Other staff +15.71%
+  -> faculty and graduate assistants reconcile; 'other staff' does not (definitional; see README). Rows marked * include 'other staff' and should be used with caution.
+STEP 2 US R&D detail Scientific R&D services, total (NAICS 5417)                    2019-01->2025-01 +221.3k (+31.1%, 100% of total rise); since 2025-01 -15.6k (-1.7%) to 2026-09
+STEP 2 US R&D detail Physical, engineering & life sciences R&D except nanotech and biotech (NAICS 541715) 2019-01->2025-01 +129.3k (+30.5%, 58% of total rise); since 2025-01 -19.6k (-3.5%) to 2026-08
+STEP 2 US R&D detail Biotechnology R&D (NAICS 541714)                               2019-01->2025-01 +85.3k (+41.5%, 39% of total rise); since 2025-01 +7.2k (+2.5%) to 2026-08
+STEP 2 US R&D detail Nanotechnology R&D (NAICS 541713, derived)                     2019-01->2025-01 +3.8k (+20.1%, 2% of total rise); since 2025-01 -2.1k (-9.3%) to 2026-08
+STEP 2 US R&D detail Social sciences & humanities R&D (NAICS 541720)                2019-01->2025-01 +2.8k (+4.4%, 1% of total rise); since 2025-01 -3.3k (-4.9%) to 2026-08
+STEP 2 US Scientific research & development services (private)    2019-01->2026-09 +28.9% (since 2025-01: -1.7%)
+STEP 2 US Private colleges, universities & professional schools   2019-01->2026-08 -2.2% (since 2025-01: -2.6%)
+STEP 2 US Federal government, all                                 2019-01->2026-09 -4.5% (since 2025-01: -10.9%)
+STEP 2 US State government education                              2019-01->2026-09 +4.6% (since 2025-01: -1.9%)
+STEP 2 NZ Education and Training                                  2019-03->2026-06 +12.8% (since 2023-09: +4.2%)
+STEP 2 NZ Professional, Scientific and Technical Services         2019-03->2026-06 +8.4% (since 2023-09: -5.6%)
+STEP 2 NZ Public Administration and Safety                        2019-03->2026-06 +26.4% (since 2023-09: +3.7%)
+STEP 2 NZ Total Industry                                          2019-03->2026-06 +8.8% (since 2023-09: -1.6%)

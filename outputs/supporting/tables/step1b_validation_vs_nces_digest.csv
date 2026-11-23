@@ -1,0 +1,4 @@
+group,ours,digest_value,source,note,verified,verified_date,verification_note,pct_diff
+Faculty (instruction/research/public service),1565047,1560821,https://nces.ed.gov/programs/digest/d24/tables/dt24_314.10.asp,All Title IV institutions; 50 states + DC; Fall 2023,verified,2026-10-13,"Faculty 1,560,821; total 4,029,311 (headcount, not FTE)",0.27075494243093967
+Graduate assistants,403901,403840,https://nces.ed.gov/programs/digest/d24/tables/dt24_314.10.asp,All Title IV institutions; 50 states + DC; Fall 2023,verified,2026-10-13,"Graduate assistants 403,840; total 4,029,311 (headcount, not FTE)",0.01510499207606486
+Other staff,2388955,2064650,https://nces.ed.gov/programs/digest/d24/tables/dt24_314.10.asp,All Title IV institutions; 50 states + DC; Fall 2023,verified,2026-10-13,"Other staff 2,064,650; total 4,029,311 (headcount, not FTE)",15.707504903978876

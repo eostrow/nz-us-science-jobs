@@ -1,0 +1,73 @@
+category,year,v,n_inst,pct,version
+Early/mid academic ranks,2016,83047,277,0,All institutions
+Early/mid academic ranks,2017,85213,277,2.6081616434067367,All institutions
+Early/mid academic ranks,2018,87571,277,5.447517670716584,All institutions
+Early/mid academic ranks,2019,89003,277,7.1718424506604705,All institutions
+Early/mid academic ranks,2020,88203,277,6.208532517730925,All institutions
+Early/mid academic ranks,2021,87417,277,5.262080508627642,All institutions
+Early/mid academic ranks,2022,90326,277,8.764916252242717,All institutions
+Early/mid academic ranks,2023,93501,277,12.588052548556838,All institutions
+Early/mid academic ranks,2024,94838,277,14.197984273965346,All institutions
+Other / part-time teaching,2016,128844,277,0,All institutions
+Other / part-time teaching,2017,129758,277,0.709384992704365,All institutions
+Other / part-time teaching,2018,133773,277,3.8255564869144054,All institutions
+Other / part-time teaching,2019,134987,277,4.767781192760245,All institutions
+Other / part-time teaching,2020,127197,277,-1.2782900251466889,All institutions
+Other / part-time teaching,2021,137517,277,6.731396106919996,All institutions
+Other / part-time teaching,2022,141318,277,9.681475272422468,All institutions
+Other / part-time teaching,2023,141100,277,9.512278414206321,All institutions
+Other / part-time teaching,2024,144225,277,11.937692092763342,All institutions
+Research staff,2016,79135,277,0,All institutions
+Research staff,2017,79660,277,0.6634232640424509,All institutions
+Research staff,2018,80032,277,1.1335060339925374,All institutions
+Research staff,2019,81430,277,2.9001074113855996,All institutions
+Research staff,2020,83189,277,5.122891261767859,All institutions
+Research staff,2021,84464,277,6.73406204587097,All institutions
+Research staff,2022,84716,277,7.05250521261136,All institutions
+Research staff,2023,93313,277,17.91621911922663,All institutions
+Research staff,2024,97121,277,22.72824919441461,All institutions
+Senior academic ranks,2016,179383,277,0,All institutions
+Senior academic ranks,2017,181453,277,1.1539555030298354,All institutions
+Senior academic ranks,2018,184359,277,2.7739529386842765,All institutions
+Senior academic ranks,2019,187091,277,4.296951216112999,All institutions
+Senior academic ranks,2020,189859,277,5.840018284898796,All institutions
+Senior academic ranks,2021,190386,277,6.1338030917088116,All institutions
+Senior academic ranks,2022,191933,277,6.996203653634958,All institutions
+Senior academic ranks,2023,195494,277,8.981341598702208,All institutions
+Senior academic ranks,2024,198435,277,10.620850359287104,All institutions
+Early/mid academic ranks,2016,78074,260,0,Flagged institutions excluded
+Early/mid academic ranks,2017,80105,260,2.601378179675695,Flagged institutions excluded
+Early/mid academic ranks,2018,81939,260,4.950431641775754,Flagged institutions excluded
+Early/mid academic ranks,2019,83114,260,6.455414094320777,Flagged institutions excluded
+Early/mid academic ranks,2020,82715,260,5.944360478520383,Flagged institutions excluded
+Early/mid academic ranks,2021,81853,260,4.840279734610764,Flagged institutions excluded
+Early/mid academic ranks,2022,83887,260,7.4455004226759325,Flagged institutions excluded
+Early/mid academic ranks,2023,85800,260,9.895739939032211,Flagged institutions excluded
+Early/mid academic ranks,2024,88197,260,12.96590414222405,Flagged institutions excluded
+Other / part-time teaching,2016,117474,251,0,Flagged institutions excluded
+Other / part-time teaching,2017,117533,251,0.05022387932649419,Flagged institutions excluded
+Other / part-time teaching,2018,117978,251,0.4290311047550954,Flagged institutions excluded
+Other / part-time teaching,2019,119127,251,1.4071198733336843,Flagged institutions excluded
+Other / part-time teaching,2020,111178,251,-5.359483800670784,Flagged institutions excluded
+Other / part-time teaching,2021,119532,251,1.7518770110833026,Flagged institutions excluded
+Other / part-time teaching,2022,121448,251,3.3828762109062493,Flagged institutions excluded
+Other / part-time teaching,2023,121602,251,3.5139690484703,Flagged institutions excluded
+Other / part-time teaching,2024,121377,251,3.3224373052760603,Flagged institutions excluded
+Research staff,2016,71952,257,0,Flagged institutions excluded
+Research staff,2017,71952,257,0,Flagged institutions excluded
+Research staff,2018,72183,257,0.32104736490994323,Flagged institutions excluded
+Research staff,2019,74005,257,2.853291082944187,Flagged institutions excluded
+Research staff,2020,72885,257,1.2966977985323647,Flagged institutions excluded
+Research staff,2021,73912,257,2.724038247720695,Flagged institutions excluded
+Research staff,2022,74074,257,2.9491883477874126,Flagged institutions excluded
+Research staff,2023,78314,257,8.842005781632189,Flagged institutions excluded
+Research staff,2024,81409,257,13.143484545252381,Flagged institutions excluded
+Senior academic ranks,2016,178521,274,0,Flagged institutions excluded
+Senior academic ranks,2017,180581,274,1.1539258686653175,Flagged institutions excluded
+Senior academic ranks,2018,182919,274,2.463575713781574,Flagged institutions excluded
+Senior academic ranks,2019,186090,274,4.239837330062013,Flagged institutions excluded
+Senior academic ranks,2020,188871,274,5.7976372527601905,Flagged institutions excluded
+Senior academic ranks,2021,189450,274,6.121968844001535,Flagged institutions excluded
+Senior academic ranks,2022,191006,274,6.993574985575934,Flagged institutions excluded
+Senior academic ranks,2023,194577,274,8.993899877325351,Flagged institutions excluded
+Senior academic ranks,2024,197221,274,10.474958128175405,Flagged institutions excluded

@@ -1,0 +1,58 @@
+sector,item,year,nzd_millions,flag,share_of_sector
+Business sector,Basic research,2018,141,NA,6.607310215557638
+Business sector,Basic research,2019,158,NA,6.5641877856252595
+Business sector,Basic research,2020,164,NA,6.016140865737344
+Business sector,Basic research,2021,174,NA,6.069061737007325
+Business sector,Basic research,2022,197,NA,6.369220821209182
+Business sector,Basic research,2023,268,NA,7.3464912280701755
+Business sector,Basic research,2024,373,NA,9.35071446477814
+Business sector,Applied research,2018,839,NA,39.315838800374884
+Business sector,Applied research,2019,906,NA,37.640216036560034
+Business sector,Applied research,2020,1013,NA,37.160674981658104
+Business sector,Applied research,2021,1128,NA,39.34426229508197
+Business sector,Applied research,2022,1168,NA,37.76268994503718
+Business sector,Applied research,2023,1391,NA,38.13048245614035
+Business sector,Applied research,2024,1515,NA,37.97944346954124
+Business sector,Experimental development,2018,1154,NA,54.07685098406748
+Business sector,Experimental development,2019,1343,NA,55.79559617781471
+Business sector,Experimental development,2020,1549,NA,56.82318415260455
+Business sector,Experimental development,2021,1565,NA,54.58667596791071
+Business sector,Experimental development,2022,1728,NA,55.868089233753636
+Business sector,Experimental development,2023,1989,NA,54.52302631578947
+Business sector,Experimental development,2024,2101,NA,52.66984206568062
+Government (excluding higher education) sector,Basic research,2018,307,NA,37.07729468599034
+Government (excluding higher education) sector,Basic research,2020,213,NA,29.707112970711297
+Government (excluding higher education) sector,Basic research,2022,305,NA,35.42392566782811
+Government (excluding higher education) sector,Basic research,2024,337,NA,34.317718940936864
+Government (excluding higher education) sector,Applied research,2018,386,NA,46.61835748792271
+Government (excluding higher education) sector,Applied research,2020,407,NA,56.76429567642957
+Government (excluding higher education) sector,Applied research,2022,405,NA,47.038327526132406
+Government (excluding higher education) sector,Applied research,2024,455,NA,46.33401221995927
+Government (excluding higher education) sector,Experimental development,2018,135,NA,16.304347826086957
+Government (excluding higher education) sector,Experimental development,2020,97,NA,13.528591352859136
+Government (excluding higher education) sector,Experimental development,2022,151,NA,17.53774680603949
+Government (excluding higher education) sector,Experimental development,2024,190,NA,19.34826883910387
+Higher education sector,Basic research,2018,543,NA,56.68058455114823
+Higher education sector,Basic research,2020,707,NA,60.738831615120276
+Higher education sector,Basic research,2022,542,NA,47.9646017699115
+Higher education sector,Basic research,2024,690,NA,51.18694362017804
+Higher education sector,Applied research,2018,343,NA,35.80375782881002
+Higher education sector,Applied research,2020,372,NA,31.95876288659794
+Higher education sector,Applied research,2022,407,NA,36.017699115044245
+Higher education sector,Applied research,2024,529,NA,39.2433234421365
+Higher education sector,Experimental development,2018,72,NA,7.515657620041754
+Higher education sector,Experimental development,2020,85,NA,7.302405498281787
+Higher education sector,Experimental development,2022,181,NA,16.01769911504425
+Higher education sector,Experimental development,2024,129,NA,9.56973293768546
+Total all sectors,Basic research,2018,991,NA,25.28061224489796
+Total all sectors,Basic research,2020,1084,NA,23.529411764705884
+Total all sectors,Basic research,2022,1044,NA,20.53501180173092
+Total all sectors,Basic research,2024,1400,NA,22.155404336129134
+Total all sectors,Applied research,2018,1568,NA,40
+Total all sectors,Applied research,2020,1792,NA,38.89733014977209
+Total all sectors,Applied research,2022,1980,NA,38.94571203776554
+Total all sectors,Applied research,2024,2499,NA,39.5473967399905
+Total all sectors,Experimental development,2018,1361,NA,34.71938775510204
+Total all sectors,Experimental development,2020,1731,NA,37.573258085522035
+Total all sectors,Experimental development,2022,2060,NA,40.51927616050354
+Total all sectors,Experimental development,2024,2420,NA,38.29719892388036

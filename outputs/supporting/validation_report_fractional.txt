@@ -1,0 +1,28 @@
+CHECK NZ HNR.3 full-time FTE == full-time headcount, every group and year: TRUE
+CHECK US EAP FT + PT == total: TRUE
+US panel: 277 R1/R2 institutions; reporting in 2024: 277
+US research agencies, part-time share Dec 2024, by agency: USDA Agricultural Research Service 6.7%; NOAA 0.7%; NIST 0.8%; NIH 1.3%; CDC 0.3%; USGS 3.2%
+NZ CRI FTE per person: Scion 2023-06-30 0.91; Scion 2025-06-30 0.94; ESR 2025-06-30 0.92
+New Zealand    University academic staff              Professors                                               25.5%  mean FTE of part-time 0.50  break-even turnover 12%/yr
+New Zealand    University academic staff              Associate professors                                     20.7%  mean FTE of part-time 0.52  break-even turnover 10%/yr
+New Zealand    University academic staff              Senior lecturers                                         25.7%  mean FTE of part-time 0.48  break-even turnover 12%/yr
+New Zealand    University academic staff              Lecturers                                                41.5%  mean FTE of part-time 0.50  break-even turnover 20%/yr
+New Zealand    University academic staff              Other teaching staff (incl. tutors)                      81.4%  mean FTE of part-time 0.30
+New Zealand    University research and other staff    Research staff                                           74.3%  mean FTE of part-time 0.39  break-even turnover 33%/yr
+New Zealand    University research and other staff    General (non-academic) staff                             50.4%  mean FTE of part-time 0.44
+United States  University instructional staff         Tenured                                                   1.9%
+United States  University instructional staff         Tenure-track                                              0.9%
+United States  University instructional staff         Non-tenure-track, multi-year or indefinite contract      19.8%
+United States  University instructional staff         Non-tenure-track, annual contract                        32.3%
+United States  University instructional staff         Non-tenure-track, less-than-annual contract              94.0%
+United States  University instructional staff         Without faculty status                                   81.2%
+United States  University research and other staff    Research staff                                            9.2%
+United States  University research and other staff    Computer, engineering and science staff                   5.6%
+New Zealand    Government research organisations      GNS Science, Jun 2025                                    14.0%
+New Zealand    Government research organisations      ESR, Jun 2023                                            17.0%
+New Zealand    Government research organisations      Plant & Food Research, Jun 2023                          17.0%
+United States  Government research organisations      Six research agencies, all staff                          1.8%
+United States  Government research organisations      Six research agencies, STEM occupations                   0.8%
+US tenured + tenure-track part-time share, 2024: 1.6%
+NZ university academic part-time share, 2025: 48.5%
+Table S7 (headcount-weighted % full-time, NZ vs US): Senior academic staff 75.6 vs 98.1; Entry-level academic staff 58.5 vs 99.1; Professors to lecturers 72.3 vs 98.4; Other teaching staff 18.4 vs 51.4; All academic / instructional staff 51.5 vs 71.6; Research-only staff 25.6 vs 90.8; Government research organisations 83.7 vs 98.2

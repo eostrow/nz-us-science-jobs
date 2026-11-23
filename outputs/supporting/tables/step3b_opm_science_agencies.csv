@@ -1,0 +1,57 @@
+unit,measure,before,now,change,pct_change,before_date,now_date
+All federal civilian staff,all_staff,2312301,2024832,-287469,-12.4,2024-12,2026-08
+All federal civilian staff,stem_occupations,381291,321130,-60161,-15.8,2024-12,2026-08
+All federal civilian staff,health_occupations,230714,216245,-14469,-6.3,2024-12,2026-08
+All federal civilian staff,doctorates,98158,86181,-11977,-12.2,2024-12,2026-08
+Science agencies listed (total),all_staff,140378,106694,-33684,-24,2024-12,2026-08
+Science agencies listed (total),stem_occupations,62075,49682,-12393,-20,2024-12,2026-08
+Science agencies listed (total),health_occupations,21847,17225,-4622,-21.2,2024-12,2026-08
+Science agencies listed (total),doctorates,29855,23535,-6320,-21.2,2024-12,2026-08
+USDA Agricultural Research Service,all_staff,7127,4809,-2318,-32.5,2024-12,2026-08
+USDA Agricultural Research Service,stem_occupations,2640,1950,-690,-26.1,2024-12,2026-08
+USDA Agricultural Research Service,health_occupations,35,16,-19,-54.3,2024-12,2026-08
+USDA Agricultural Research Service,doctorates,2012,1498,-514,-25.5,2024-12,2026-08
+USDA National Institute of Food and Agriculture,all_staff,483,269,-214,-44.3,2024-12,2026-08
+USDA National Institute of Food and Agriculture,stem_occupations,252,111,-141,-56,2024-12,2026-08
+USDA National Institute of Food and Agriculture,health_occupations,0,0,0,NA,2024-12,2026-08
+USDA National Institute of Food and Agriculture,doctorates,172,68,-104,-60.5,2024-12,2026-08
+NIST,all_staff,3935,3152,-783,-19.9,2024-12,2026-08
+NIST,stem_occupations,2280,1941,-339,-14.9,2024-12,2026-08
+NIST,health_occupations,13,12,-1,-7.7,2024-12,2026-08
+NIST,doctorates,1265,1088,-177,-14,2024-12,2026-08
+NOAA,all_staff,12441,9850,-2591,-20.8,2024-12,2026-08
+NOAA,stem_occupations,7599,6221,-1378,-18.1,2024-12,2026-08
+NOAA,health_occupations,77,75,-2,-2.6,2024-12,2026-08
+NOAA,doctorates,1410,1128,-282,-20,2024-12,2026-08
+DOE (excl. FERC),all_staff,16016,12048,-3968,-24.8,2024-12,2026-08
+DOE (excl. FERC),stem_occupations,5683,4320,-1363,-24,2024-12,2026-08
+DOE (excl. FERC),health_occupations,43,31,-12,-27.9,2024-12,2026-08
+DOE (excl. FERC),doctorates,988,706,-282,-28.5,2024-12,2026-08
+CDC,all_staff,12788,9063,-3725,-29.1,2024-12,2026-08
+CDC,stem_occupations,2968,2292,-676,-22.8,2024-12,2026-08
+CDC,health_occupations,6101,4412,-1689,-27.7,2024-12,2026-08
+CDC,doctorates,2701,2006,-695,-25.7,2024-12,2026-08
+FDA,all_staff,21026,16282,-4744,-22.6,2024-12,2026-08
+FDA,stem_occupations,6706,5713,-993,-14.8,2024-12,2026-08
+FDA,health_occupations,7884,6614,-1270,-16.1,2024-12,2026-08
+FDA,doctorates,6754,5725,-1029,-15.2,2024-12,2026-08
+NIH,all_staff,21445,16428,-5017,-23.4,2024-12,2026-08
+NIH,stem_occupations,5827,4794,-1033,-17.7,2024-12,2026-08
+NIH,health_occupations,7425,5919,-1506,-20.3,2024-12,2026-08
+NIH,doctorates,7723,6256,-1467,-19,2024-12,2026-08
+USGS,all_staff,8409,5890,-2519,-30,2024-12,2026-08
+USGS,stem_occupations,4994,3575,-1419,-28.4,2024-12,2026-08
+USGS,health_occupations,5,3,-2,-40,2024-12,2026-08
+USGS,doctorates,1473,1219,-254,-17.2,2024-12,2026-08
+EPA,all_staff,16990,12397,-4593,-27,2024-12,2026-08
+EPA,stem_occupations,10406,7790,-2616,-25.1,2024-12,2026-08
+EPA,health_occupations,204,96,-108,-52.9,2024-12,2026-08
+EPA,doctorates,2140,1411,-729,-34.1,2024-12,2026-08
+NASA,all_staff,17999,15387,-2612,-14.5,2024-12,2026-08
+NASA,stem_occupations,11988,10571,-1417,-11.8,2024-12,2026-08
+NASA,health_occupations,60,47,-13,-21.7,2024-12,2026-08
+NASA,doctorates,2579,2054,-525,-20.4,2024-12,2026-08
+NSF,all_staff,1719,1119,-600,-34.9,2024-12,2026-08
+NSF,stem_occupations,732,404,-328,-44.8,2024-12,2026-08
+NSF,health_occupations,0,0,0,NA,2024-12,2026-08
+NSF,doctorates,638,376,-262,-41.1,2024-12,2026-08

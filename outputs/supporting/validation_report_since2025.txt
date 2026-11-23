@@ -1,0 +1,28 @@
+Run: 2026-11-16 19:58:45 UTC
+CHECK S1 every figure row has a value: 0 missing
+CHECK S2 every researched row has a source URL: 0 missing of 103
+CHECK S3 confidence labels valid: TRUE
+Science jobs lost since 2025, per million people: NZ 41; US 149 (step 1d)
+  Jobs          Government science staff (NZ: one cut round; US: net change) United States  -24.0%  [official] 12 federal science agencies, staff, Dec 2024 to Aug 2026 (OPM)
+  Jobs          University staff (NZ all; US private only)     New Zealand     -0.2%  [official] All university staff FTE, 2024 to 2025 (MoE)
+  Jobs          University staff (NZ all; US private only)     United States   -2.3%  [preliminary] Private universities, employment, Dec 2024 to Aug 2026 (BLS)
+  Jobs          Research & technical services employment (NZ broader) New Zealand     -2.6%  [official] Prof., scientific & technical services jobs, Dec 2024 to Jun 2026 qtr (Stats NZ)
+  Jobs          Research & technical services employment (NZ broader) United States   -1.8%  [preliminary] Scientific R&D services employment, Dec 2024 to Sep 2026 (BLS)
+  Funding       Government research funding (annual, real)     New Zealand     -1.6%  [preliminary] Government research funds, 2024/25 to 2025/26 (Treasury estimated actual), real
+  Funding       Government research funding (annual, real)     United States   -6.8%  [preliminary] Federal research obligations, FY2024 to FY2025, real
+  Funding       Health research funding (annual, real)         New Zealand    -10.1%  [preliminary] Health Research Fund, 2024/25 to 2025/26 (Treasury estimated actual), real
+  Funding       Health research funding (annual, real)         United States   -3.4%  [preliminary] NIH research obligations, FY2024 to FY2025, real
+  PhD pipeline  PhD pipeline: domestic (NZ enrolled; US applications) New Zealand     -4.5%  [official] Domestic doctoral students, 2024 to 2025 (Education Counts)
+  PhD pipeline  PhD pipeline: domestic (NZ enrolled; US applications) United States   +3.0%  [estimate] Domestic PhD applications, fall 2026 (55 AAU universities)
+  PhD pipeline  PhD pipeline: international (NZ doctoral; US all graduate) New Zealand    +14.0%  [official] International doctoral students, 2024 to 2025 (Education Counts)
+  PhD pipeline  PhD pipeline: international (NZ doctoral; US all graduate) United States   -5.9%  [estimate] International graduate students, fall 2025 (National Student Clearinghouse)
+  PhD pipeline  PhD pipeline: offers / new places              United States  -15.0%  [estimate] PhD offers, fall 2026 (55 AAU universities)
+  Grants        Grant success rate (relative change)           New Zealand    -32.1%  [announced] Marsden Fund expected success rate, 2026 round (outcome due ~Nov 2026) vs 2025: 10.9%
+  Funding       Basic research: money for new grants           New Zealand    -30.5%  [announced] Marsden Fund money for NEW grants (3-year contract value), 2026 round vs 2025 round (~NZ$80.3m), nominal
+  Grants        New grants: Marsden (NZ), NSF (US)             New Zealand    -29.0%  [announced] Marsden Fund expected number of grants, 2026 round vs 2025: 107
+  Jobs          Government science staff (NZ: one cut round; US: net change) New Zealand     -5.8%  [estimate] Bioeconomy Science Institute: 134 voluntary redundancies (Feb 2026) / 2,300 staff; one cut round, not net staff change
+  Grants        New health research grants: HRC (NZ), NIH (US) United States  -20.5%  [official] NIH competing (new + renewal) RPG awards, FY2025 vs FY2024: 10265
+  Grants        Grant success rate (relative change)           United States  -29.7%  [official] NIH RPG success rate, FY2025 vs FY2024: 18.5%
+  Grants        New grants: Marsden (NZ), NSF (US)             United States  -28.1%  [estimate] NSF awards, FY2026 vs FY2025: 8647; FY2024: 10937
+  Funding       Basic research: money for new grants           United States  -22.9%  [estimate] NSF research obligations (Grant Witness tally), FY2026 vs FY2025 (US$8.3bn), nominal
+  Grants        New health research grants: HRC (NZ), NIH (US) New Zealand     +5.0%  [official] HRC Programme and Project Grants awarded, 2026 round (announced 11 Jun 2026) vs 2025 round: 40 (3 Programme + 37 Project Grants)

@@ -1,0 +1,69 @@
+# Science jobs and funding in New Zealand and the United States, 2016–2026
+
+Code and data behind the figures and supplementary tables in Ostrowski, E. (in preparation),
+a comparison of science jobs and research funding in New Zealand and the United States, written for the *NZ Science Review*.
+
+Python downloads the public data and reshapes them. All statistics and figures are computed in R
+(tidyverse, ggplot2, cowplot).
+
+## Contents
+
+| Path | Contents |
+|---|---|
+| `outputs/article/figures/` | Article figures (Figs 1–9, S1–S3) |
+| `outputs/article/tables/` | Supplementary tables (S1–S9) as CSV; Tables S5–S7 also as Word |
+| `outputs/article/captions.md` | Figure legends and table captions |
+| `outputs/article/data_sources.md` | Data sources for each figure (for the Methods) |
+| `outputs/supporting/` | Intermediate tables, exploratory figures and validation reports from each analysis script |
+| `data/manual/` | Tables built by hand from reports and web pages, with one source per row |
+| `data/raw/MANIFEST.csv` | Every downloaded file, with source URL, retrieval date, size and SHA-256 |
+| `data/raw/sources/SOURCES.csv` | Every web page or report cited in `data/manual/`, with its archived copy and SHA-256 |
+| `scripts/` | Pipeline scripts, run in order by `run_all.sh` |
+| `config.json` | All parameters: years, URLs, IPEDS codes, Carnegie classes, agency lists |
+| `docs/DATA_BY_ARTICLE_FIGURE.md` | The datasets, tables, files and scripts behind each figure, table and number in the article |
+| `NOTES.md` | Methods notes: definitions, counting rules, category matches and checks |
+
+## Reproducing the results
+
+Requirements: Python 3 (tested with 3.13), R (tested with 4.3.3) and poppler (`pdftotext`).
+
+```bash
+pip install -r requirements.txt
+Rscript -e 'install.packages(c("tidyverse", "cowplot", "jsonlite", "scales"))'
+./run_all.sh
+```
+
+The raw data (about 650 MB) are not stored in this repository. `run_all.sh` first runs `scripts/01_download.py`, which
+downloads every input into `data/raw/`. That includes the archived copies of cited web pages, fetched from the Internet Archive.
+`scripts/00_check_inputs.py` then compares each file with the checksum recorded in the manifests and stops if any file is missing
+or different.
+
+- `./run_all.sh --offline` uses only files already in `data/raw/`.
+- `./run_all.sh --refresh` downloads everything again. Publishers revise some series (for example BLS employment and
+  provisional IPEDS files), so a refreshed download can fail the checksum check and give slightly different numbers.
+- `SOURCES_OPTIONAL=1 ./run_all.sh` reports missing archived web pages without stopping.
+
+Each analysis script writes a validation report to `outputs/supporting/` and stops if a check fails.
+
+## Scripts behind each article figure and table
+
+| Output | Scripts |
+|---|---|
+| Fig 1, Table S1 (R&D spending as % of GDP) | `22_rd_intensity.R` |
+| Fig 2, Table S2 (science job losses) | `17a_extract_save_science.py`, `09_extract_opm.py`, `17_job_loss_tally.R` |
+| Fig 3, Table S3 (government science jobs) | `09_extract_opm.py`, `17_job_loss_tally.R` |
+| Fig 4, Table S4, Fig S1 (university staff) | `02_extract_nz.py`, `03_extract_us_ipeds.py`, `05_analysis.R` |
+| Fig 5, Fig S2, Tables S5–S7 (full-time employment) | `20_extract_fractional.py`, `21_fractional_appointments.R` |
+| Fig 6 (doctoral students) | `14_extract_phd.py`, `15_phd_pipeline.R` |
+| Fig 7, Table S8 (research funding) | `07a_filter_nz_budget.py`, `06_extract_funding.py`, `08_funding_analysis.R` |
+| Fig 8, Table S9 (changes since January 2025) | `18_since_2025.R` |
+| Fig 9, Fig S3 (government science workforce) | `09_extract_opm.py`, `10_opm_analysis.R`, `11_nz_workforce_analysis.R` |
+
+`scripts/19_article_figures.R` assembles the article figures from panels saved by these scripts and writes the captions.
+`scripts/make_tables_docx.js` builds the Word version of Tables S5–S7 (needs Node.js and the `docx` package; not run by `run_all.sh`).
+`docs/DATA_BY_ARTICLE_FIGURE.md` lists the input files for each figure and table.
+
+## License
+
+Code: MIT (`LICENSE`). Figures, tables and the hand-built data in `data/manual/`: CC BY 4.0 (`outputs/LICENSE.md`).
+The underlying public data remain subject to their publishers' terms.

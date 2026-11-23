@@ -1,0 +1,11 @@
+# Python (data acquisition + reshaping only). Tested with Python 3.13.
+pandas>=2.0
+openpyxl>=3.1
+requests>=2.28
+pyarrow>=14   # reads OPM Parquet files (Step 3b)
+
+# R (all statistics and figures). Tested with R 4.3.3.
+# install.packages(c("tidyverse", "cowplot", "jsonlite", "scales"))
+
+# System: poppler-utils (pdftotext) for scripts/07_extract_nz_budget.py
+#   macOS: brew install poppler   Debian/Ubuntu: apt install poppler-utils

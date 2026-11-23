@@ -1,0 +1,27 @@
+Run: 2026-10-16 00:05:49 UTC
+PSC departments, FTE 30 Jun 2023 -> 2026-03-31:
+  DOC                                    2554 ->     2845 (+11.4%); to Jun 2025 +3.7%
+  MPI                                    3756 ->     3462 (-7.8%); to Jun 2025 -8.2%
+  Ministry for the Environment           1010 ->      798 (-21.0%); to Jun 2025 -27.2%
+  MBIE (science funder and policy)       6282 ->     5852 (-6.8%); to Jun 2025 -7.6%
+  Whole public service                  63117 ->    64535 (+2.2%); to Jun 2025 -0.7%
+  Stats NZ                               1700 ->     1374 (-19.2%); to Jun 2025 -25.6%
+CHECK N1 PSC total FTE (Five-year-trend) Jun 2025 62654.5 vs Departmental-FTE-changes 62654.5; latest 64534.7 vs 64534.7
+CRIs (annual reports; measures differ by institute, see nz_cri_staff.csv):
+  Scion                              permanent FTE                                 2023-06-30    318 -> 2025-06-30    277 (-12.9%)
+  Callaghan Innovation               FTE                                           2023-06-30    462 -> 2025-06-30    275 (-40.4%)
+  GNS Science                        headcount                                     FY2023    507 -> FY2025    470 (-7.3%)
+  ESR                                headcount (permanent + fixed-term + casual)   FY2023    598 -> FY2025    548 (-8.4%)
+  Manaaki Whenua - Landcare Research staff and research associates                 FY2023    529 -> FY2025    494 (-6.6%)
+  Plant & Food Research              headcount incl. subsidiaries                  FY2023    975 -> FY2025    967 (-0.8%)
+  AgResearch                         headcount incl. contractors and students      2022-06-30    852 -> 2025-06-30    701 (-17.7%)
+  Callaghan Innovation PSC FTE at 31 Mar 2026: 181.2 (-60.8% vs FY2023 annual report)
+Stats NZ R&D personnel, government sector (survey years 2022 -> 2024, rounded to 2 significant figures):
+  headcount Total researcher           2900 ->   2700 (-6.9%)
+  headcount Technician                 1500 ->   1400 (-6.7%)
+  headcount Support staff               650 ->    530 (-18.5%)
+  headcount Total government sector    5100 ->   4700 (-7.8%)
+  FTE       Total researcher           2100 ->   1900 (-9.5%)
+  FTE       Technician                 1200 ->   1100 (-8.3%)
+  FTE       Support staff               500 ->    450 (-10.0%)
+  FTE       Total government sector    3800 ->   3500 (-7.9%)

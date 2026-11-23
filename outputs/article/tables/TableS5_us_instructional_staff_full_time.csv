@@ -1,0 +1,11 @@
+row_type,category,total,full_time,pct_full_time,pct_of_all
+category,Tenured,156762,153730,98.1,30.9
+category,Tenure-track,60792,60262,99.1,12
+subtotal,Subtotal: Tenured or tenure-track,217554,213992,98.4,42.9
+category,"Non-tenure-track, multi-year or indefinite contract",86533,69361,80.2,17.1
+category,"Non-tenure-track, annual contract",103011,69736,67.7,20.3
+subtotal,"Subtotal: Not on tenure track, annual contract or longer",189544,139097,73.4,37.4
+category,"Non-tenure-track, less-than-annual contract",70804,4261,6,14
+category,Without faculty status,29137,5464,18.8,5.7
+subtotal,"Subtotal: Not on tenure track, less-than-annual contract, or without faculty status",99941,9725,9.7,19.7
+total,All instructional staff,507039,362814,71.6,100

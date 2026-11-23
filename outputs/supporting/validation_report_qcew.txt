@@ -1,0 +1,29 @@
+Run: 2026-10-16 00:05:52 UTC
+Physical, engineering & life-sciences R&D (excl. biotech): US 432,389 -> 547,408 (+115,019, +26.6%) 2019->2024; +3597 2024->2025
+  CHECK Q1 QCEW vs CES annual average (CES benchmarks to QCEW): 2019 -0.9%, 2024 -0.6%
+  states disclosed in both years: 50 of 52; they hold 100% of the US rise
+  suppressed: Maine, Wyoming
+    California              +19232 (+21%; 17% of US rise); 2024->2025 -2778
+    Texas                   +12457 (+103%; 11% of US rise); 2024->2025 +2479
+    Massachusetts            +6617 (+23%; 6% of US rise); 2024->2025 +15
+    New Mexico               +6322 (+25%; 5% of US rise); 2024->2025 -373
+    Washington               +6199 (+62%; 5% of US rise); 2024->2025 +1180
+    Florida                  +6059 (+44%; 5% of US rise); 2024->2025 +122
+    Virginia                 +5339 (+30%; 5% of US rise); 2024->2025 -485
+    New York                 +4379 (+15%; 4% of US rise); 2024->2025 +412
+  largest falls 2024->2025: California -2778; Pennsylvania -1079; North Carolina -508; Virginia -485; District of Columbia, not unknown -374
+Biotechnology R&D: US 214,352 -> 287,059 (+72,707, +33.9%) 2019->2024; -1689 2024->2025
+  CHECK Q1 QCEW vs CES annual average (CES benchmarks to QCEW): 2019 +0.1%, 2024 -1.5%
+  states disclosed in both years: 37 of 53; they hold 96% of the US rise
+  suppressed: Alabama, Alaska, Delaware, Hawaii, Maine, Mississippi, Nebraska, North Dakota, Oregon, Rhode Island, South Dakota, Vermont, West Virginia, Wisconsin, Wyoming, Virgin Islands
+    Massachusetts           +19642 (+42%; 27% of US rise); 2024->2025 -1864
+    California              +15768 (+31%; 22% of US rise); 2024->2025 +103
+    North Carolina           +4815 (+41%; 7% of US rise); 2024->2025 -618
+    Texas                    +3790 (+61%; 5% of US rise); 2024->2025 -55
+    Pennsylvania             +3732 (+22%; 5% of US rise); 2024->2025 +57
+    Washington               +2940 (+35%; 4% of US rise); 2024->2025 -830
+    Maryland                 +2447 (+24%; 3% of US rise); 2024->2025 -792
+    Utah                     +2110 (+76%; 3% of US rise); 2024->2025 +199
+  largest falls 2024->2025: Massachusetts -1864; New Jersey -942; Washington -830; Maryland -792; North Carolina -618
+TECH HUBS Physical, engineering & life-sciences R&D (excl. biotech): Bay Area (Alameda, Santa Clara, San Mateo, San Francisco) +14345 jobs 2019->2024 = 12% of the US rise (counties disclosed both years: Alameda County, California; San Francisco County, California; San Mateo County, California; Santa Clara County, California); suppressed: King County, Washington
+TECH HUBS Biotechnology R&D: Bay Area (Alameda, Santa Clara, San Mateo, San Francisco) +6860 jobs 2019->2024 = 9% of the US rise (counties disclosed both years: Alameda County, California; San Francisco County, California; San Mateo County, California; Santa Clara County, California); suppressed: 

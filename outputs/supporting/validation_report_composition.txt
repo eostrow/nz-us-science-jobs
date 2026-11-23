@@ -1,0 +1,33 @@
+Run: 2026-10-16 00:06:03 UTC
+US federal research (basic + applied) obligations, life sciences: share 43.2% (FY2023) -> 39.2% (FY2025); real -18.8%; all other fields -4.4%
+  Basic research, life sciences: 18353 -> 17348 current $m (real -10.2%)
+  Applied research, life sciences: 25397 -> 20026 current $m (real -25.1%)
+NZ R&D for purpose 'Health': share 13.4% (2018) -> 15.1% (2024)
+NZ R&D for purpose 'Primary industries': share 17.7% (2018) -> 14.8% (2024)
+NZ R&D for purpose 'Environment': share 9.5% (2018) -> 8.7% (2024)
+NZ R&D for purpose 'Information and communication services': share 10.9% (2018) -> 13.3% (2024)
+NZ R&D for purpose 'Manufacturing': share 17.1% (2018) -> 13.4% (2024)
+US All R&D                   funded by Federal  share 24.2% (2015) -> 18.7% (2024); real +20.7%
+US All R&D                   funded by Business share 67.4% (2015) -> 74.8% (2024); real +73.0%
+US Basic research            funded by Federal  share 44.1% (2015) -> 39.9% (2024); real +20.4%
+US Basic research            funded by Business share 27.0% (2015) -> 34.3% (2024); real +69.1%
+US Applied research          funded by Federal  share 35.5% (2015) -> 26.5% (2024); real +7.7%
+US Applied research          funded by Business share 53.3% (2015) -> 63.6% (2024); real +72.2%
+US Experimental development  funded by Federal  share 15.3% (2015) -> 12.0% (2024); real +30.2%
+US Experimental development  funded by Business share 82.7% (2015) -> 86.6% (2024); real +73.5%
+NZ R&D funded by New Zealand government share 31.9% (2018) -> 23.8% (2024)
+NZ R&D funded by New Zealand business   share 46.0% (2018) -> 51.2% (2024)
+NZ R&D funded by Overseas               share 7.7% (2018) -> 11.5% (2024)
+NZ Business sector                                  basic-research share 6.6% (2018) -> 9.4% (2024)
+NZ Government (excluding higher education) sector   basic-research share 37.1% (2018) -> 34.3% (2024)
+NZ Higher education sector                          basic-research share 56.7% (2018) -> 51.2% (2024)
+NZ Total all sectors                                basic-research share 25.3% (2018) -> 22.2% (2024)
+US university R&D All R&D fields                                          share 100.0% (2015) -> 100.0% (2024); real +33.1%
+US university R&D Life sciences                                           share 56.6% (2015) -> 56.8% (2024); real +33.7%
+US university R&D Biological and biomedical sciences                      share 17.1% (2015) -> 17.7% (2024); real +37.7%
+US university R&D Health sciences                                         share 31.1% (2015) -> 32.8% (2024); real +40.3%
+US university R&D Engineering                                             share 16.1% (2015) -> 16.4% (2024); real +35.2%
+US university R&D Physical sciences                                       share 6.8% (2015) -> 6.3% (2024); real +24.4%
+US university R&D Computer and information sciences                       share 2.9% (2015) -> 3.4% (2024); real +56.4%
+US university R&D Geosciences, atmospheric sciences, and ocean sciences   share 4.7% (2015) -> 3.7% (2024); real +5.3%
+US university R&D Social sciences                                         share 3.4% (2015) -> 3.3% (2024); real +31.0%

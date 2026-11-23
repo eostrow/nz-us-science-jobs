@@ -1,0 +1,61 @@
+measure,subsector,designation,year,Part-time,Full-time,Total,part_time_share
+headcount,Universities,Professors,2016,305,945,1250,0.244
+headcount,Universities,Professors,2017,320,900,1225,0.2612244897959184
+headcount,Universities,Professors,2018,340,930,1275,0.26666666666666666
+headcount,Universities,Professors,2019,280,1020,1305,0.21455938697318008
+headcount,Universities,Professors,2020,350,975,1325,0.2641509433962264
+headcount,Universities,Professors,2021,345,990,1335,0.25842696629213485
+headcount,Universities,Professors,2022,330,1025,1360,0.2426470588235294
+headcount,Universities,Professors,2023,375,1040,1415,0.26501766784452296
+headcount,Universities,Professors,2024,390,1105,1495,0.2608695652173913
+headcount,Universities,Professors,2025,390,1140,1530,0.2549019607843137
+headcount,Universities,Readers/Associate Professors,2016,220,935,1155,0.19047619047619047
+headcount,Universities,Readers/Associate Professors,2017,225,915,1145,0.1965065502183406
+headcount,Universities,Readers/Associate Professors,2018,230,935,1165,0.19742489270386265
+headcount,Universities,Readers/Associate Professors,2019,215,1000,1215,0.17695473251028807
+headcount,Universities,Readers/Associate Professors,2020,225,1010,1235,0.18218623481781376
+headcount,Universities,Readers/Associate Professors,2021,240,1015,1260,0.19047619047619047
+headcount,Universities,Readers/Associate Professors,2022,260,1050,1310,0.1984732824427481
+headcount,Universities,Readers/Associate Professors,2023,295,1035,1335,0.2209737827715356
+headcount,Universities,Readers/Associate Professors,2024,340,1015,1355,0.25092250922509224
+headcount,Universities,Readers/Associate Professors,2025,270,1035,1305,0.20689655172413793
+headcount,Universities,Senior Lecturers,2016,715,2130,2845,0.2513181019332162
+headcount,Universities,Senior Lecturers,2017,755,2040,2795,0.2701252236135957
+headcount,Universities,Senior Lecturers,2018,735,2010,2745,0.2677595628415301
+headcount,Universities,Senior Lecturers,2019,665,1990,2660,0.25
+headcount,Universities,Senior Lecturers,2020,735,1925,2660,0.27631578947368424
+headcount,Universities,Senior Lecturers,2021,685,1910,2595,0.26396917148362237
+headcount,Universities,Senior Lecturers,2022,670,1915,2585,0.25918762088974856
+headcount,Universities,Senior Lecturers,2023,735,1780,2515,0.2922465208747515
+headcount,Universities,Senior Lecturers,2024,690,1765,2455,0.28105906313645623
+headcount,Universities,Senior Lecturers,2025,595,1720,2315,0.2570194384449244
+headcount,Universities,Lecturers,2016,725,940,1665,0.43543543543543545
+headcount,Universities,Lecturers,2017,860,860,1715,0.5014577259475219
+headcount,Universities,Lecturers,2018,835,865,1695,0.49262536873156343
+headcount,Universities,Lecturers,2019,765,840,1605,0.4766355140186916
+headcount,Universities,Lecturers,2020,710,830,1540,0.461038961038961
+headcount,Universities,Lecturers,2021,630,870,1495,0.4214046822742475
+headcount,Universities,Lecturers,2022,620,890,1510,0.4105960264900662
+headcount,Universities,Lecturers,2023,645,780,1425,0.45263157894736844
+headcount,Universities,Lecturers,2024,580,720,1300,0.4461538461538462
+headcount,Universities,Lecturers,2025,525,740,1265,0.4150197628458498
+headcount,Universities,Other teaching staff (includes tutors),2016,2665,670,3335,0.7991004497751124
+headcount,Universities,Other teaching staff (includes tutors),2017,2900,630,3530,0.8215297450424929
+headcount,Universities,Other teaching staff (includes tutors),2018,2600,635,3230,0.804953560371517
+headcount,Universities,Other teaching staff (includes tutors),2019,2805,650,3455,0.8118668596237337
+headcount,Universities,Other teaching staff (includes tutors),2020,2720,575,3295,0.8254931714719271
+headcount,Universities,Other teaching staff (includes tutors),2021,2945,640,3585,0.8214783821478382
+headcount,Universities,Other teaching staff (includes tutors),2022,2915,640,3555,0.819971870604782
+headcount,Universities,Other teaching staff (includes tutors),2023,3185,595,3785,0.8414795244385733
+headcount,Universities,Other teaching staff (includes tutors),2024,3215,650,3865,0.8318240620957309
+headcount,Universities,Other teaching staff (includes tutors),2025,3270,740,4015,0.8144458281444583
+headcount,Universities,Total,2016,4630,5615,10245,0.45192776964372866
+headcount,Universities,Total,2017,5065,5345,10410,0.48655139289145055
+headcount,Universities,Total,2018,4740,5370,10110,0.4688427299703264
+headcount,Universities,Total,2019,4730,5505,10235,0.46213971665852466
+headcount,Universities,Total,2020,4745,5315,10060,0.4716699801192843
+headcount,Universities,Total,2021,4845,5425,10270,0.4717624148003895
+headcount,Universities,Total,2022,4800,5520,10320,0.46511627906976744
+headcount,Universities,Total,2023,5240,5235,10475,0.5002386634844869
+headcount,Universities,Total,2024,5220,5255,10470,0.498567335243553
+headcount,Universities,Total,2025,5055,5370,10425,0.4848920863309353

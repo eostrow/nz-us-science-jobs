@@ -1,0 +1,18 @@
+CHECK T1 Save Science Jul-2024 table sums to 349-359: 349-359
+CHECK T2 Save Science Feb-2025 update sums to 211: 211
+CHECK T3 12-agency loss Dec 2024 -> now matches step 3b: 33684 vs 33684 OK
+CHECK T5 OPM totals: Jun 2023 2232092; Dec 2024 2312301; Aug 2026 2024832
+CHECK T4 no US aggregate rows summed: 3 reference rows excluded
+[mid-2023 to 2026] NZ central 776-789 (146 per million), high 1067; US central 52229-55117 (153 per million), high 93179; NZ rate x US population = 49857
+[mid-2023 to 2026, US federal net of 2023-24 hiring] NZ central 776-789 (146 per million), high 1067; US central 39327-42215 (115 per million), high 67521; NZ rate x US population = 49857
+[2025 to 2026] NZ central 216-219 (41 per million), high 497; US central 51077-53925 (149 per million), high 91218; NZ rate x US population = 13878
+US federal, Jun 2023 -> Aug 2026: 12 agencies -26777; science occupations outside them -9666; all STEM outside them -29017. Change Jun 2023 -> Dec 2024 (12 agencies): +6907
+CHECK T6 period breakdown sums to central total: NZ 776 vs 776; US 52229 vs 52229
+By period (share of central total): NZ mid-2023 to 2024 72.2%; NZ 2025 10.6%; NZ 2026 to date 17.3%; US mid-2023 to 2024 2.2%; US 2025 76.1%; US 2026 to date 21.7%
+FIG S1 government science organisations (definite = official counts; announced = not yet counted):
+  NZ 7 research institutes (CRIs + Callaghan): before 4,241; definite -602 (-113 per million, -14.2%); + announced -230 -> total -156 per million, -19.6%
+  US 12 federal science agencies: before 133,471; definite -26777 (-78 per million, -20.1%); + announced +0 -> total -78 per million, -20.1%
+  NZ Callaghan PSC count Jun 2025 -> Mar 2026: -93.8 FTE; announced: Bioeconomy Science Institute voluntary redundancies (confirmed, Feb 2026) 134; Callaghan staff with no confirmed transfer (proposed, Jun 2026) 96
+FIG S2 research-performing organisations (definite = official counts; announced = not yet counted):
+  NZ 6 Crown research institutes: before 3,779; definite -322 (-61 per million, -8.5%); + announced -134 -> total -86 per million, -12.1%
+  US 6 research-performing federal agencies: before 63,185; definite -13993 (-41 per million, -22.1%); + announced +0 -> total -41 per million, -22.1%

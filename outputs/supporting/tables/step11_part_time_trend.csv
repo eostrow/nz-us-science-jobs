@@ -1,0 +1,143 @@
+country,group,category,year,part_time,total,pt_share
+New Zealand,University academic staff,Professors,2016,305,1250,0.244
+New Zealand,University academic staff,Professors,2017,320,1225,0.2612244897959184
+New Zealand,University academic staff,Professors,2018,340,1275,0.26666666666666666
+New Zealand,University academic staff,Professors,2019,280,1305,0.21455938697318008
+New Zealand,University academic staff,Professors,2020,350,1325,0.2641509433962264
+New Zealand,University academic staff,Professors,2021,345,1335,0.25842696629213485
+New Zealand,University academic staff,Professors,2022,330,1360,0.2426470588235294
+New Zealand,University academic staff,Professors,2023,375,1415,0.26501766784452296
+New Zealand,University academic staff,Professors,2024,390,1495,0.2608695652173913
+New Zealand,University academic staff,Professors,2025,390,1530,0.2549019607843137
+New Zealand,University academic staff,Associate professors,2016,220,1155,0.19047619047619047
+New Zealand,University academic staff,Associate professors,2017,225,1145,0.1965065502183406
+New Zealand,University academic staff,Associate professors,2018,230,1165,0.19742489270386265
+New Zealand,University academic staff,Associate professors,2019,215,1215,0.17695473251028807
+New Zealand,University academic staff,Associate professors,2020,225,1235,0.18218623481781376
+New Zealand,University academic staff,Associate professors,2021,240,1260,0.19047619047619047
+New Zealand,University academic staff,Associate professors,2022,260,1310,0.1984732824427481
+New Zealand,University academic staff,Associate professors,2023,295,1335,0.2209737827715356
+New Zealand,University academic staff,Associate professors,2024,340,1355,0.25092250922509224
+New Zealand,University academic staff,Associate professors,2025,270,1305,0.20689655172413793
+New Zealand,University academic staff,Senior lecturers,2016,715,2845,0.2513181019332162
+New Zealand,University academic staff,Senior lecturers,2017,755,2795,0.2701252236135957
+New Zealand,University academic staff,Senior lecturers,2018,735,2745,0.2677595628415301
+New Zealand,University academic staff,Senior lecturers,2019,665,2660,0.25
+New Zealand,University academic staff,Senior lecturers,2020,735,2660,0.27631578947368424
+New Zealand,University academic staff,Senior lecturers,2021,685,2595,0.26396917148362237
+New Zealand,University academic staff,Senior lecturers,2022,670,2585,0.25918762088974856
+New Zealand,University academic staff,Senior lecturers,2023,735,2515,0.2922465208747515
+New Zealand,University academic staff,Senior lecturers,2024,690,2455,0.28105906313645623
+New Zealand,University academic staff,Senior lecturers,2025,595,2315,0.2570194384449244
+New Zealand,University academic staff,Lecturers,2016,725,1665,0.43543543543543545
+New Zealand,University academic staff,Lecturers,2017,860,1715,0.5014577259475219
+New Zealand,University academic staff,Lecturers,2018,835,1695,0.49262536873156343
+New Zealand,University academic staff,Lecturers,2019,765,1605,0.4766355140186916
+New Zealand,University academic staff,Lecturers,2020,710,1540,0.461038961038961
+New Zealand,University academic staff,Lecturers,2021,630,1495,0.4214046822742475
+New Zealand,University academic staff,Lecturers,2022,620,1510,0.4105960264900662
+New Zealand,University academic staff,Lecturers,2023,645,1425,0.45263157894736844
+New Zealand,University academic staff,Lecturers,2024,580,1300,0.4461538461538462
+New Zealand,University academic staff,Lecturers,2025,525,1265,0.4150197628458498
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2016,2665,3335,0.7991004497751124
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2017,2900,3530,0.8215297450424929
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2018,2600,3230,0.804953560371517
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2019,2805,3455,0.8118668596237337
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2020,2720,3295,0.8254931714719271
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2021,2945,3585,0.8214783821478382
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2022,2915,3555,0.819971870604782
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2023,3185,3785,0.8414795244385733
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2024,3215,3865,0.8318240620957309
+New Zealand,University academic staff,Other teaching staff (incl. tutors),2025,3270,4015,0.8144458281444583
+New Zealand,University research and other staff,Research staff,2016,2205,3445,0.6400580551523948
+New Zealand,University research and other staff,Research staff,2017,2465,3585,0.6875871687587168
+New Zealand,University research and other staff,Research staff,2018,2375,3685,0.6445047489823609
+New Zealand,University research and other staff,Research staff,2019,2160,3560,0.6067415730337079
+New Zealand,University research and other staff,Research staff,2020,2385,3950,0.6037974683544304
+New Zealand,University research and other staff,Research staff,2021,2780,4255,0.6533490011750881
+New Zealand,University research and other staff,Research staff,2022,2710,4255,0.63689776733255
+New Zealand,University research and other staff,Research staff,2023,3235,4485,0.7212931995540691
+New Zealand,University research and other staff,Research staff,2024,3140,4330,0.7251732101616628
+New Zealand,University research and other staff,Research staff,2025,3045,4100,0.7426829268292683
+New Zealand,University research and other staff,General (non-academic) staff,2016,8155,16900,0.48254437869822486
+New Zealand,University research and other staff,General (non-academic) staff,2017,8925,16900,0.5281065088757396
+New Zealand,University research and other staff,General (non-academic) staff,2018,9495,17285,0.5493202198437952
+New Zealand,University research and other staff,General (non-academic) staff,2019,8630,16290,0.5297728667894414
+New Zealand,University research and other staff,General (non-academic) staff,2020,7760,15185,0.5110306223246625
+New Zealand,University research and other staff,General (non-academic) staff,2021,8025,15360,0.5224609375
+New Zealand,University research and other staff,General (non-academic) staff,2022,7770,15660,0.49616858237547895
+New Zealand,University research and other staff,General (non-academic) staff,2023,8835,16015,0.5516703090852326
+New Zealand,University research and other staff,General (non-academic) staff,2024,8455,16080,0.5258084577114428
+New Zealand,University research and other staff,General (non-academic) staff,2025,8285,16425,0.5044140030441401
+United States,University instructional staff,Tenured,2016,3521,154894,0.02273167456454091
+United States,University instructional staff,Tenure-track,2016,688,59431,0.011576450000841312
+United States,University instructional staff,"Non-tenure-track, multi-year or indefinite contract",2016,13101,63341,0.20683285707519616
+United States,University instructional staff,"Non-tenure-track, annual contract",2016,28120,82750,0.3398187311178248
+United States,University instructional staff,"Non-tenure-track, less-than-annual contract",2016,65894,71564,0.920770219663518
+United States,University instructional staff,Without faculty status,2016,17520,21480,0.8156424581005587
+United States,University research and other staff,Research staff,2016,12439,79135,0.15718708536045997
+United States,University research and other staff,"Computer, engineering and science staff",2016,11656,156617,0.07442359386273521
+United States,University instructional staff,Tenured,2017,3475,154739,0.02245716981497877
+United States,University instructional staff,Tenure-track,2017,633,59588,0.010622944216956434
+United States,University instructional staff,"Non-tenure-track, multi-year or indefinite contract",2017,13598,67250,0.2022007434944238
+United States,University instructional staff,"Non-tenure-track, annual contract",2017,27570,85087,0.32402129585012984
+United States,University instructional staff,"Non-tenure-track, less-than-annual contract",2017,66542,72076,0.923219934513569
+United States,University instructional staff,Without faculty status,2017,17940,21934,0.8179082702653415
+United States,University research and other staff,Research staff,2017,12391,79660,0.15554858147125283
+United States,University research and other staff,"Computer, engineering and science staff",2017,11552,160259,0.07208331513362744
+United States,University instructional staff,Tenured,2018,3400,156479,0.021728155215715847
+United States,University instructional staff,Tenure-track,2018,556,61126,0.00909596571017243
+United States,University instructional staff,"Non-tenure-track, multi-year or indefinite contract",2018,16346,71565,0.22840774121428073
+United States,University instructional staff,"Non-tenure-track, annual contract",2018,27966,87855,0.31831995902339083
+United States,University instructional staff,"Non-tenure-track, less-than-annual contract",2018,67852,73393,0.924502336735111
+United States,University instructional staff,Without faculty status,2018,17653,22033,0.8012072799891072
+United States,University research and other staff,Research staff,2018,10060,80032,0.1256997201119552
+United States,University research and other staff,"Computer, engineering and science staff",2018,11632,163178,0.07128411918273296
+United States,University instructional staff,Tenured,2019,3395,157037,0.021619108872431337
+United States,University instructional staff,Tenure-track,2019,535,60318,0.008869657482012003
+United States,University instructional staff,"Non-tenure-track, multi-year or indefinite contract",2019,16209,74580,0.21733708769107
+United States,University instructional staff,"Non-tenure-track, annual contract",2019,29569,92771,0.3187310689762965
+United States,University instructional staff,"Non-tenure-track, less-than-annual contract",2019,67595,71971,0.9391977324200025
+United States,University instructional staff,Without faculty status,2019,17684,22154,0.7982305678432788
+United States,University research and other staff,Research staff,2019,9695,81430,0.11905931474886405
+United States,University research and other staff,"Computer, engineering and science staff",2019,10966,166799,0.06574379942325793
+United States,University instructional staff,Tenured,2020,3298,158312,0.020832280559907018
+United States,University instructional staff,Tenure-track,2020,547,59153,0.009247206396970568
+United States,University instructional staff,"Non-tenure-track, multi-year or indefinite contract",2020,15339,75226,0.2039055645654428
+United States,University instructional staff,"Non-tenure-track, annual contract",2020,28598,89639,0.3190352413569986
+United States,University instructional staff,"Non-tenure-track, less-than-annual contract",2020,62375,66439,0.9388311082346212
+United States,University instructional staff,Without faculty status,2020,17040,21583,0.78951026270676
+United States,University research and other staff,Research staff,2020,9637,83189,0.1158446429215401
+United States,University research and other staff,"Computer, engineering and science staff",2020,10772,164731,0.06539145637433148
+United States,University instructional staff,Tenured,2021,3350,157315,0.021294854273273368
+United States,University instructional staff,Tenure-track,2021,505,57395,0.008798675842843454
+United States,University instructional staff,"Non-tenure-track, multi-year or indefinite contract",2021,16563,78158,0.21191688630722383
+United States,University instructional staff,"Non-tenure-track, annual contract",2021,31487,93594,0.33642113810714364
+United States,University instructional staff,"Non-tenure-track, less-than-annual contract",2021,67324,71442,0.9423588365387308
+United States,University instructional staff,Without faculty status,2021,18288,22979,0.7958570869054354
+United States,University research and other staff,Research staff,2021,8868,84464,0.10499147565826861
+United States,University research and other staff,"Computer, engineering and science staff",2021,10063,165210,0.0609103565159494
+United States,University instructional staff,Tenured,2022,3190,156161,0.020427635581227066
+United States,University instructional staff,Tenure-track,2022,516,57702,0.008942497660393053
+United States,University instructional staff,"Non-tenure-track, multi-year or indefinite contract",2022,16903,82945,0.2037856410874676
+United States,University instructional staff,"Non-tenure-track, annual contract",2022,32474,96784,0.33553066622582245
+United States,University instructional staff,"Non-tenure-track, less-than-annual contract",2022,69339,73517,0.9431696070296666
+United States,University instructional staff,Without faculty status,2022,18896,23787,0.7943834867784925
+United States,University research and other staff,Research staff,2022,8582,84716,0.1013031776759998
+United States,University research and other staff,"Computer, engineering and science staff",2022,9992,171079,0.058405765757340175
+United States,University instructional staff,Tenured,2023,3140,156410,0.020075442746627453
+United States,University instructional staff,Tenure-track,2023,494,59107,0.008357724127429916
+United States,University instructional staff,"Non-tenure-track, multi-year or indefinite contract",2023,17695,87221,0.20287545430572912
+United States,University instructional staff,"Non-tenure-track, annual contract",2023,32923,100028,0.3291378414044068
+United States,University instructional staff,"Non-tenure-track, less-than-annual contract",2023,68005,72249,0.9412587025425957
+United States,University instructional staff,Without faculty status,2023,18843,24020,0.7844712739383847
+United States,University research and other staff,Research staff,2023,8972,93313,0.09614951828791272
+United States,University research and other staff,"Computer, engineering and science staff",2023,10234,177946,0.057511829431400534
+United States,University instructional staff,Tenured,2024,3032,156762,0.019341422028297674
+United States,University instructional staff,Tenure-track,2024,530,60792,0.008718252401631793
+United States,University instructional staff,"Non-tenure-track, multi-year or indefinite contract",2024,17172,86533,0.198444524054407
+United States,University instructional staff,"Non-tenure-track, annual contract",2024,33275,103011,0.3230237547446389
+United States,University instructional staff,"Non-tenure-track, less-than-annual contract",2024,66543,70804,0.9398197841929834
+United States,University instructional staff,Without faculty status,2024,23673,29137,0.8124721144935992
+United States,University research and other staff,Research staff,2024,8963,97121,0.0922869410323205
+United States,University research and other staff,"Computer, engineering and science staff",2024,10109,181856,0.055587937708956536

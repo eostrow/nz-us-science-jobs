@@ -1,0 +1,16 @@
+fund,match_regex,parent_regex,kind,workbook_regex
+Marsden Fund,Marsden Fund,,appropriation,^Marsden Fund \|
+Endeavour Fund,Endeavour Fund,,appropriation,^Endeavour Fund \|
+Priority Research for New Zealand,^Science.*Priority Research for New Zealand MCA,,MCA,^Priority Research for New Zealand \|
+National Science Challenges,National Science Challenges,,,^National Science Challenges \|
+Partnered Research Fund,Partnered Research Fund,,appropriation,^Partnered Research Fund \|
+Health Research Fund,Health Research Fund,,,\| Health Research Fund$
+Catalyst Fund,Catalyst Fund,,,\| Catalyst Fund$
+SSIF Programmes,Strategic Science Investment Fund\s*-\s*Programmes,,MCA component,\| Strategic Science Investment Fund - Programmes$
+Institutional funding,^Institutional funding$,Science System Investments MCA,MCA component,\| Institutional funding$
+SSIF Infrastructure,Strategic Science Investment Fund\s*-\s*Infrastructure,,MCA component,\| Strategic Science Investment Fund - Infrastructure$
+Research Infrastructure,^Research Infrastructure$,Science System Investments MCA,MCA component,\| Research Infrastructure$
+Talent and Science Promotion,Talent and Science Promotion MCA,,MCA,^Talent and Science Promotion \|
+Talent and Promotion,^Talent and Promotion$,Science System Investments MCA,MCA component,\| Talent and Promotion$
+Commercialisation and Partnership,^Commercialisation and Partnership$,Science System Investments MCA,MCA component,\| Commercialisation and Partnership$
+Regional Research Institutes,Regional Research Institutes,,appropriation,^Regional Research Institutes \|

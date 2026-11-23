@@ -1,0 +1,413 @@
+{
+  "_comment": "All analysis parameters live here. Change years / series / institution criteria here, not in the scripts.",
+  "nz": {
+    "workbook_url": "https://www.educationcounts.govt.nz/__data/assets/excel_doc/0019/16309/2025-Human-Resources-July-2026.xlsx",
+    "workbook_file": "data/raw/nz/2025-Human-Resources-July-2026.xlsx",
+    "source_page": "https://www.educationcounts.govt.nz/statistics/tertiary-staffing",
+    "report_years": [
+      2016,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "ipeds": {
+    "data_center": "https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx",
+    "url_bases": [
+      "https://nces.ed.gov/ipeds/complete-data-files/",
+      "https://nces.ed.gov/ipeds/datacenter/data/"
+    ],
+    "_years_comment": "staff files (EAP, S_IS) for every year in 'years'; enrolment (EF_A) only for 'ef_years' (student:staff ratio)",
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "ef_years": [
+      2019,
+      2023,
+      2024
+    ],
+    "index_base_year": 2019,
+    "directory_file": "HD2024",
+    "files_per_year": [
+      "EAP{y}",
+      "S{y}_IS"
+    ],
+    "ef_file": "EF{y}A",
+    "dictionaries": [
+      "EAP2024_Dict",
+      "S2024_IS_Dict"
+    ],
+    "carnegie_variable": "C21BASIC",
+    "carnegie_codes": {
+      "15": "R1: Doctoral, very high research",
+      "16": "R2: Doctoral, high research"
+    },
+    "eap_codes": {
+      "10000": "All staff (excl. graduate assistants)",
+      "20000": "Instruction/research/public service",
+      "21000": "Instructional staff",
+      "21020": "Instructional, tenured",
+      "21030": "Instructional, on tenure track",
+      "21040": "Instructional, not on tenure track (with faculty status)",
+      "21050": "Instructional, without faculty status",
+      "22000": "Research staff",
+      "23000": "Public service staff",
+      "32000": "Computer, engineering and science occupations",
+      "40000": "Graduate assistants, total",
+      "41000": "Graduate assistants, teaching",
+      "42000": "Graduate assistants, research"
+    },
+    "ef_levels": {
+      "1": "All students",
+      "21": "Full-time students",
+      "41": "Part-time students"
+    },
+    "part_time_fte_factor": 0.3333333333,
+    "territories_excluded_from_national_check": [
+      "PR",
+      "GU",
+      "VI",
+      "AS",
+      "MP",
+      "FM",
+      "MH",
+      "PW"
+    ],
+    "eap_codes_fractional": {
+      "10000": "All staff (excl. graduate assistants)",
+      "21000": "Instructional staff",
+      "21020": "Instructional, tenured",
+      "21030": "Instructional, on tenure track",
+      "21041": "Instructional, not on tenure track, multi-year or indefinite contract",
+      "21042": "Instructional, not on tenure track, annual contract",
+      "21043": "Instructional, not on tenure track, less-than-annual contract",
+      "21050": "Instructional, without faculty status",
+      "22000": "Research staff",
+      "22020": "Research, tenured",
+      "22030": "Research, on tenure track",
+      "22041": "Research, not on tenure track, multi-year or indefinite contract",
+      "22042": "Research, not on tenure track, annual contract",
+      "22043": "Research, not on tenure track, less-than-annual contract",
+      "22050": "Research, without faculty status",
+      "32000": "Computer, engineering and science occupations"
+    }
+  },
+  "bls": {
+    "api_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+    "start_year": 2019,
+    "end_year": 2026,
+    "series": {
+      "CES6561130001": "Private colleges, universities & professional schools",
+      "CES9092161101": "State government education",
+      "CES6054170001": "Scientific research & development services (private)",
+      "CES9091000001": "Federal government, all"
+    },
+    "baseline_month": "2025-01",
+    "raw_file": "data/raw/bls/bls_ces_2019_2026.json",
+    "rd_detail": {
+      "_comment": "Breakdown of CES6054170001 (NAICS 5417) to explain its 2019-2023 rise. 541710 = 541713 nanotechnology + 541714 + 541715.",
+      "series": {
+        "CES6054171001": "R&D in physical, engineering & life sciences (NAICS 54171)",
+        "CES6054171401": "Biotechnology R&D (NAICS 541714)",
+        "CES6054171501": "Physical, engineering & life sciences R&D except nanotech and biotech (NAICS 541715)",
+        "CES6054172001": "Social sciences & humanities R&D (NAICS 541720)"
+      },
+      "raw_file": "data/raw/bls/bls_ces_rd_detail_2019_2026.json"
+    }
+  },
+  "comparison_interval": [
+    2023,
+    2024
+  ],
+  "funding": {
+    "_comment": "Steps 5-8 (research funding). Money is reported in constant 2020 PPP US$ (see README).",
+    "price_base_year": 2020,
+    "change_base_year": 2019,
+    "oecd": {
+      "oecd_gerd_sof_nzl_usa.csv": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_RDS_GERD@DF_GERD_SOF,1.0/NZL+USA..........?startPeriod=2010&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "oecd_gerd_tord_nzl_usa.csv": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_RDS_GERD@DF_GERD_TORD,1.0/NZL+USA..........?startPeriod=2010&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "oecd_gbard_nzl_usa.csv": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_RDS_GOV@DF_GBARD_NABS07,1.0/NZL+USA.......?startPeriod=2010&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "oecd_msti_nzl_usa.csv": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/NZL+USA.....?startPeriod=2010&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "oecd_msti_members.csv": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/AUS+AUT+BEL+CAN+CHL+COL+CRI+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+ISL+IRL+ISR+ITA+JPN+KOR+LVA+LTU+LUX+MEX+NLD+NZL+NOR+POL+PRT+SVK+SVN+ESP+SWE+CHE+TUR+GBR+USA+OECD.A.G+G_FB+G_FG+G_FA+G_FON.PT_B1GQ._Z._Z?startPeriod=2010&dimensionAtObservation=AllDimensions&format=csvfilewithlabels"
+    },
+    "statsnz_url": "https://www.stats.govt.nz/assets/Uploads/Research-and-development-survey/Research-and-development-survey-2024/Download-data/research-and-development-survey-2024.xlsx",
+    "ncses": {
+      "national_patterns": "https://ncses.nsf.gov/pubs/nsf26313/assets/data-tables/tables/nsf26313-tab{t:03d}.xlsx",
+      "national_patterns_tables": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "federal_funds": "https://ncses.nsf.gov/pubs/nsf26316/assets/data-tables/tables/nsf26316-tab{t:03d}.xlsx",
+      "federal_funds_tables": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        73,
+        77,
+        79,
+        81,
+        84,
+        85,
+        86,
+        87,
+        88
+      ]
+    },
+    "nz_estimates": {
+      "_comment": "Vote Business, Science and Innovation, Estimates of Appropriations (Budget year -> URL)",
+      "2019": "https://www.treasury.govt.nz/sites/default/files/2019-05/est19-v1-buscin.pdf",
+      "2020": "https://www.treasury.govt.nz/sites/default/files/2020-05/est20-v1-buscin.pdf",
+      "2021": "https://www.treasury.govt.nz/sites/default/files/2021-05/est21-v1-buscin.pdf",
+      "2022": "https://www.treasury.govt.nz/sites/default/files/2022-06/est22-v1-buscin.pdf",
+      "2023": "https://www.treasury.govt.nz/sites/default/files/2023-06/est23-v1-buscin.pdf",
+      "2024": "https://www.treasury.govt.nz/sites/default/files/2024-06/est24-v1-buscin.pdf",
+      "2025": "https://www.treasury.govt.nz/sites/default/files/2025-05/est25-v1-buscin.pdf",
+      "2026": "https://budget.govt.nz/budget/pdfs/estimates/v1/est26-v1-buscin.pdf"
+    },
+    "nz_budget_workbooks": {
+      "b23": "https://www.treasury.govt.nz/sites/default/files/2023-09/b23-expenditure-data.xlsx",
+      "b26": "https://www.budget.govt.nz/budget/excel/data/b26-expenditure-data.xlsx"
+    },
+    "_nz_budget_filter": "Sheet 'Raw Data'; Vote = 'Business, Science and Innovation'; Appropriation Name starts with 'Science, Innovation', 'Science, lnnovation' (sic, in source), 'Research, Science' or 'Targeted Business'",
+    "nz_budget_vintages": [
+      [
+        "b23",
+        2019,
+        2021
+      ],
+      [
+        "b26",
+        2022,
+        2027
+      ]
+    ],
+    "nz_budget_overlap_year": 2022,
+    "_nz_years": "NZ Budget data are June years (2020 = 1 Jul 2019 - 30 Jun 2020). Analysis labels them by start year to match OECD (2020 -> 2019/20 -> 2019).",
+    "nz_base_june_year": 2020
+  },
+  "opm": {
+    "_comment": "Step 3b: federal workforce before vs now, OPM Federal Workforce Data (EHRI status snapshot, last day of month; one row per employee).",
+    "api": "https://data.opm.gov/api/v1/files/employment/{yyyy}/{mm}/{version}/download",
+    "snapshots": {
+      "mid2023": [
+        "2023",
+        "06",
+        "4"
+      ],
+      "before": [
+        "2024",
+        "12",
+        "4"
+      ],
+      "dec2025": [
+        "2025",
+        "12",
+        "4"
+      ],
+      "now": [
+        "2026",
+        "08",
+        "1"
+      ]
+    },
+    "_units_comment": "science units by OPM agency_subelement_code; NASA and NSF and EPA are whole agencies",
+    "science_units": {
+      "HE38": "NIH",
+      "HE39": "CDC",
+      "HE36": "FDA",
+      "NF00": "NSF",
+      "NN*": "NASA",
+      "CM54": "NOAA",
+      "CM57": "NIST",
+      "IN08": "USGS",
+      "EP00": "EPA",
+      "DN00": "DOE (excl. FERC)",
+      "AG03": "USDA Agricultural Research Service",
+      "AG22": "USDA National Institute of Food and Agriculture"
+    },
+    "_snapshots_comment": "mid2023 and dec2025 are used only by the job-loss count (step 1d: same window as NZ; split by year); step 3b compares before vs now."
+  },
+  "nz_psc": {
+    "_comment": "Step 3c. PSC overwrites these files at each release (next: 30 Jun 2026 data on 15 Oct 2026); archived copies are in data/raw/nzpsc/.",
+    "files": {
+      "Data-Drilldownin-3.csv": "https://www.publicservice.govt.nz/assets/Data-Drilldownin-3.csv",
+      "Five-year-trend.csv": "https://www.publicservice.govt.nz/assets/Five-year-trend.csv",
+      "Departmental-FTE-changes-v2.csv": "https://www.publicservice.govt.nz/assets/Departmental-FTE-changes-v2.csv",
+      "Department-occupation-trendin.csv": "https://www.publicservice.govt.nz/assets/Census/Workforce-Data-CSV-files-2025/Department-occupation-trendin.csv",
+      "Crown-entity-FTE-changes-v3.csv": "https://www.publicservice.govt.nz/assets/Crown-entity-FTE-changes-v3.csv"
+    }
+  },
+  "herd": {
+    "_comment": "NCSES Higher Education R&D Survey FY2024 (nsf26304), table 9: university R&D expenditures by field, FYs 2010-24.",
+    "url": "https://ncses.nsf.gov/pubs/nsf26304/assets/data-tables/tables/nsf26304-tab009.xlsx",
+    "file": "data/raw/ncses/nsf26304-tab009.xlsx"
+  },
+  "phd": {
+    "_comment": "PhD pipeline. US: NCSES Survey of Graduate Students and Postdoctorates 2024 (nsf26307), tables 1-7 (doctoral students by citizenship, SEH fields, 2017-2024) and 1-10 (first-time full-time doctoral students). NZ: Education Counts provider-based enrolments 2025, table ENR.10 (doctorates, universities, domestic vs international, all fields, 2016-2025). Newest US indicators (fall 2025, fall 2026) are transcribed in data/manual/us_phd_recent_indicators.csv.",
+    "us_gss_zip_url": "https://ncses.nsf.gov/pubs/nsf26307/assets/data-tables/nsf26307-data-tables-tables-excels.zip",
+    "us_gss_zip": "data/raw/ncses/nsf26307-data-tables-tables-excels.zip",
+    "nz_enrolments_url": "https://www.educationcounts.govt.nz/statistics/tertiary-participation/provider-based-enrolments-2025.xlsx",
+    "nz_enrolments_file": "data/raw/nz/nz_provider_based_enrolments_2025.xlsx"
+  },
+  "qcew": {
+    "_comment": "Step 2b: QCEW annual averages by area for private R&D firms, to locate the 2019-2024 rise in BLS CES6054171501/1401. URL pattern: api_url.format(year=, naics=). 2025 annual averages are the first release (Sep 2026).",
+    "api_url": "https://data.bls.gov/cew/data/api/{year}/a/industry/{naics}.csv",
+    "titles_url": "https://data.bls.gov/cew/doc/titles/area/area_titles.csv",
+    "years": [
+      2019,
+      2024,
+      2025
+    ],
+    "industries": [
+      "541715",
+      "541714"
+    ]
+  },
+  "nz_bed": {
+    "_comment": "Step 2 (NZ counterpart to BLS): Stats NZ Business Employment Data, filled jobs by industry, seasonally adjusted, quarterly.",
+    "url": "https://www.stats.govt.nz/assets/Uploads/Business-employment-data/Business-employment-data-June-2026-quarter/Download-data/business-employment-data-june-2026-quarter.zip",
+    "raw_file": "data/raw/statsnz/business-employment-data-june-2026-quarter.zip",
+    "industries": [
+      "Education and Training",
+      "Professional, Scientific and Technical Services",
+      "Public Administration and Safety",
+      "Total Industry"
+    ],
+    "cuts_marker": "2023-09-01",
+    "_marker_comment": "NZ marker = Sep 2023 quarter, the last quarter before the new government (sworn in 27 Nov 2023; 2024 savings programme). Not Dec 2023: that quarter holds temporary election staff (14 Oct 2023 general election), which would inflate the base. US marker = bls.baseline_month (Jan 2025)."
+  },
+  "job_tally": {
+    "_comment": "Step 1d: science jobs lost, NZ (Save Science Coalition definition, since 2023) vs US (same definition, since Jan 2025). Populations are for per-million scaling.",
+    "population": {
+      "NZ": {
+        "value": 5320000,
+        "ref": "Stats NZ estimated resident population, 30 June 2025 (~5.32 million; rounded)"
+      },
+      "US": {
+        "value": 341800000,
+        "ref": "US Census Bureau Vintage 2025 estimate, 1 July 2025 (341.8 million)"
+      }
+    },
+    "nz_file": "data/processed/science_job_losses_nz.csv",
+    "us_nonfederal_file": "data/manual/science_job_losses_us_nonfederal.csv",
+    "_window": "Both countries: 30 June 2023 to latest (US federal: OPM Jun 2023 -> Aug 2026; NZ: Save Science 2023/24 tables onward). A 2025-onward comparison is also reported."
+  },
+  "save_science": {
+    "_comment": "Save Science Coalition job-loss tables; transcribed line by line into data/manual/science_job_losses_nz.csv (step 1d)",
+    "files": {
+      "data/raw/nz/save_science/save_science_report_2024-07.pdf": "https://scientists.org.nz/resources/Documents/PressReleases/(For%20print%20-%20updated)%20Save%20Science%20Report.pdf",
+      "data/raw/nz/save_science/save_science_job_loss_update_20250212.pdf": "https://scientists.org.nz/resources/Documents/Save%20Science/20250212%20-%20FINAL%20-%20Update%20to%20Science%20Under%20Threat%20job%20loss%20table.pdf"
+    }
+  },
+  "source_pages": {
+    "_comment": "archived web pages behind data/manual tables (checked offline); NCES page content varies slightly between loads",
+    "data/raw/sources/nces_digest_dt24_314.10.html": "https://nces.ed.gov/programs/digest/d24/tables/dt24_314.10.asp",
+    "data/raw/sources/crs_R43341_2026-05-18.html": "https://www.everycrsreport.com/files/2026-05-18_R43341_3cc14d4f8e161830185f61cc3883386300b058ba.html",
+    "data/raw/sources/aas_fy2026_nsf_nasa_doe.html": "https://aas.org/posts/news/2026/01/congress-passes-fiscal-year-2026-spending-bills-nsf-nasa-and-doe"
+  },
+  "fractional": {
+    "_comment": "Step 11: part-time / fractional appointments. NZ universities: MoE HNR.3/HNR.4 (part-time includes staff employed full-time for only part of the year). US universities: IPEDS EAP, same R1/R2 panel as step 1b (1 Nov snapshot). US government: OPM work schedule at the research-performing agencies. NZ government: annual reports (data/manual/nz_cri_parttime.csv).",
+    "nz_year": 2025,
+    "us_year": 2024,
+    "opm_snapshots": [
+      "before",
+      "now"
+    ],
+    "opm_research_units": {
+      "AG03": "USDA Agricultural Research Service",
+      "IN08": "USGS",
+      "CM54": "NOAA",
+      "CM57": "NIST",
+      "HE38": "NIH",
+      "HE39": "CDC"
+    },
+    "opm_part_time_codes": [
+      "PART-TIME",
+      "PART-TIME SEASONAL",
+      "PART-TIME JOB SHARER",
+      "PHASED EMPLOYMENT/PHASED RETIREMENT"
+    ]
+  },
+  "rd_intensity": {
+    "_comment": "Step 12: R&D spending as % of GDP (OECD MSTI). G = total GERD; G_FB/G_FG/G_FA/G_FON = GERD financed by business, government, rest of world, higher education + private non-profit. Figure countries in 'figure_countries' (the OECD total is in Table S5 only: weighted by economy size it is close to the US); all 38 members in Table S5 and in the unweighted median (each country's gaps between reported years filled by linear interpolation; median shown for years with at least 'median_min_countries' members).",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/AUS+AUT+BEL+CAN+CHL+COL+CRI+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+ISL+IRL+ISR+ITA+JPN+KOR+LVA+LTU+LUX+MEX+NLD+NZL+NOR+POL+PRT+SVK+SVN+ESP+SWE+CHE+TUR+GBR+USA+OECD.A.G+G_FB+G_FG+G_FA+G_FON.PT_B1GQ._Z._Z?startPeriod=2010&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+    "raw_file": "data/raw/oecd/oecd_msti_members.csv",
+    "member_names": {
+      "AUS": "Australia",
+      "AUT": "Austria",
+      "BEL": "Belgium",
+      "CAN": "Canada",
+      "CHL": "Chile",
+      "COL": "Colombia",
+      "CRI": "Costa Rica",
+      "CZE": "Czechia",
+      "DNK": "Denmark",
+      "EST": "Estonia",
+      "FIN": "Finland",
+      "FRA": "France",
+      "DEU": "Germany",
+      "GRC": "Greece",
+      "HUN": "Hungary",
+      "ISL": "Iceland",
+      "IRL": "Ireland",
+      "ISR": "Israel",
+      "ITA": "Italy",
+      "JPN": "Japan",
+      "KOR": "Korea",
+      "LVA": "Latvia",
+      "LTU": "Lithuania",
+      "LUX": "Luxembourg",
+      "MEX": "Mexico",
+      "NLD": "Netherlands",
+      "NZL": "New Zealand",
+      "NOR": "Norway",
+      "POL": "Poland",
+      "PRT": "Portugal",
+      "SVK": "Slovak Republic",
+      "SVN": "Slovenia",
+      "ESP": "Spain",
+      "SWE": "Sweden",
+      "CHE": "Switzerland",
+      "TUR": "Türkiye",
+      "GBR": "United Kingdom",
+      "USA": "United States",
+      "OECD": "OECD total"
+    },
+    "figure_countries": [
+      "NZL",
+      "USA",
+      "AUS",
+      "DNK",
+      "FIN",
+      "IRL",
+      "ISR"
+    ],
+    "split_year": 2023,
+    "median_min_countries": 30
+  }
+}

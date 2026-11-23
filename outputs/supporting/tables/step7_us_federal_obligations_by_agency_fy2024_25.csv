@@ -1,0 +1,33 @@
+agency,type,fy2024,fy2025,pct_nominal_2024_25
+All agencies,total_rd,194242643,194055664,-0.096260531216108
+All agencies,basic,47493585,45361068,-4.490115875649314
+All agencies,applied,52062246,49879449,-4.192667753903667
+All agencies,development,94686812,98815147,4.359989435487588
+Department of Agriculture,total_rd,3493309,3293995,-5.705593178273094
+Department of Agriculture,basic,1555396,1499495,-3.594004356446845
+Department of Agriculture,applied,1643281,1510094,-8.10494370713225
+Department of Agriculture,development,294633,284406,-3.471097942185697
+Department of Commerce,total_rd,2664969,9848169,269.5415969191386
+Department of Commerce,basic,355423,298057,-16.14020477009085
+Department of Commerce,applied,1578983,1591253,0.7770824638390739
+Department of Commerce,development,730562,7958860,989.416093363739
+Department of Defense,total_rd,97856147,93352986,-4.601817196011204
+Department of Defense,basic,4692643,3013668,-35.7788777028212
+Department of Defense,applied,8494073,8225769,-3.158720204076415
+Department of Defense,development,84669431,82113549,-3.018659709665461
+Department of Energy,total_rd,16893433,16031439,-5.102538957001812
+Department of Energy,basic,6681089,6814866,2.0023232739453167
+Department of Energy,applied,7154199,6548697,-8.463589005561634
+Department of Energy,development,3058144,2667875,-12.761629275796038
+National Institutes of Health,total_rd,44508166,44129381,-0.8510460754550087
+National Institutes of Health,basic,22656084,22342687,-1.3832796523882918
+National Institutes of Health,applied,21852081,21786695,-0.2992209300340831
+National Institutes of Health,development,0,0,NA
+National Aeronautics and Space Administration,total_rd,10904550,10936174,0.29000738223952105
+National Aeronautics and Space Administration,basic,4356036,4413316,1.3149569930092309
+National Aeronautics and Space Administration,applied,1805165,1724663,-4.4595369398365285
+National Aeronautics and Space Administration,development,4743349,4798195,1.1562716553220165
+National Science Foundation,total_rd,6995225,6825141,-2.4314300111861975
+National Science Foundation,basic,5804939,5608162,-3.3898202892399087
+National Science Foundation,applied,1190286,1216979,2.2425702730268116
+National Science Foundation,development,0,0,NA
