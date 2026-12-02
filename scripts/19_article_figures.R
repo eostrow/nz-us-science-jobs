@@ -389,7 +389,7 @@ fig1 <- lettered(list(f8a, f8b), ncol = 2, align = "h", axis = "tb", rel_widths 
 finish(fig1, "fig1_rd_share_of_gdp", paste0(
   "(A) Total R&D spending as a percentage of gross domestic product (GDP), 2010 to the latest available year. New Zealand and the ",
   "United States are shown with thick lines. The other countries are small advanced economies with populations similar to New ",
-  "Zealand's (Denmark, Finland, Ireland, Israel), plus Australia. The dashed line is the median of the OECD member countries, shown ",
+  "Zealand's (Denmark, Finland, Ireland), plus Australia. The dashed line is the median of the OECD member countries, shown ",
   "for years in which at least ", ri$min_n, " members reported. Data for all ", ri$n_members, " OECD members are in Table S1. (B) R&D ",
   "spending in ", ri$split_year, ", by source of funds. Labels give total R&D and the part paid for by government, both as a ",
   "percentage of GDP. Sources of funds are not available for Australia. Data: OECD, Main Science and Technology Indicators ",
@@ -566,7 +566,7 @@ sources <- list(
 captions[["fig1_rd_share_of_gdp"]] <- paste0(
   "Figure 1. Government share of R&D as a percentage of GDP. (A) Total R&D spending as a percentage of gross domestic product (GDP) from ",
   "2010 to the latest available year. New Zealand and the United States are shown with thick lines. The other countries are small ",
-  "advanced economies with populations of similar size to New Zealand (Denmark, Finland, Ireland and Israel), plus Australia. The dashed ",
+  "advanced economies with populations of similar size to New Zealand (Denmark, Finland and Ireland), plus Australia. The dashed ",
   "line is the median of the OECD member countries. It is shown for years in which at least ", ri$min_n, " members reported. Data for all ",
   ri$n_members, " OECD countries are presented in Table S1. (B) R&D spending for these countries in ", ri$split_year, ", broken down by ",
   "source of funds. Labels to the right of the bars give the total (top) and the government-funded share (bottom) as percentages of GDP. ",

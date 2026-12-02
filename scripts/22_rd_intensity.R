@@ -82,7 +82,7 @@ note("NZ rank among ", nrow(mem), " members: total GERD ", nzr$rank_gerd, " (", 
 # ---- figure data: figure countries -----------------------------------------------------------------------------
 d <- dall |> filter(area %in% figc)
 cols <- c("New Zealand" = "#2a78d6", "United States" = "#6b6b66", "OECD total" = "black",
-          "Australia" = "#c9a227", "Denmark" = "#b4501f", "Finland" = "#2e8b57", "Ireland" = "#8a5fbf", "Israel" = "#c05780")
+          "Australia" = "#c9a227", "Denmark" = "#b4501f", "Finland" = "#2e8b57", "Ireland" = "#8a5fbf")
 MED_COL <- "black"
 line_panel <- function(m, gap, ylim, brk, fmt, ylab) {
   t <- d |> filter(measure == m) |> mutate(country = factor(country, levels = names(cols)),
