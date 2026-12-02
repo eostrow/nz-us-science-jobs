@@ -4,7 +4,7 @@ These notes cover definitions, counting rules and checks that are too detailed f
 Figure and table numbers are the article's. Data sources for each figure are in `outputs/article/data_sources.md`,
 and the input files and scripts behind each figure are in `docs/DATA_BY_ARTICLE_FIGURE.md`.
 
-## R&D spending as a percentage of GDP (Fig 1, Table S1)
+## R&D spending as a percentage of GDP (Fig 1, Fig S1, Table S1)
 
 - **Measures.** Total R&D is gross domestic expenditure on R&D (GERD) from all sources (OECD measure G). Panel B splits it by
   source of funds: business (G_FB), government (G_FG), rest of the world (G_FA), and higher education plus private non-profit
@@ -65,10 +65,10 @@ and the input files and scripts behind each figure are in `docs/DATA_BY_ARTICLE_
   include contractors, research associates or subsidiaries (Table S3). Levels cannot be compared between institutes, but the
   percentage change within an institute can. AgResearch data begin on 30 June 2022. NIWA does not publish a staff total.
 - **US.** Headcounts come from OPM Federal Workforce Data monthly employment files (snapshots June 2023, December 2024, December
-  2025 and August 2026). STEM occupations (Fig S3) are OPM's science, engineering, technology and mathematics occupation groups.
+  2025 and August 2026). STEM occupations (Fig S4) are OPM's science, engineering, technology and mathematics occupation groups.
   NZ does not publish agency-level counts of STEM occupations or doctorate holders.
 
-## University staff (Fig 4, Table S4, Fig S1)
+## University staff (Fig 4, Table S4, Fig S2)
 
 - **NZ.** Ministry of Education tertiary workforce statistics, Table HNR.2, all eight universities, all fields of study. The
   Ministry rounds every cell to the nearest 5, and notes that the boundary between senior lecturers and lecturers is reported
@@ -82,13 +82,13 @@ and the input files and scripts behind each figure are in `docs/DATA_BY_ARTICLE_
 - **Headcount, not FTE.** Fig 4 plots headcounts in both countries. The NCES convention for FTE (full-time plus one-third of
   part-time) is an assumption, not a measured value, so it was not used. NZ full-time equivalents, which the Ministry reports
   directly, are given in Table S4.
-- **Reclassification check (Fig S1).** For each university and staff category, a series is flagged if staff change by more than 100
+- **Reclassification check (Fig S2).** For each university and staff category, a series is flagged if staff change by more than 100
   people and more than 50% between consecutive years, or rise from zero by more than 100. Such jumps are consistent with staff being
   moved between IPEDS categories or with reporting units being merged. They are also consistent with genuine large-scale hiring, so
   the flag cannot separate the two, and the thresholds are a choice. A flagged university is removed from that category only. All
   277 universities are kept in Fig 4B. NZ publishes national totals only, so the check cannot be run there.
 
-## Full-time employment (Fig 5, Fig S2, Tables S5–S7)
+## Full-time employment (Fig 5, Fig S3, Tables S5–S7)
 
 - **NZ universities.** The Ministry counts staff as full-time only if they were employed full-time for the whole year. Staff who
   joined or left during the year are therefore counted as not full-time, so NZ full-time percentages are lower limits. The mean FTE of

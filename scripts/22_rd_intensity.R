@@ -87,14 +87,18 @@ MED_COL <- "black"
 line_panel <- function(m, gap, ylim, brk, fmt, ylab) {
   t <- d |> filter(measure == m) |> mutate(country = factor(country, levels = names(cols)),
                                            main = country %in% c("New Zealand", "United States", "OECD total"))
+  # break the line where a country has no data for more than 2 consecutive years (NZ reports every second year)
+  gaps <- t |> arrange(country, year) |> mutate(nxt = lead(year), .by = country) |> filter(nxt - year > 2) |>
+    transmute(country, main, year = (year + nxt) / 2, pct_gdp = NA_real_)
+  t <- bind_rows(t, gaps)
   md <- med |> filter(measure == m)
-  lab <- bind_rows(t |> slice_max(year, by = country) |> transmute(label = as.character(country), year, pct_gdp, col = cols[label]),
+  lab <- bind_rows(t |> filter(!is.na(pct_gdp)) |> slice_max(year, by = country) |> transmute(label = as.character(country), year, pct_gdp, col = cols[label]),
                    md |> slice_max(year) |> transmute(label = "OECD median", year, pct_gdp = median, col = MED_COL)) |>
     arrange(pct_gdp) |> mutate(y = accumulate(pct_gdp, \(prev, cur) max(cur, prev + gap)))
   ggplot(t, aes(year, pct_gdp)) +
     geom_line(data = md, aes(year, median), inherit.aes = FALSE, colour = MED_COL, linewidth = 1.3, linetype = "22") +
     geom_line(aes(colour = country, group = country, linewidth = main, linetype = country == "OECD total")) +
-    geom_point(aes(colour = country, size = main)) +
+    geom_point(data = \(x) filter(x, !is.na(pct_gdp)), aes(colour = country, size = main)) +
     geom_text(data = lab, aes(year, y, label = label), colour = lab$col, hjust = -0.12, size = 3.2) +
     scale_colour_manual(values = cols, guide = "none") +
     scale_linewidth_manual(values = c(`FALSE` = 0.6, `TRUE` = 1.6), guide = "none") +
@@ -111,6 +115,8 @@ med_vline <- function(x) list(geom_vline(xintercept = x, colour = MED_COL, linet
 
 # ---- Fig 1 (all sources): A over time, B who pays -----------------------------------------------------------------
 pA <- line_panel("G", 0.17, c(0, NA), 0:7, \(x) paste0(x, "%"), "R&D spending, % of GDP")
+# Fig S1: government-funded R&D only (G_FG), same countries; Australia reports no split by source of funds
+pGov <- line_panel("G_FG", 0.035, c(0, NA), seq(0, 1.2, 0.2), \(x) paste0(x, "%"), "Government-funded R&D, % of GDP")
 # government first, so each government segment starts at zero and is comparable across countries
 fun <- c(G_FG = "Government", G_FB = "Business", G_FON = "Universities and non-profits", G_FA = "Overseas")
 fcol <- c("Business" = "#3d3d3a", "Government" = "#2a78d6", "Overseas" = "#9bbbe6", "Universities and non-profits" = "#c9c9c4")
@@ -140,6 +146,6 @@ gb <- d |> filter(year == SY, measure %in% c("G", "G_FG")) |> select(country, me
 write_csv(gb |> arrange(-G_FG) |> transmute(country, year = SY, total_gerd_pct_gdp = G, gov_financed_pct_gdp = G_FG, gov_share_of_gerd_pct = share),
           "outputs/supporting/tables/step12_rd_government_financed.csv")
 
-saveRDS(list(total = pA, split = pB, split_year = SY, median_sy = med_sy,
+saveRDS(list(total = pA, split = pB, gov = pGov, split_year = SY, median_sy = med_sy,
              n_members = nrow(mem), min_n = cfg$median_min_countries), "data/processed/ggplot_rd_intensity.rds")
 writeLines(log_lines, "outputs/supporting/validation_report_rd_intensity.txt")

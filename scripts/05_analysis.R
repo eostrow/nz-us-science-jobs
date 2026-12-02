@@ -209,7 +209,7 @@ sens <- all_chg |> left_join(excl_chg, by = c("category", "interval")) |>
          range = sprintf("%+.1f%% to %+.1f%%", pmin(pct_all, pct_excl_flagged), pmax(pct_all, pct_excl_flagged)),
          sign_robust = sign(pct_all) == sign(pct_excl_flagged))
 TAB(sens, "step1b_us_sensitivity_reporting_breaks.csv")
-# Yearly series, all institutions vs flagged institution-categories excluded (article Fig S1)
+# Yearly series, all institutions vs flagged institution-categories excluded (article Fig S2)
 idx <- function(d, version) d |> summarise(v = sum(v), n_inst = n_distinct(UNITID), .by = c(category, year)) |>
   arrange(category, year) |> mutate(pct = pct(v, first(v)), .by = category) |> mutate(version = version)
 sens_series <- bind_rows(idx(mi, "All institutions"),

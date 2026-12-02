@@ -10,7 +10,7 @@ Python downloads the public data and reshapes them. All statistics and figures a
 
 | Path | Contents |
 |---|---|
-| `outputs/article/figures/` | Article figures (Figs 1–9, S1–S3) |
+| `outputs/article/figures/` | Article figures (Figs 1–9, S1–S4) |
 | `outputs/article/tables/` | Supplementary tables (S1–S9) as CSV; Tables S5–S7 also as Word |
 | `outputs/article/captions.md` | Figure legends and table captions |
 | `outputs/article/data_sources.md` | Data sources for each figure (for the Methods) |
@@ -49,15 +49,15 @@ Each analysis script writes a validation report to `outputs/supporting/` and sto
 
 | Output | Scripts |
 |---|---|
-| Fig 1, Table S1 (R&D spending as % of GDP) | `22_rd_intensity.R` |
+| Fig 1, Fig S1, Table S1 (R&D spending as % of GDP) | `22_rd_intensity.R` |
 | Fig 2, Table S2 (science job losses) | `17a_extract_save_science.py`, `09_extract_opm.py`, `17_job_loss_tally.R` |
 | Fig 3, Table S3 (government science jobs) | `09_extract_opm.py`, `17_job_loss_tally.R` |
-| Fig 4, Table S4, Fig S1 (university staff) | `02_extract_nz.py`, `03_extract_us_ipeds.py`, `05_analysis.R` |
-| Fig 5, Fig S2, Tables S5–S7 (full-time employment) | `20_extract_fractional.py`, `21_fractional_appointments.R` |
+| Fig 4, Table S4, Fig S2 (university staff) | `02_extract_nz.py`, `03_extract_us_ipeds.py`, `05_analysis.R` |
+| Fig 5, Fig S3, Tables S5–S7 (full-time employment) | `20_extract_fractional.py`, `21_fractional_appointments.R` |
 | Fig 6 (doctoral students) | `14_extract_phd.py`, `15_phd_pipeline.R` |
 | Fig 7, Table S8 (research funding) | `07a_filter_nz_budget.py`, `06_extract_funding.py`, `08_funding_analysis.R` |
 | Fig 8, Table S9 (changes since January 2025) | `18_since_2025.R` |
-| Fig 9, Fig S3 (government science workforce) | `09_extract_opm.py`, `10_opm_analysis.R`, `11_nz_workforce_analysis.R` |
+| Fig 9, Fig S4 (government science workforce) | `09_extract_opm.py`, `10_opm_analysis.R`, `11_nz_workforce_analysis.R` |
 
 `scripts/19_article_figures.R` assembles the article figures from panels saved by these scripts and writes the captions.
 `scripts/make_tables_docx.js` builds the Word version of Tables S5–S7 (needs Node.js and the `docx` package; not run by `run_all.sh`).

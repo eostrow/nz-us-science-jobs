@@ -36,15 +36,19 @@ One source per point in Table S9.
 
 NZ: Te Kawa Mataaho Public Service Commission, Workforce data: workforce size, Departmental FTE changes and Crown entity FTE changes (publicservice.govt.nz/data/workforce-data/public-sector-composition/workforce-size); Crown research institute annual reports (Table S3). US: US Office of Personnel Management, Federal Workforce Data, monthly employment files (data.opm.gov/explore-data/data/data-downloads).
 
-## figS1_us_staff_reclassification_check
+## figS1_government_funded_rd
+
+As Fig 1.
+
+## figS2_us_staff_reclassification_check
 
 National Center for Education Statistics, Integrated Postsecondary Education Data System (IPEDS), complete data files (nces.ed.gov/ipeds/datacenter), Human Resources component (Employees by Assigned Position, EAP; Fall Staff, S).
 
-## figS2_full_time_employment
+## figS3_full_time_employment
 
 As Fig 5.
 
-## figS3_government_science_workforce_full
+## figS4_government_science_workforce_full
 
 NZ: as Fig 9; Stats NZ, Research and development survey: 2024, Table 12 (stats.govt.nz/information-releases/research-and-development-survey-2024). US: US Office of Personnel Management, Federal Workforce Data, monthly employment files (data.opm.gov/explore-data/data/data-downloads).
 

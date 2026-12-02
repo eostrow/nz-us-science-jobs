@@ -136,8 +136,8 @@ tot1 <- jl$s1$layers[[3]]$data; tot2 <- jl$s2$layers[[3]]$data
 lim <- bind_rows(tot1, tot2) |> summarise(value = max(value) * 1.22, .by = metric) |> mutate(lab = factor("New Zealand", levels = levels(tot1$lab)))
 fs1a <- fs1a + geom_blank(data = lim, aes(value, lab), inherit.aes = FALSE)
 fs1b <- fs1b + geom_blank(data = lim, aes(value, lab), inherit.aes = FALSE)
-figS1 <- lettered(list(fs1a, fs1b), ncol = 1, align = "v", axis = "lr", rel_heights = c(1.18, 1))
-finish(figS1, "fig3_government_science_jobs", paste0(
+figS2 <- lettered(list(fs1a, fs1b), ncol = 1, align = "v", axis = "lr", rel_heights = c(1.18, 1))
+finish(figS2, "fig3_government_science_jobs", paste0(
   "Decrease in official staff counts at government science organisations, per million people and as a percentage of staff before the cuts. ",
   "Dark segments, change in official staff counts; pale segments, cuts announced since the last NZ count (Bioeconomy Science Institute ",
   "voluntary redundancies, confirmed February 2026; Callaghan Innovation staff without a confirmed transfer, proposed June 2026). ",
@@ -206,7 +206,7 @@ finish(fig3, "fig4_university_staff", paste0(
   "staff; rounded to the nearest 10)."), width = 13, height = 5.8)
 
 # =========================================================================================================
-# Fig S1: US university staff (Fig 4B) with and without institutions flagged for possible reclassification
+# Fig S2: US university staff (Fig 4B) with and without institutions flagged for possible reclassification
 # =========================================================================================================
 ss <- read_csv("outputs/supporting/tables/step1b_us_sensitivity_series.csv", show_col_types = FALSE) |>
   mutate(category = factor(category, levels = levels(uni$us_staff$data$category)))
@@ -220,7 +220,7 @@ n4 <- ss |> filter(version == "Flagged institutions excluded", year == 2016) |> 
 ch4 <- ss |> filter(year == max(year)) |> select(category, version, pct) |> pivot_wider(names_from = version, values_from = pct) |> arrange(category) |>
   mutate(lab = setNames(lab_us, cat_lv)[as.character(category)])
 figS4 <- lettered(list(fs4a, fs4b), ncol = 2, rel_widths = equal_widths(list(fs4a, fs4b), 13))
-finish(figS4, "figS1_us_staff_reclassification_check", paste0(
+finish(figS4, "figS2_us_staff_reclassification_check", paste0(
   "Sensitivity of US university staff trends (Fig 4B) to possible reclassification of staff. For each university and staff category, the ",
   "series was flagged if the number of staff changed by more than 100 people and by more than 50% between consecutive years (or rose from ",
   "zero by more than 100). Such jumps are consistent with staff being moved between IPEDS categories or reporting units being merged, but ",
@@ -315,15 +315,15 @@ finish(fig7, "fig9_government_science_workforce", paste0(
   "agencies, headcount, 31 December 2024 to 31 August 2026 (", SRC$opm, ")."), width = 12, height = 5.8)
 
 # =========================================================================================================
-# Fig S3: fuller workforce figures, NZ (A, adds the R&D survey) and US (B, adds STEM occupations, doctorates)
+# Fig S4: fuller workforce figures, NZ (A, adds the R&D survey) and US (B, adds STEM occupations, doctorates)
 # =========================================================================================================
 nzfull <- nzw$fig %+% nz_fd
 nzfull <- nzfull + scale_colour_manual(values = setNames(c("#2a78d6", "#2a78d6", "#8c8c8c"), strip_nz), guide = "none")
 fs2a <- titled(suppressMessages(nzfull) + labs(subtitle = NULL, x = "% change in staff"), "New Zealand") +
   theme(strip.text.y = element_text(size = 9), strip.clip = "off", plot.margin = margin(6, 30, 5, 8))
 fs2b <- titled(usw$fig + labs(subtitle = NULL), "United States")
-figS2 <- lettered(list(fs2a, fs2b), ncol = 1, align = "v", axis = "l", rel_heights = c(1.15, 1))
-finish(figS2, "figS3_government_science_workforce_full", paste0(
+figS3 <- lettered(list(fs2a, fs2b), ncol = 1, align = "v", axis = "l", rel_heights = c(1.15, 1))
+finish(figS3, "figS4_government_science_workforce_full", paste0(
   "Change in staff at government science organisations; thick lines, totals. (A) NZ: as Fig 9A, with government-sector R&D personnel ",
   "and researchers (FTE) from the Stats NZ R&D survey, survey years 2022 to 2024 (grey): ", SRC$rdsurvey, ". (B) US: all staff, staff in STEM ",
   "occupations (OPM science, engineering, technology and mathematics occupation groups) and staff whose highest degree is a doctorate, ",
@@ -331,14 +331,14 @@ finish(figS2, "figS3_government_science_workforce_full", paste0(
   ". NZ publishes no agency-level counts of STEM occupations or doctorate holders."), width = 12, height = 10)
 
 # =========================================================================================================
-# Fig S2: full-time employment by job category, NZ (A) and US (B); same x scale, same bar thickness
+# Fig S3: full-time employment by job category, NZ (A) and US (B); same x scale, same bar thickness
 # =========================================================================================================
 fr <- P("ggplot_fractional.rds")
 m7 <- theme(plot.margin = margin(6, 14, 5, 40))
 f7a <- titled(fr$nz, "New Zealand") + m7; f7b <- titled(fr$us, "United States") + m7
 fig8 <- lettered(list(f7a, f7b), ncol = 1, align = "v", axis = "lr",
                  rel_heights = fr$n_rows + 0.9 * fr$n_groups + 3.2)
-finish(fig8, "figS2_full_time_employment", paste0(
+finish(fig8, "figS3_full_time_employment", paste0(
   "Staff employed full-time, by job category. (A) NZ universities, 2025 (headcount): full-time staff are those employed full-time for the ",
   "whole year; staff who worked part-time, and staff employed full-time for only part of the year (for example, those who started or left ",
   "during the year), are not counted as full-time, so the shares are lower limits on full-time employment. Mean FTE of staff not employed ",
@@ -394,6 +394,10 @@ finish(fig1, "fig1_rd_share_of_gdp", paste0(
   "spending in ", ri$split_year, ", by source of funds. Labels give total R&D and the part paid for by government, both as a ",
   "percentage of GDP. Sources of funds are not available for Australia. Data: OECD, Main Science and Technology Indicators ",
   "(data-explorer.oecd.org); measures G, G_FB, G_FG, G_FA and G_FON, percentage of GDP."), width = 13, height = 6)
+
+# Fig S1: government-funded R&D as a share of GDP, same countries as Fig 1A (Australia reports no split by funder)
+figS1 <- titled(ri$gov, "Government-funded R&D")
+finish(figS1, "figS1_government_funded_rd", "Government-funded R&D as a percentage of GDP.", width = 6.8, height = 6)
 
 captions[["TableS5_us_instructional_staff_full_time"]] <- paste0(
   "Table S5. Instructional staff at US R1 and R2 research universities (N = 277), by tenure status and contract length, 1 November 2024 ",
@@ -512,23 +516,23 @@ captions[["fig9_government_science_workforce"]] <- paste0(
   "(A) Crown research institute staff counts are in Table S3. * Staff measure differs from the other institutes (headcount including ",
   "contractors, research associates or subsidiaries). AgResearch from 30 June 2022; NIWA publishes no staff total. (B) 31 December 2024 ",
   "to 31 August 2026.")
-captions[["figS3_government_science_workforce_full"]] <- paste0(
+captions[["figS4_government_science_workforce_full"]] <- paste0(
   "(A) As Fig 9A, with government-sector R&D personnel and researchers (FTE) from the R&D survey, survey years 2022 to 2024 (grey). ",
   "(B) 31 December 2024 to 31 August 2026; STEM occupations = science, engineering, technology and mathematics occupation groups; the top ",
   "row of the STEM panel is all STEM-occupation staff across the federal government. NZ publishes no agency-level counts of STEM ",
   "occupations or doctorate holders.")
-captions[["figS1_us_staff_reclassification_check"]] <- sub(paste0(" ", SRC$ipeds, ", Human Resources component (Employees by Assigned Position, EAP; Fall Staff, S)."),
-                                                           "", captions[["figS1_us_staff_reclassification_check"]], fixed = TRUE)
-captions[["figS1_us_staff_reclassification_check"]] <- sub("(A) All 277 R1 and R2 universities reporting in every year, as Fig 4B. (B) Flagged universities excluded; universities retained: ",
-                                                           "(B) Universities retained: ", captions[["figS1_us_staff_reclassification_check"]], fixed = TRUE)
-captions[["figS2_full_time_employment"]] <- paste0(
+captions[["figS2_us_staff_reclassification_check"]] <- sub(paste0(" ", SRC$ipeds, ", Human Resources component (Employees by Assigned Position, EAP; Fall Staff, S)."),
+                                                           "", captions[["figS2_us_staff_reclassification_check"]], fixed = TRUE)
+captions[["figS2_us_staff_reclassification_check"]] <- sub("(A) All 277 R1 and R2 universities reporting in every year, as Fig 4B. (B) Flagged universities excluded; universities retained: ",
+                                                           "(B) Universities retained: ", captions[["figS2_us_staff_reclassification_check"]], fixed = TRUE)
+captions[["figS3_full_time_employment"]] <- paste0(
   "(A) NZ universities, 2025 (headcount): staff count as full-time only if employed full-time for the whole year, so the shares are ",
   "lower limits. Mean FTE of staff not employed full-time, 2025: professors 0.50, senior lecturers 0.48, research staff 0.39. Government ",
   "research organisations: the part-time share each reports in its latest annual report giving one (GNS Science, June 2025; ESR and Plant ",
   "& Food Research, June 2023; Plant & Food Research's share is of salaried staff); the other Crown research institutes do not report it. ",
   "(B) US: R1 and R2 universities (N = 277), 1 November 2024, full-time as defined by each institution; NTT, not on tenure track; federal ",
   "research agencies (USDA Agricultural Research Service, USGS, NOAA, NIST, NIH, CDC), full-time work schedules, 31 December 2024.")
-stopifnot(!grepl("ipeds/datacenter", captions[["figS1_us_staff_reclassification_check"]], fixed = TRUE))
+stopifnot(!grepl("ipeds/datacenter", captions[["figS2_us_staff_reclassification_check"]], fixed = TRUE))
 
 msti <- paste0("OECD, Main Science and Technology Indicators, March 2026 edition (Excel workbook; also in the OECD Data Explorer, ",
                "data-explorer.oecd.org, dataflow DSD_MSTI@DF_MSTI)")
@@ -559,9 +563,10 @@ sources <- list(
     ", Tables 77 (by agency) and 85 (by performer). Conversion to constant 2020 US dollars at PPP: ", SRC$msti, "."),
   fig8_since_2025 = "One source per point in Table S9.",
   fig9_government_science_workforce = paste0("NZ: ", SRC$psc, "; Crown research institute annual reports (Table S3). US: ", SRC$opm, "."),
-  figS3_government_science_workforce_full = paste0("NZ: as Fig 9; ", SRC$rdsurvey, ". US: ", SRC$opm, "."),
-  figS1_us_staff_reclassification_check = paste0(SRC$ipeds, ", Human Resources component (Employees by Assigned Position, EAP; Fall Staff, S)."),
-  figS2_full_time_employment = "As Fig 5.")
+  figS4_government_science_workforce_full = paste0("NZ: as Fig 9; ", SRC$rdsurvey, ". US: ", SRC$opm, "."),
+  figS2_us_staff_reclassification_check = paste0(SRC$ipeds, ", Human Resources component (Employees by Assigned Position, EAP; Fall Staff, S)."),
+  figS3_full_time_employment = "As Fig 5.",
+  figS1_government_funded_rd = "As Fig 1.")
 # ---- legends in house style: full sentences with verbs, few commas; these replace the drafts above ----------------
 captions[["fig1_rd_share_of_gdp"]] <- paste0(
   "Figure 1. Government share of R&D as a percentage of GDP. (A) Total R&D spending as a percentage of gross domestic product (GDP) from ",
@@ -620,8 +625,14 @@ captions[["fig9_government_science_workforce"]] <- paste0(
   "June 2025. Asterisks mark institutes whose staff counts include contractors, research associates or subsidiaries. AgResearch data begin ",
   "on 30 June 2022, and NIWA does not publish a staff total. Staff counts for each institute are given in Table S3. (B) United States. ",
   "Changes run from 31 December 2024 to 31 August 2026.")
-captions[["figS1_us_staff_reclassification_check"]] <- paste0(
-  "Figure S1. Sensitivity of US university staff trends (Fig. 4B) to possible reclassification of staff. (A) All 277 universities are ",
+captions[["figS1_government_funded_rd"]] <- paste0(
+  "Figure S1. Government-funded R&D as a percentage of GDP. Values are the part of total R&D spending (Fig. 1A) that is financed by ",
+  "government. New Zealand and the United States are shown with thick lines. The dashed line is the median of the OECD member countries. ",
+  "It is shown for years in which at least ", ri$min_n, " members reported. Gaps in a line mark years in which a country did not report a ",
+  "breakdown by source of funds. Australia is not shown because it did not report this breakdown. Data for all ", ri$n_members,
+  " OECD countries are presented in Table S1.")
+captions[["figS2_us_staff_reclassification_check"]] <- paste0(
+  "Figure S2. Sensitivity of US university staff trends (Fig. 4B) to possible reclassification of staff. (A) All 277 universities are ",
   "included, as in Fig. 4B. (B) Universities whose staff numbers jumped in a category were removed from that category only. A jump was ",
   "defined as a change of more than 100 people and more than 50% between consecutive years, or a rise from zero of more than 100 people. ",
   "Such jumps are consistent with staff being moved between IPEDS categories or with reporting units being merged. They are also ",
@@ -629,8 +640,8 @@ captions[["figS1_us_staff_reclassification_check"]] <- paste0(
   "full-time professors and associate professors, 257 for research staff and 251 for part-time instructional staff. In total, 52 ",
   "universities were flagged in at least one category. From 2016 to 2024, research staff grew by 23% in A and by 13% in B. Part-time ",
   "instructional staff grew by 12% in A and by 3% in B. The other two categories differed by one percentage point. All values are headcounts.")
-captions[["figS2_full_time_employment"]] <- paste0(
-  "Figure S2. Percentage of staff employed full-time, by job category. (A) NZ universities in 2025 (headcount). Staff were counted as ",
+captions[["figS3_full_time_employment"]] <- paste0(
+  "Figure S3. Percentage of staff employed full-time, by job category. (A) NZ universities in 2025 (headcount). Staff were counted as ",
   "full-time only if they were employed full-time for the whole year, so these percentages are lower limits. Among staff not employed ",
   "full-time, the mean FTE was 0.50 for professors, 0.48 for senior lecturers and 0.39 for research staff. Percentages for government ",
   "research organisations are based on the part-time share each reported in its most recent annual report that gave one (GNS Science, June ",
@@ -638,8 +649,8 @@ captions[["figS2_full_time_employment"]] <- paste0(
   "institutes do not report this figure. (B) US R1 and R2 universities (N = 277) on 1 November 2024. Each institution defines full-time ",
   "status. NTT stands for not on the tenure track. For the federal research agencies (USDA Agricultural Research Service, USGS, NOAA, ",
   "NIST, NIH and CDC), full-time staff are those on full-time work schedules on 31 December 2024.")
-captions[["figS3_government_science_workforce_full"]] <- paste0(
-  "Figure S3. Full version of Fig. 9. (A) The panel repeats Fig. 9A and adds government-sector R&D personnel and researchers (full-time ",
+captions[["figS4_government_science_workforce_full"]] <- paste0(
+  "Figure S4. Full version of Fig. 9. (A) The panel repeats Fig. 9A and adds government-sector R&D personnel and researchers (full-time ",
   "equivalents) from the Stats NZ R&D survey for survey years 2022 to 2024 (grey). (B) Changes run from 31 December 2024 to 31 August ",
   "2026. STEM occupations are the science, engineering, technology and mathematics occupation groups. The top row of the STEM panel shows ",
   "all STEM-occupation staff across the federal government. NZ does not publish agency-level counts of STEM occupations or doctorate holders.")
