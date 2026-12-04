@@ -2,4 +2,5 @@ Members with data: 38 of 38
 CHECK funders sum to total GERD: max |difference| = 0.040 % of GDP (474 country-years); over 0.05: 
 CHECK total GERD % GDP vs earlier NZ/US download: max |difference| = 0.0000
 OECD unweighted median (members with data): G 2010 1.61 (n=34); G 2011 1.63 (n=36); G 2012 1.76 (n=37); G 2013 1.68 (n=37); G 2014 1.71 (n=38); G 2015 1.78 (n=38); G 2016 1.69 (n=38); G 2017 1.72 (n=38); G 2018 1.79 (n=37); G 2019 1.79 (n=37); G 2020 1.93 (n=37); G 2021 1.88 (n=36); G 2022 1.81 (n=36); G 2023 1.85 (n=35); G 2024 1.82 (n=31); G_FG 2010 0.53 (n=30); G_FG 2011 0.53 (n=35); G_FG 2012 0.56 (n=36); G_FG 2013 0.57 (n=36); G_FG 2014 0.55 (n=37); G_FG 2015 0.54 (n=37); G_FG 2016 0.48 (n=37); G_FG 2017 0.50 (n=37); G_FG 2018 0.53 (n=36); G_FG 2019 0.54 (n=36); G_FG 2020 0.59 (n=36); G_FG 2021 0.59 (n=35); G_FG 2022 0.56 (n=35); G_FG 2023 0.58 (n=34)
+Business-funded share of GERD rose in 27 of 37 members (median change +2.9 points); NZ +11.2, rank 8 of 37
 NZ rank among 38 members: total GERD 23 (2023), government-financed 28 of 37 (2023)

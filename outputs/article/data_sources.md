@@ -2,55 +2,55 @@
 
 ## fig1_rd_share_of_gdp
 
-OECD, Main Science and Technology Indicators, March 2026 edition (Excel workbook; also in the OECD Data Explorer, data-explorer.oecd.org, dataflow DSD_MSTI@DF_MSTI): GERD as a percentage of GDP (sheet G_XGDP) and GERD financed by business (G_FBXGDP), government (G_FGXGDP), the rest of the world (G_FAXGDP) and the higher education and private non-profit sectors (G_FONXGDP), as percentages of GDP; all 38 OECD members.
+Investment in research and development (Fig. 1, Fig. S1 and Table S1): Data were obtained from the OECD Main Science and Technology Indicators (MSTI) database (https://data-explorer.oecd.org), retrieved on 2 November 2026. The metrics used were gross domestic expenditure on R&D (GERD) as a percentage of GDP (measure G), and GERD financed by business (G_FB), government (G_FG), the rest of the world (G_FA) or the higher education and private non-profit sectors (G_FON), also as percentages of GDP. The exact query used is provided in the code repository (config.json, rd_intensity.source_url).
 
 ## fig2_job_losses
 
-Definitions. Science jobs follow the Save Science Coalition definition: all roles at government science agencies and research institutes, all roles in university science faculties, and science roles elsewhere in government. Narrow definition: confirmed losses in clearly identified science roles (NZ cuts at science agencies, research institutes and university science faculties; the change in US federal staff at 12 science agencies, 31 December 2024 to 31 August 2026; US university and laboratory layoffs in identifiable research units and centres, announced from July 2023). Where a source gives a range, the narrow count uses the low end. Broad definition: adds proposed cuts not yet carried out, university layoffs not broken down by role, research contractors, and staff in STEM occupations at federal agencies outside the 12 science agencies. Each announcement and its classification is listed in Table S2. Sources. NZ: Save Science Coalition job-loss tables, July 2024 and February 2025 (scientists.org.nz/Save-Science-Coalition); cuts announced after February 2025 from news reports and union statements. US: US Office of Personnel Management, Federal Workforce Data, monthly employment files (data.opm.gov/explore-data/data/data-downloads), 31 December 2024 and 31 August 2026; university and laboratory layoffs from news reports and institution statements. One source per row in Table S2. Population: NZ 5.32 million at 30 June 2025 (Stats NZ, National population estimates); US 341.8 million at 1 July 2025 (US Census Bureau, Vintage 2025 national population totals, census.gov/data/datasets/time-series/demo/popest/2020s-national-total.html).
+Recent job losses (Fig. 2): NZ data are from the Save Science Coalition's job-loss report (July 2024) and its update (February 2025) (https://scientists.org.nz/Save-Science-Coalition). Cuts announced after February 2025 were added from news reports and union statements. US federal job losses are from the Office of Personnel Management (OPM) Federal Workforce Data, employment files for 31 December 2024, 31 December 2025 and 31 August 2026 (https://data.opm.gov). US university job losses are from news reports and institution statements. Each announcement and its source are provided in Table S2. Population sizes were obtained from Stats NZ (estimate at 30 June 2025; https://stats.govt.nz/topics/population-estimates-and-projections) and the US Census Bureau (estimate at 1 July 2025, Vintage 2025; https://www.census.gov/data/datasets/time-series/demo/popest/2020s-national-total.html).
 
 ## fig3_government_science_jobs
 
-NZ: Crown research institute annual reports, 2022/23 to 2024/25 (Table S3); Callaghan Innovation: Te Kawa Mataaho Public Service Commission, Workforce data: workforce size, Departmental FTE changes and Crown entity FTE changes (publicservice.govt.nz/data/workforce-data/public-sector-composition/workforce-size). US: US Office of Personnel Management, Federal Workforce Data, monthly employment files (data.opm.gov/explore-data/data/data-downloads), 30 June 2023 and 31 August 2026. Population: NZ 5.32 million at 30 June 2025 (Stats NZ, National population estimates); US 341.8 million at 1 July 2025 (US Census Bureau, Vintage 2025 national population totals, census.gov/data/datasets/time-series/demo/popest/2020s-national-total.html).
+Job losses in government science organisations (Fig. 3): NZ staff counts were obtained from the research institutes' annual reports. Callaghan Innovation's count is from the Public Service Commission's workforce data (https://www.publicservice.govt.nz/data/workforce-data/public-sector-composition/workforce-size). US staff counts are from OPM's Federal Workforce Data, employment files for 30 June 2023 and 31 August 2026 (https://data.opm.gov). Staff counts for each institute, with links to the annual reports, are provided in Table S3. Population sizes are as for Fig. 2.
 
 ## fig4_university_staff
 
-NZ: Ministry of Education, Tertiary education workforce statistics (educationcounts.govt.nz/statistics/tertiary-staffing), Table HNR.2 (headcount by designation). US: National Center for Education Statistics, Integrated Postsecondary Education Data System (IPEDS), complete data files (nces.ed.gov/ipeds/datacenter), Human Resources component (Employees by Assigned Position, EAP; Fall Staff, S), 2016-2024 (headcount).
+Academic workforce (Fig. 4, Fig. S2 and Table S4): NZ data were obtained from the Ministry of Education's tertiary education workforce statistics (https://www.educationcounts.govt.nz/statistics/tertiary-staffing), Table HNR.2 (headcount by designation). US data were obtained from the National Center for Education Statistics (NCES) Integrated Postsecondary Education Data System (IPEDS), complete data files (https://nces.ed.gov/ipeds/datacenter), Human Resources component (Employees by Assigned Position, EAP; Fall Staff, S), 2016-2024 (headcount).
 
 ## fig5_full_time_comparison
 
-NZ universities: Ministry of Education, Tertiary education workforce statistics (educationcounts.govt.nz/statistics/tertiary-staffing), Tables HNR.2, HNR.3 and HNR.4. NZ government research organisations: GNS Science annual report 2025, p. 22; ESR annual report 2022/23, p. 36; Plant & Food Research annual report 2023, p. 69 (headcount from p. 3). US universities: National Center for Education Statistics, Integrated Postsecondary Education Data System (IPEDS), complete data files (nces.ed.gov/ipeds/datacenter), Employees by Assigned Position (EAP), 2024. US federal agencies: US Office of Personnel Management, Federal Workforce Data, monthly employment files (data.opm.gov/explore-data/data/data-downloads), December 2024 (work schedule).
+Full-time employment (Fig. 5, Fig. S3 and Tables S5-S7): NZ university data were obtained from the Ministry of Education's tertiary education workforce statistics (see above), Tables HNR.2, HNR.3 and HNR.4. NZ data for government research organisations were obtained from the GNS Science annual report 2025 (p. 22), the ESR annual report 2022/23 (p. 36) and the Plant & Food Research annual report 2023 (p. 69, with headcount from p. 3). US university data were obtained from NCES IPEDS, Employees by Assigned Position (EAP), 2024. US federal agency data are from OPM's Federal Workforce Data, employment file for 31 December 2024 (work schedule; https://data.opm.gov).
 
 ## fig6_phd_students
 
-NZ: Ministry of Education, Provider-based enrolments (educationcounts.govt.nz/statistics/tertiary-participation), Table ENR.10. US: National Center for Science and Engineering Statistics (NCSES), Survey of Graduate Students and Postdoctorates in Science and Engineering: Fall 2024 (ncses.nsf.gov/pubs/nsf26307), Table 1-7.
+PhD students (Fig. 6): NZ PhD enrolments were obtained from the Ministry of Education's provider-based enrolments (https://www.educationcounts.govt.nz/statistics/tertiary-participation), Table ENR.10. US doctoral enrolments were obtained from the National Center for Science and Engineering Statistics (NCSES) Survey of Graduate Students and Postdoctorates in Science and Engineering, Fall 2024, Table 1-7 (https://ncses.nsf.gov/pubs/nsf26307).
 
 ## fig7_research_funding
 
-NZ: The Treasury, Budget 2023 and Budget 2026 Data from the Estimates of Appropriations, expenditure data workbooks (treasury.govt.nz/publications/data/budget-2023-data-estimates-appropriations-2023-24; treasury.govt.nz/publications/data/budget-2026-data-estimates-appropriations-2026-27); fund classes in Table S8. US: NCSES, Federal Funds for Research and Development: Fiscal Years 2024-25 (ncses.nsf.gov/surveys/federal-funds-research-development/2024-2025), Tables 77 (by agency) and 85 (by performer). Conversion to constant 2020 US dollars at PPP: OECD, Main Science and Technology Indicators, GDP price index and purchasing power parities (data-explorer.oecd.org).
+Research funding (Fig. 7 and Table S8): NZ government science appropriations were obtained from the Treasury's Budget 2023 and Budget 2026 expenditure data workbooks (Data from the Estimates of Appropriations; https://www.treasury.govt.nz/publications/data/budget-2023-data-estimates-appropriations-2023-24 and https://www.treasury.govt.nz/publications/data/budget-2026-data-estimates-appropriations-2026-27). US data were obtained from the NCSES survey of Federal Funds for Research and Development, Fiscal Years 2024-25, Tables 77 (by agency) and 85 (by performer) (https://ncses.nsf.gov/surveys/federal-funds-research-development/2024-2025). Each country's spending was converted to constant 2020 US dollars at purchasing power parity (PPP), using the OECD's GDP price indices and purchasing power parities (https://data-explorer.oecd.org).
 
 ## fig8_since_2025
 
-One source per point in Table S9.
+Recent changes (Fig. 8 and Table S9): Diverse sources were compiled to analyse recent changes. Each data point and its source are listed in Table S9. Each is assigned to a confidence category: "official": the final figure from the agency or funder, "preliminary": the agency's or funder's own figure, which may still be revised, "announced": a plan announced by the agency or funder that has not yet taken effect, "estimated": data obtained from a university association, an education data organisation, a grant tracker, or a news report, or calculated from their figures.
 
 ## fig9_government_science_workforce
 
-NZ: Te Kawa Mataaho Public Service Commission, Workforce data: workforce size, Departmental FTE changes and Crown entity FTE changes (publicservice.govt.nz/data/workforce-data/public-sector-composition/workforce-size); Crown research institute annual reports (Table S3). US: US Office of Personnel Management, Federal Workforce Data, monthly employment files (data.opm.gov/explore-data/data/data-downloads).
+Government workforce (Fig. 9 and Fig. S4): NZ data are from the Public Service Commission's workforce data (see above) and the research institutes' annual reports (Table S3). Fig. S4 adds government-sector R&D personnel from the Stats NZ Research and Development Survey 2024, Table 12 (https://www.stats.govt.nz/information-releases/research-and-development-survey-2024). US data are from OPM's Federal Workforce Data, employment files for 31 December 2024 and 31 August 2026 (https://data.opm.gov).
 
 ## figS1_government_funded_rd
 
-As Fig 1.
+See Fig. 1.
 
 ## figS2_us_staff_reclassification_check
 
-National Center for Education Statistics, Integrated Postsecondary Education Data System (IPEDS), complete data files (nces.ed.gov/ipeds/datacenter), Human Resources component (Employees by Assigned Position, EAP; Fall Staff, S).
+See Fig. 4.
 
 ## figS3_full_time_employment
 
-As Fig 5.
+See Fig. 5.
 
 ## figS4_government_science_workforce_full
 
-NZ: as Fig 9; Stats NZ, Research and development survey: 2024, Table 12 (stats.govt.nz/information-releases/research-and-development-survey-2024). US: US Office of Personnel Management, Federal Workforce Data, monthly employment files (data.opm.gov/explore-data/data/data-downloads).
+See Fig. 9.
 
 ## TableS1_oecd_rd_intensity
 

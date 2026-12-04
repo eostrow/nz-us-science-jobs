@@ -10,6 +10,11 @@ and the input files and scripts behind each figure are in `docs/DATA_BY_ARTICLE_
   source of funds: business (G_FB), government (G_FG), rest of the world (G_FA), and higher education plus private non-profit
   (G_FON). All values are percentages of GDP. The sources sum to the total within 0.03 percentage points, and bar labels use the
   published totals. Australia does not report a breakdown by source to the OECD for these years.
+- **Change in source of funds (Table S1).** For each member, the business- and government-financed shares of GERD are compared
+  between the first year from 2010 with a breakdown by source of funds and the latest such year. Start years are 2010 for most
+  members (2011–2012 for six, 2014 for Costa Rica); latest years range from 2017 (Mexico) to 2025. The business-financed share rose in
+  27 of 37 members (median change +2.9 percentage points). In NZ it rose from 40.0% (2011) to 51.2% (2023), the 8th-largest increase,
+  while the government-financed share fell from 41.4% to 27.2%. UK changes include two series breaks (2014 and 2018) in business R&D.
 - **Data query.** OECD Main Science and Technology Indicators, dataflow `DSD_MSTI@DF_MSTI` (version 1.3), in the OECD Data
   Explorer (data-explorer.oecd.org). The SDMX query used is in `config.json` under `funding.oecd.oecd_msti_members.csv`. It
   covers the 38 members plus the OECD total, measures G, G_FB, G_FG, G_FA and G_FON, unit PT_B1GQ (% of GDP), from 2010.
@@ -147,7 +152,7 @@ was closed to most new international students from 2020 until 31 July 2022.
   - Official: the agency's or funder's final figure.
   - Preliminary: the agency's or funder's own figure, which may be revised.
   - Announced: a plan not yet carried out, such as a budget, an expected number of grants or a planned cut.
-  - Estimate: calculated by a third party (an association, tracker or news report) or from assumptions.
+  - Estimate: data obtained from a university association, an education data organisation, a grant tracker, or a news report, or calculated from their figures.
 - **Funding versus grants.** Annual funding is in real terms (adjusted for inflation), whereas money for new grants is nominal. A new
   grant round can therefore fall more steeply than the annual appropriation that pays for several overlapping rounds.
 - **NZ grant rounds.** The 2026 Marsden round is the last under the Marsden Fund Council, and the Health Research Council is to be

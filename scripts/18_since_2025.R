@@ -6,7 +6,7 @@
 #   official    = the agency's or funder's own final figure (OPM, BLS, Stats NZ, MoE, NIH award counts, MBIE round results)
 #   preliminary = the agency's or funder's own figure, subject to revision (FY2025 obligations, latest BLS months)
 #   announced   = a stated plan or expectation not yet carried out (budgets, expected grant numbers and success rates, cuts)
-#   estimate    = compiled by a third party (association, tracker such as Grant Witness, news report) or derived using assumptions
+#   estimate    = data from a university association, an education data organisation, a grant tracker (Grant Witness), or a news report, or calculated from their figures
 #
 # Inputs : outputs/supporting/tables (steps 1-8), data/processed (BLS, BED),
 #          data/manual/since2025_indicators.csv (researched indicators with sources; fig_key marks those in fig 9)

@@ -65,6 +65,19 @@ s5 <- lat("G") |> rename(gerd_year = year, gerd_pct_gdp = pct_gdp) |>
   left_join(lat("G_FG") |> select(area, gov_year = year, gov_financed_pct_gdp = pct_gdp), by = "area") |>
   left_join(dall |> filter(measure == "G") |> select(area, gov_year = year, gerd_in_gov_year = pct_gdp), by = c("area", "gov_year")) |>
   mutate(gov_share_of_gerd_pct = 100 * gov_financed_pct_gdp / gerd_in_gov_year) |> select(-gerd_in_gov_year)
+# change in who pays: business- and government-funded shares of GERD, first year from 2010 vs latest year with all three measures
+sh <- dall |> filter(measure %in% c("G", "G_FB", "G_FG")) |> select(area, year, measure, pct_gdp) |>
+  pivot_wider(names_from = measure, values_from = pct_gdp) |> filter(!is.na(G), !is.na(G_FB), !is.na(G_FG)) |>
+  mutate(bus = 100 * G_FB / G, gov = 100 * G_FG / G)
+shc <- sh |> summarise(share_start_year = min(year), share_end_year = max(year),
+                       business_share_start_pct = bus[year == min(year)], business_share_end_pct = bus[year == max(year)],
+                       gov_share_start_pct = gov[year == min(year)], .by = area) |>
+  mutate(business_share_change_pts = business_share_end_pct - business_share_start_pct)
+s5 <- s5 |> left_join(shc, by = "area") |>
+  mutate(gov_share_change_pts = gov_share_of_gerd_pct - gov_share_start_pct)
+stopifnot(with(s5, all(is.na(share_end_year) | share_end_year == gov_year)))   # latest share year = latest government-funded year
+s5 <- s5 |> select(-share_end_year) |>
+  relocate(business_share_start_pct, business_share_end_pct, business_share_change_pts, gov_share_start_pct, gov_share_change_pts, .after = share_start_year)
 mem <- s5 |> filter(area != "OECD")
 s5 <- s5 |> mutate(rank_gerd = if_else(area == "OECD", NA_integer_, as.integer(rank(-replace(gerd_pct_gdp, area == "OECD", NA), na.last = "keep"))),
                    rank_gov = if_else(area == "OECD" | is.na(gov_financed_pct_gdp), NA_integer_,
@@ -72,7 +85,13 @@ s5 <- s5 |> mutate(rank_gerd = if_else(area == "OECD", NA_integer_, as.integer(r
   arrange(area == "OECD", -gerd_pct_gdp)
 s5 <- bind_rows(s5, tibble(area = "MEDIAN", country = "OECD median (unweighted, latest year of each member)",
                            gerd_pct_gdp = median(mem$gerd_pct_gdp), gov_financed_pct_gdp = median(mem$gov_financed_pct_gdp, na.rm = TRUE),
-                           gov_share_of_gerd_pct = median(mem$gov_share_of_gerd_pct, na.rm = TRUE)))
+                           gov_share_of_gerd_pct = median(mem$gov_share_of_gerd_pct, na.rm = TRUE),
+                           business_share_change_pts = median(mem$business_share_change_pts, na.rm = TRUE),
+                           gov_share_change_pts = median(mem$gov_share_change_pts, na.rm = TRUE)))
+note("Business-funded share of GERD rose in ", sum(mem$business_share_change_pts > 0, na.rm = TRUE), " of ",
+     sum(!is.na(mem$business_share_change_pts)), " members (median change ", sprintf("%+.1f", median(mem$business_share_change_pts, na.rm = TRUE)),
+     " points); NZ ", sprintf("%+.1f", mem$business_share_change_pts[mem$area == "NZL"]), ", rank ",
+     rank(-mem$business_share_change_pts, na.last = "keep")[mem$area == "NZL"], " of ", sum(!is.na(mem$business_share_change_pts)))
 write_csv(s5 |> mutate(across(where(is.double), \(x) round(x, 2))) |> rename(country_code = area),   # ISO 3166 alpha-3; OECD/MEDIAN = summary rows
           "outputs/article/tables/TableS1_oecd_rd_intensity.csv")
 nzr <- s5 |> filter(area == "NZL")
