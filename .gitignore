@@ -23,3 +23,6 @@ data/processed/
 __pycache__/
 *.pyc
 ~$*
+
+# personal notes kept in the folder but not in git
+Extra references.rtf

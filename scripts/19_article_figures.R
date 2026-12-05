@@ -67,12 +67,12 @@ SRC <- list(
 nzl <- read_csv("data/processed/science_job_losses_nz.csv", show_col_types = FALSE)
 usl <- read_csv("data/manual/science_job_losses_us_nonfederal.csv", show_col_types = FALSE)
 tS1 <- bind_rows(
-  nzl |> transmute(country, organisation, roles_low, roles_high, status, date = as.character(date), counted_in = recode(count_in, central = "narrow", high = "broad only", excluded = "excluded"), source_title, source_url),
-  usl |> transmute(country, organisation, roles_low, roles_high, status, date = as.character(announce_date), counted_in = recode(count_in, central = "narrow", high = "broad only", excluded = "excluded"), source_title, source_url))
+  nzl |> transmute(country, organisation, roles_low, roles_high, status, date = as.character(date), counted_in = recode(count_in, central = "strict", high = "broad only", excluded = "excluded"), source_title, source_url),
+  usl |> transmute(country, organisation, roles_low, roles_high, status, date = as.character(announce_date), counted_in = recode(count_in, central = "strict", high = "broad only", excluded = "excluded"), source_title, source_url))
 write_csv(tS1, file.path(TOUT, "TableS2_job_loss_sources.csv"))
 captions[["TableS2_job_loss_sources"]] <- paste0(
   "Table S2. Science job losses from mid-2023 to 2026, one row per announcement, with its source (Fig 2). roles_low and roles_high, the ",
-  "range of roles stated by the source; status, as reported (e.g. confirmed, proposed); counted_in: narrow, counted in the narrow and broad ",
+  "range of roles stated by the source; status, as reported (e.g. confirmed, proposed); counted_in: strict, counted in the strict and broad ",
   "definitions (confirmed losses in clearly identified science roles); broad only, counted in the broad definition only (proposed cuts, ",
   "university layoffs not broken down by role, research contractors); excluded, listed for completeness but not counted (e.g. overlaps ",
   "with another row). US federal agency staff changes are from OPM and are not listed row by row.")
@@ -117,9 +117,9 @@ f1a <- titled(jl$by_sector + xs, "Science jobs lost, mid-2023 to 2026, by sector
 f1b <- titled(jl$by_period + xs, "Science jobs lost, by period")
 fig2 <- lettered(list(f1a, f1b), ncol = 1, align = "v", axis = "lr", rel_heights = c(1.15, 0.95))
 finish(fig2, "fig2_job_losses", paste0(
-  "Science jobs lost from mid-2023 to 2026 per million people. (A) By sector; bars, narrow definition; whiskers, broad definition ",
+  "Science jobs lost from mid-2023 to 2026 per million people. (A) By sector; bars, strict definition; whiskers, broad definition ",
   "(adds proposed cuts, university layoffs not broken down by role, research contractors, and STEM occupations ",
-  "outside the 12 US federal science agencies). (B) Narrow definition, by period of loss. Science jobs follow the Save Science Coalition ",
+  "outside the 12 US federal science agencies). (B) Strict definition, by period of loss. Science jobs follow the Save Science Coalition ",
   "definition: all roles at government science agencies and research institutes, all roles in university science faculties, and ",
   "science roles elsewhere in government. NZ: announced cuts. ", SRC$savesci, "; later cuts from news reports and union statements. ",
   "US: change in federal staff, 31 December 2024 to 31 August 2026 (", SRC$opm, "); university and laboratory layoffs announced from ",
@@ -479,10 +479,10 @@ captions[["fig1_rd_share_of_gdp"]] <- paste0(
   "plus Australia. OECD median: median of the member countries' values, shown for years in which at least ", ri$min_n, " members reported; ",
   "all ", ri$n_members, " members are in Table S1. (B) Sources of funds are not available for Australia.")
 captions[["fig2_job_losses"]] <- paste0(
-  "Science sector job losses in the US and NZ from mid-2023 to 2026. Bars, narrow definition: confirmed losses in clearly identified ",
+  "Science sector job losses in the US and NZ from mid-2023 to 2026. Bars, strict definition: confirmed losses in clearly identified ",
   "science roles. Whiskers, broad definition: adds proposed cuts, university layoffs not broken down by role, research contractors, and ",
   "STEM occupations outside the 12 US federal science agencies. University losses: NZ, all roles in university science faculties (Save ",
-  "Science definition); US, layoffs in university research units and centres, mostly grant-funded research staff. (B) Narrow ",
+  "Science definition); US, layoffs in university research units and centres, mostly grant-funded research staff. (B) Strict ",
   "definition, by period of loss.")
 captions[["fig3_government_science_jobs"]] <- paste0(
   "Definite, change in official staff counts; announced or proposed, cuts announced since the last NZ count (Bioeconomy Science ",
@@ -591,26 +591,29 @@ sources <- list(
   figS4_government_science_workforce_full = "See Fig. 9.")
 # ---- legends in house style: full sentences with verbs, few commas; these replace the drafts above ----------------
 captions[["fig1_rd_share_of_gdp"]] <- paste0(
-  "Figure 1. Government share of R&D as a percentage of GDP. (A) Total R&D spending as a percentage of gross domestic product (GDP) from ",
-  "2010 to the latest available year. New Zealand and the United States are shown with thick lines. The other countries are small ",
-  "advanced economies with populations of similar size to New Zealand (Denmark, Finland and Ireland), plus Australia. The dashed ",
-  "line is the median of the OECD member countries. It is shown for years in which at least ", ri$min_n, " members reported. Data for all ",
-  ri$n_members, " OECD countries are presented in Table S1. (B) R&D spending for these countries in ", ri$split_year, ", broken down by ",
-  "source of funds. Labels to the right of the bars give the total (top) and the government-funded share (bottom) as percentages of GDP. ",
-  "The breakdown by source of funds was not available for Australia.")
+  "Figure 1. Government share of R&D as a percentage of gross domestic product (GDP). (A) Total R&D spending as a percentage of ",
+  "GDP from 2010 to the latest available year. New Zealand and the United States are shown with thick lines. The other countries ",
+  "are small advanced economies with populations of similar size to New Zealand (Denmark, Finland, and Ireland), plus Australia. ",
+  "The dashed line is the median percentage for OECD member countries. It is shown for years in which at least ", ri$min_n, " ",
+  "members reported. Data for all ", ri$n_members, " OECD countries are provided in Table S1. A median is used in lieu of the ",
+  "OECD's total or a mean, because the latter metrics are heavily influenced by a few countries with large GDPs, such as the US. ",
+  "(B) R&D spending for these countries in ", ri$split_year, ", broken down by source of funds. Labels to the right of the ",
+  "bars give the total (top) and the government-funded share (bottom) as percentages of GDP. The breakdown by source of funds ",
+  "was not available for Australia.")
 captions[["fig2_job_losses"]] <- paste0(
-  "Figure 2. Science sector job losses in the US and NZ from mid-2023 to 2026. Bars show confirmed losses under a narrow definition of ",
-  "science jobs. Whiskers show losses under a broader definition. The broader definition adds proposed cuts, university layoffs not broken ",
-  "down by role, research contractors and STEM occupations outside the 12 US federal science agencies. University losses for NZ are all ",
-  "roles in university science faculties (the Save Science Coalition's definition). University losses for the US are layoffs in ",
-  "university research units and centres, mostly of grant-funded research staff. (B) Losses under the narrow definition are coloured by ",
-  "the period in which they occurred.")
+  "Figure 2. Science sector job losses in the US and NZ from mid-2023 to 2026. (A) The coloured bars indicate the number of ",
+  "confirmed losses (per million) under a strict definition of science jobs, while whiskers show losses under a broader ",
+  "definition. The broader definition includes proposed cuts, university layoffs not broken down by role, research contractors, ",
+  "and STEM occupations outside the 12 US federal science agencies. University losses for NZ are all roles in university science ",
+  "faculties (the Save Science Coalition's definition). University losses for the US are layoffs in university research units ",
+  "and centres, mostly of grant-funded research staff. (B) Losses under the strict definition of a science job, coloured ",
+  "according to the time period in which they occurred.")
 captions[["fig3_government_science_jobs"]] <- paste0(
-  "Figure 3. Changes in government science jobs. Job losses are shown per million people on the left and as a percentage of the starting ",
-  "workforce on the right. Lighter colours indicate cuts that have been announced but are not yet reflected in staff counts. The US has no ",
-  "announced cuts of this kind, so its bars are fully dark. (A) The six Crown research institutes (CRIs) plus Callaghan Innovation are ",
-  "compared with the 12 US federal science agencies. (B) The six CRIs are compared with the six federal agencies that carry out ",
-  "intramural research (USDA Agricultural Research Service, USGS, NOAA, NIST, NIH and CDC).")
+  "Figure 3. Changes in government science jobs. Job losses are shown per million people (left) or as a percentage of the ",
+  "starting workforce (right). Lighter colours indicate cuts that have been announced but are not yet reflected in staff counts. ",
+  "The US has no announced cuts of this type, so its bars are fully dark. (A) The six Crown research institutes (CRIs) plus ",
+  "Callaghan Innovation are compared with the 12 US federal science agencies. (B) The six CRIs are compared with the six federal ",
+  "agencies that carry out intramural research (USDA Agricultural Research Service, USGS, NOAA, NIST, NIH and CDC).")
 captions[["fig4_university_staff"]] <- paste0(
   "Figure 4. Change in university staff headcount since 2016, all fields of study. (A) All eight NZ universities. Other teaching staff ",
   "include assistant lecturers, senior tutors, tutors, visiting academics and teaching fellows. The thick line shows all academic staff and ",
@@ -618,11 +621,12 @@ captions[["fig4_university_staff"]] <- paste0(
   "November, and data for 2024 are provisional. The black line shows all instructional staff. Numbers at the end of each line give the ",
   "change in headcount since 2016. US values are rounded to the nearest 10. NZ full-time equivalents are given in Table S4.")
 captions[["fig5_full_time_comparison"]] <- paste0(
-  "Figure 5. Percentage of staff employed full-time. The n values are headcounts. Data for NZ universities are from 2025. NZ staff were ",
-  "counted as full-time only if they were employed full-time for the whole year, so these percentages are lower limits. The NZ government ",
-  "research organisations are GNS Science (June 2025), ESR and Plant & Food Research (June 2023). These are the three Crown research ",
-  "institutes that report a full-time or part-time figure. US data are from R1 and R2 research universities (N = 277) on 1 November 2024 ",
-  "and from six federal research agencies (USDA Agricultural Research Service, USGS, NOAA, NIST, NIH and CDC) on 31 December 2024. ",
+  "Figure 5. Percentage of staff employed full-time. The n values are headcounts. Data for NZ universities are from 2025. In the ",
+  "NZ data, staff are counted as full-time only if they are employed full-time for the whole year, whereas in the US data, staff ",
+  "are counted as full-time if they are in a full-time position on 1 November. The NZ government research organisations are GNS ",
+  "Science (June 2025), ESR and Plant & Food Research (June 2023), the only three Crown research institutes that reported ",
+  "full-time versus part-time employment. US data are from R1 and R2 research universities (N = 277) on 1 November 2024 and from ",
+  "six federal research agencies (USDA Agricultural Research Service, USGS, NOAA, NIST, NIH and CDC) on 31 December 2024. ",
   "Categories differ between the two countries. Tables S5-S7 break down the data within each category.")
 captions[["fig6_phd_students"]] <- paste0(
   "Figure 6. Change in doctoral students since 2017. (A) NZ PhD students enrolled at universities at any time in the year, all fields. The ",
@@ -691,7 +695,7 @@ captions[["TableS1_oecd_rd_intensity"]] <- paste0(
 captions[["TableS2_job_loss_sources"]] <- paste0(
   "Table S2. Science job losses from mid-2023 to 2026 (Fig. 2). Each row is one announcement with its source. The roles_low and roles_high ",
   "columns give the range of roles stated by the source. The status column gives the status reported, such as confirmed or proposed. The ",
-  "counted_in column shows how each row was used. Narrow rows are confirmed losses in clearly identified science roles and are counted ",
+  "counted_in column shows how each row was used. Strict rows are confirmed losses in clearly identified science roles and are counted ",
   "under both definitions. Broad-only rows are proposed cuts, university layoffs not broken down by role and research contractors. They ",
   "are counted under the broad definition only. Excluded rows are listed for completeness but are not counted, for example because they ",
   "overlap another row. Changes in US federal agency staff are from the US Office of Personnel Management and are not listed row by row.")

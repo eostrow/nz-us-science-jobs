@@ -35,18 +35,18 @@ and the input files and scripts behind each figure are in `docs/DATA_BY_ARTICLE_
   and research institutes, all roles in university science faculties, and science roles elsewhere in government. The US equivalents
   are the 12 federal science agencies, federally funded laboratories, science occupations at other federal agencies, and university
   research units.
-- **Narrow definition (bars).** Confirmed losses in clearly identified science roles. Where a source gives a range, the narrow count
+- **Strict definition (bars).** Confirmed losses in clearly identified science roles. Where a source gives a range, the strict count
   uses the low end. US federal losses are the change in staff at the 12 science agencies from 31 December 2024 to 31 August 2026
   (OPM). The agencies grew in 2023–24, so counting from December 2024 does not offset 2025–26 losses against earlier hiring.
 - **Broad definition (whiskers).** This adds proposed cuts not yet carried out, university layoffs not broken down by role, research
   contractors, and staff in STEM occupations at federal agencies outside the 12 science agencies.
 - **Scope rule.** Whether a loss is counted, and under which definition, depends on the jobs affected, not on the cause of the cut.
-  A university layoff that names research units or research staff counts under the narrow definition. A layoff across a whole
+  A university layoff that names research units or research staff counts under the strict definition. A layoff across a whole
   institution that is not broken down by role counts under the broad definition only. This holds whether the layoff followed federal
   grant cuts or a university's own budget shortfall. Research centres outside science as commonly defined (for example, social-science
   centres) are excluded.
 - **Table S2 `counted_in` values.**
-  - `narrow` rows are counted under both definitions.
+  - `strict` rows are counted under both definitions.
   - `broad only` rows are counted under the broad definition only.
   - `excluded` rows are listed but not counted, for example because they overlap another row or fall outside the scope rule.
 - **NZ counts.** The Save Science Coalition's tables (July 2024 report and 12 February 2025 update) are parsed from the archived
