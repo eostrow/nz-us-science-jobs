@@ -3,16 +3,26 @@
 #   ./run_all.sh            use files already in data/raw, download anything missing
 #   ./run_all.sh --offline  use only files already in data/raw (no network)
 #   ./run_all.sh --refresh  re-download everything (new BLS vintage, revised IPEDS files) and record the new checksums
+#   ./run_all.sh --accept-changed  continue when downloaded data differ from the recorded versions (results may differ)
 #   SOURCES_OPTIONAL=1 ./run_all.sh --offline   public clone without data/raw/sources/ copies
 set -euo pipefail
 cd "$(dirname "$0")"
 
-case "${1:-}" in
-  --offline) echo "== 00. offline: skipping downloads" ;;
-  --refresh) python3 scripts/00_download.py --force --update-manifest ;;
-  *)         python3 scripts/00_download.py ;;
+MODE=download; CHECK_ARGS=""
+for arg in "$@"; do
+  case "$arg" in
+    --offline)        MODE=offline ;;
+    --refresh)        MODE=refresh ;;
+    --accept-changed) CHECK_ARGS="$CHECK_ARGS --accept-changed" ;;
+    *) echo "unknown option: $arg" >&2; exit 2 ;;
+  esac
+done
+case "$MODE" in
+  offline) echo "== 00. offline: skipping downloads" ;;
+  refresh) python3 scripts/00_download.py --force --update-manifest ;;
+  *)       python3 scripts/00_download.py ;;
 esac
-echo "== 01. check every input is present and unchanged"; python3 scripts/01_check_inputs.py ${SOURCES_OPTIONAL:+--sources-optional}
+echo "== 01. check every input is present and unchanged"; python3 scripts/01_check_inputs.py ${SOURCES_OPTIONAL:+--sources-optional} $CHECK_ARGS
 
 echo "== 02. NZ extraction"; python3 scripts/02_extract_nz.py
 echo "== 03. US IPEDS extraction"; python3 scripts/03_extract_us_ipeds.py

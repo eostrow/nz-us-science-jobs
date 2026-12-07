@@ -17,14 +17,17 @@ the vintage actually used.
 Usage:  python scripts/00_download.py [--force] [--skip-bls] [--update-manifest] [--manifest-only]
 Optional: export BLS_API_KEY=...  (raises the API's daily limits)
 """
-import argparse, csv, datetime as dt, hashlib, json, os, pathlib, sys
+import argparse, csv, datetime as dt, hashlib, json, os, pathlib, sys, time
 import requests
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CFG = json.loads((ROOT / "config.json").read_text())
 RAW = ROOT / "data" / "raw"
 MANIFEST = RAW / "MANIFEST.csv"
-UA = {"User-Agent": "nz-us-science-jobs/1.0 (research reproduction)"}
+# a browser-like identification: some publishers (e.g. Education Counts) refuse requests from scripts
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
+                    "Chrome/124.0 Safari/537.36 (nz-us-science-jobs research reproduction)"}
+FAILED = []            # (file, reason) for downloads that did not succeed
 
 
 def sha256(p):
@@ -66,16 +69,53 @@ def log(path, url, manual=False):
         w.writeheader(); w.writerows(rows)
 
 
-def fetch(urls, dest, force):
+def get(u, tries=3):
+    """GET with retries; never raises. Returns (response or None, reason)."""
+    reason = ""
+    for k in range(tries):
+        if "web.archive.org" in u:
+            time.sleep(1.5)                    # the Internet Archive refuses rapid repeated requests
+        try:
+            r = requests.get(u, headers=UA, timeout=120)
+            if r.status_code == 200 and len(r.content) > 2000:   # IPEDS returns a small HTML page on 404
+                return r, ""
+            reason = f"HTTP {r.status_code}" + ("" if r.status_code != 200 else f", only {len(r.content)} bytes")
+            if r.status_code in (403, 404, 410):
+                break                          # retrying will not help
+        except requests.RequestException as e:
+            reason = type(e).__name__
+        if k < tries - 1:
+            time.sleep(5 * (k + 1))
+    return None, reason
+
+
+def fetch(urls, dest, force, expected_sha=None, archive_fallback=True):
+    """Download dest from the first url that works. Files with expected_sha (cited sources, recorded in
+    SOURCES.csv) are checked against it and not added to MANIFEST.csv; all others are logged there."""
     if dest.exists() and not force:
         print(f"  have  {dest.relative_to(ROOT)}"); return True
-    for u in urls:
-        r = requests.get(u, headers=UA, timeout=120)
-        if r.status_code == 200 and len(r.content) > 2000:   # IPEDS returns a small HTML page on 404
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(r.content)
-            print(f"  got   {dest.relative_to(ROOT)}  <- {u}"); log(dest, u); return True
-    print(f"  FAILED {dest.name}: tried {urls}", file=sys.stderr); return False
+    tried = list(urls)
+    if archive_fallback and not any("web.archive.org" in u for u in urls):
+        tried += [f"https://web.archive.org/web/2026id_/{u}" for u in urls]   # closest Internet Archive copy
+    reasons = []
+    for u in tried:
+        r, why = get(u)
+        if r is None:
+            reasons.append(f"{u} ({why})"); continue
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(r.content)
+        print(f"  got   {dest.relative_to(ROOT)}  <- {u}")
+        if expected_sha is None:
+            log(dest, u)
+        elif sha256(dest) == expected_sha:
+            print("        matches recorded version")
+        else:
+            MISMATCH.append(str(dest.relative_to(ROOT)))
+            print(f"  WARNING {dest.relative_to(ROOT)} differs from the recorded version in SOURCES.csv", file=sys.stderr)
+        return True
+    FAILED.append((str(dest.relative_to(ROOT)), "; ".join(reasons)))
+    print(f"  FAILED {dest.name}: " + "; ".join(reasons), file=sys.stderr)
+    return False
 
 
 def main():
@@ -143,7 +183,7 @@ def main():
             if s["status"] != "archived": continue
             # prefer the Internet Archive capture actually used, so the checksum can match
             u = f"https://web.archive.org/web/{s['archive_timestamp']}id_/{s['url']}" if s["archive_timestamp"] else s["url"]
-            ok &= fetch([u], ROOT / s["file"], a.force)
+            ok &= fetch([u], ROOT / s["file"], a.force, expected_sha=s["sha256"] or None)
     print("NZ Treasury Estimates PDFs, Vote BSI (cross-check only)")
     for yr, u in f["nz_estimates"].items():
         if yr.startswith("_"): continue
@@ -176,19 +216,27 @@ def main():
           else:
             body = {"seriesid": list(series), "startyear": str(b["start_year"]), "endyear": str(b["end_year"])}
             if os.environ.get("BLS_API_KEY"): body["registrationkey"] = os.environ["BLS_API_KEY"]
-            r = requests.post(b["api_url"], json=body, headers=UA, timeout=120).json()
+            try:
+                r = requests.post(b["api_url"], json=body, headers=UA, timeout=120).json()
+            except (requests.RequestException, ValueError) as e:
+                r = {"status": "FAILED", "message": type(e).__name__}
             if r.get("status") != "REQUEST_SUCCEEDED":
                 print("  BLS request failed:", r.get("message"), file=sys.stderr); ok = False
+                FAILED.append((str(dest.relative_to(ROOT)), f"BLS API: {r.get('message')}"))
             else:
                 r["retrieved_utc"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
                 r["request"] = {k: v for k, v in body.items() if k != "registrationkey"}
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 dest.write_text(json.dumps(r, indent=1))
                 print(f"  got   {dest.relative_to(ROOT)}"); log(dest, b["api_url"])
+    if FAILED:
+        print(f"\n{len(FAILED)} download(s) failed. Download each by hand from the publisher's page (listed in "
+              "outputs/article/data_sources.md and config.json) and save it at the path shown, then rerun:",
+              *[f"  {f}" for f, _ in FAILED], sep="\n", file=sys.stderr)
     if MISMATCH:
         print(f"\n{len(MISMATCH)} file(s) differ from the versions recorded in MANIFEST.csv (the publisher has changed them):",
               *[f"  {m}" for m in MISMATCH], "Results may differ from the published ones. "
-              "Rerun with --update-manifest only to adopt the new versions deliberately.", sep="\n", file=sys.stderr)
+              "To run on them anyway, use ./run_all.sh --accept-changed; to adopt them as the new reference, --update-manifest.", sep="\n", file=sys.stderr)
     sys.exit(0 if ok else 1)
 
 

@@ -43,7 +43,15 @@ overwrites them: it checks each new download against them and warns if a publish
 - `./run_all.sh --refresh` downloads everything again and records the new checksums (`00_download.py --update-manifest`).
   Publishers revise some series (for example BLS employment and provisional IPEDS files), so refreshed data can give
   slightly different numbers. Use it only to update the analysis deliberately.
+- `./run_all.sh --accept-changed` continues when downloaded data differ from the recorded versions, for example after a
+  publisher releases revised IPEDS files or the OECD revises its data. The check lists the files that differ, and results
+  may then differ slightly from the published ones.
 - `SOURCES_OPTIONAL=1 ./run_all.sh` reports missing archived web pages without stopping.
+
+Copies of cited web pages and reports are checked too, but a copy that differs from the recorded one is reported rather
+than fatal: live pages change from one download to the next, and the values taken from them are already recorded in
+`data/manual/`. If a download fails (some publishers refuse automated requests), the script tries the Internet Archive and
+then lists the files to download by hand.
 
 The scripts in `scripts/` are numbered in the order they run (`00_download.py` to `24_article_figures.R`), so they can also be
 run one at a time in that order instead of through `run_all.sh`. Unnumbered scripts are helpers.

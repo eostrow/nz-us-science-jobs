@@ -6,10 +6,14 @@ Checks
     (copies of the web pages and PDFs cited in data/manual)
   * every source_url cited in data/manual/*.csv has a row in SOURCES.csv
 
-Stops with a list of problems if anything is missing or altered.
-Usage:  python3 scripts/01_check_inputs.py [--sources-optional]
+Stops with a list of problems if a data file is missing or altered. Copies of cited web pages and reports
+are evidence for values transcribed into data/manual (which is versioned in git), not inputs to any
+calculation, so a page whose copy differs from the recorded one (live pages change) is reported, not fatal.
+Usage:  python3 scripts/01_check_inputs.py [--sources-optional] [--accept-changed]
   --sources-optional  report missing cited-source copies but do not fail
                       (for a public clone, where data/raw/sources/ is not distributed)
+  --accept-changed    report data files that differ from the recorded versions but do not fail
+                      (results may then differ from the published ones)
 """
 import csv, hashlib, pathlib, re, sys
 
@@ -25,24 +29,34 @@ def sha256(p):
 
 
 def check(rows, label):
-    bad = []
+    """Returns (missing, changed)."""
+    missing, changed = [], []
     for r in rows:
         p = ROOT / r["file"]
         if not p.exists():
-            bad.append(f"missing  {r['file']}  ({r['url']})")
+            missing.append(f"missing  {r['file']}  ({r['url']})")
         elif sha256(p) != r["sha256"]:
-            bad.append(f"changed  {r['file']}")
-    print(f"{label}: {len(rows) - len(bad)}/{len(rows)} present and unchanged")
-    return bad
+            changed.append(f"changed  {r['file']}")
+    print(f"{label}: {len(rows) - len(missing) - len(changed)}/{len(rows)} present and unchanged")
+    return missing, changed
 
 
 opt = "--sources-optional" in sys.argv
-problems = check(list(csv.DictReader(open(ROOT / "data/raw/MANIFEST.csv"))), "downloaded data (MANIFEST.csv)")
+accept = "--accept-changed" in sys.argv
+man = list(csv.DictReader(open(ROOT / "data/raw/MANIFEST.csv")))
+pages = [r for r in man if r["file"].startswith("data/raw/sources/")]      # archived web pages (evidence)
+data = [r for r in man if not r["file"].startswith("data/raw/sources/")]
+miss, chg = check(data, "downloaded data (MANIFEST.csv)")
+problems = miss + ([] if accept else chg)
+warnings = chg if accept else []
+pmiss, pchg = check(pages, "archived source pages (MANIFEST.csv)")
+problems += pmiss; warnings += pchg
 
 src_path = ROOT / "data/raw/sources/SOURCES.csv"
 src = list(csv.DictReader(open(src_path))) if src_path.exists() else []
 arch = [r for r in src if r["status"] == "archived"]
-sbad = check(arch, "cited sources (SOURCES.csv)")
+sbad, schg = check(arch, "cited sources (SOURCES.csv)")
+warnings += schg
 unarchived = [r for r in src if r["status"] != "archived"]
 for r in unarchived:
     sbad.append(f"no copy  {r['url']}  (cited in {r['cited_in']})")
@@ -61,6 +75,9 @@ for m in sorted((ROOT / "data/manual").glob("*.csv")):
 problems += [] if opt else sbad
 if opt and sbad:
     print(f"  ({len(sbad)} cited-source problems ignored: --sources-optional)")
+if warnings:
+    print("\nNot fatal (archived pages differ from the recorded copies" + (", or --accept-changed" if accept else "") + "):",
+          *warnings, sep="\n  ")
 if problems:
     print("\nINPUT CHECK FAILED:", *problems, sep="\n  ")
     sys.exit(1)
