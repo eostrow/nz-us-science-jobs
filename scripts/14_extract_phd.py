@@ -1,9 +1,9 @@
 """Step 1c: PhD pipeline. Reshapes doctoral-student counts for the US and NZ.
 
 Inputs (config: phd)
-  data/raw/ncses/nsf26307-data-tables-tables-excels.zip   NCSES GSS 2024 data tables
-      table 1-7  : doctoral students in science, engineering & health (SEH) by citizenship, fall 2017-2024
-      table 1-10 : full-time doctoral students, total and first-time, fall 2017-2024
+  data/raw/ncses/nsf27303-data-tables-tables-excels.zip   NCSES GSS 2025 data tables
+      table 1-7  : doctoral students in science, engineering & health (SEH) by citizenship, fall 2017-2025
+      table 1-10 : full-time doctoral students, total and first-time, fall 2017-2025
   data/raw/nz/nz_provider_based_enrolments_2025.xlsx      Education Counts, sheet ENR.10
       doctorates (NZQF level 10) at universities, domestic vs international, 2016-2025 (all fields;
       a student enrolled at any time in the year)

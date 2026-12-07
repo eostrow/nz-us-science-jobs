@@ -1,16 +1,18 @@
-Run: 2026-10-16 00:06:10 UTC
+Run: 2026-12-07 07:02:09 UTC
 CHECK P1 domestic + international = total (max |diff|): US 0; NZ 5 (NZ cells rounded to nearest 5)
-United States  Domestic      2017 164,585 -> 2024 181,294 (+10.2%); peak 2023; last year -0.5%
-United States  International 2017 105,940 -> 2024 130,854 (+23.5%); peak 2024; last year +4.7%
-United States  Total         2017 270,525 -> 2024 312,148 (+15.4%); peak 2024; last year +1.6%
+United States  Domestic      2017 164,585 -> 2025 182,333 (+10.8%); peak 2025; last year +0.6%
+United States  International 2017 105,940 -> 2025 132,765 (+25.3%); peak 2025; last year +1.5%
+United States  Total         2017 270,525 -> 2025 315,098 (+16.5%); peak 2025; last year +0.9%
 New Zealand    Domestic      2017 5,125 -> 2025 5,190 (+1.3%); peak 2022; last year -4.5%
 New Zealand    International 2017 4,745 -> 2025 5,250 (+10.6%); peak 2025; last year +14.0%
 New Zealand    Total         2017 9,870 -> 2025 10,440 (+5.8%); peak 2025; last year +4.0%
-US first-time full-time SEH doctoral students: 45,177 (2017) -> 51,321 (2024); 2020 dip 41,173
-US recent: PhD admissions (offers), fall 2026 vs fall 2025: -15.0% (AAU via Washington Post)
-US recent: PhD applications from international students, fall 2026 vs fall 2025: -21.0% (AAU via Washington Post)
-US recent: PhD applications from domestic students, fall 2026 vs fall 2025: +3.0% (AAU via Washington Post)
+US first-time full-time SEH doctoral students: 45,177 (2017) -> 46,264 (2024); 2020 dip 41,173
+US recent: PhD admissions (offers), fall 2026 vs fall 2025: -15.0% (AAU via Washington Post (republished by Indianapolis Business Journal))
+US recent: PhD applications from international students, fall 2026 vs fall 2025: -21.0% (AAU via Washington Post (republished by Indianapolis Business Journal))
+US recent: PhD applications from domestic students, fall 2026 vs fall 2025: +3.0% (AAU via Washington Post (republished by Indianapolis Business Journal))
 US recent: International graduate students (all graduate levels), fall 2025 vs fall 2024: -5.9% (National Student Clearinghouse Research Center)
 US recent: All graduate students, fall 2025 vs fall 2024: -0.3% (National Student Clearinghouse Research Center)
 US recent: International graduate students (all graduate levels), fall 2025 vs fall 2024: -12.0% (Institute of International Education via The PIE News)
 US recent: New international students (all levels), fall 2025 vs fall 2024: -17.0% (Institute of International Education via The PIE News)
+US recent: First-time full-time doctoral students, US citizens and permanent residents, fall 2025 vs fall 2024: -4.4% (NCSES, Survey of Graduate Students and Postdoctorates in Science and Engineering (InfoBrief NSF 27-307, Table 1))
+US recent: First-time full-time doctoral students, temporary visa holders, fall 2025 vs fall 2024: -16.2% (NCSES, Survey of Graduate Students and Postdoctorates in Science and Engineering (InfoBrief NSF 27-307, Table 1))

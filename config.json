@@ -268,9 +268,9 @@
     "file": "data/raw/ncses/nsf26304-tab009.xlsx"
   },
   "phd": {
-    "_comment": "PhD pipeline. US: NCSES Survey of Graduate Students and Postdoctorates 2024 (nsf26307), tables 1-7 (doctoral students by citizenship, SEH fields, 2017-2024) and 1-10 (first-time full-time doctoral students). NZ: Education Counts provider-based enrolments 2025, table ENR.10 (doctorates, universities, domestic vs international, all fields, 2016-2025). Newest US indicators (fall 2025, fall 2026) are transcribed in data/manual/us_phd_recent_indicators.csv.",
-    "us_gss_zip_url": "https://ncses.nsf.gov/pubs/nsf26307/assets/data-tables/nsf26307-data-tables-tables-excels.zip",
-    "us_gss_zip": "data/raw/ncses/nsf26307-data-tables-tables-excels.zip",
+    "_comment": "PhD pipeline. US: NCSES Survey of Graduate Students and Postdoctorates 2025 (nsf27303), tables 1-7 (doctoral students by citizenship, SEH fields, 2017-2025) and 1-10 (first-time full-time doctoral students). NZ: Education Counts provider-based enrolments 2025, table ENR.10 (doctorates, universities, domestic vs international, all fields, 2016-2025). Newest US indicators (fall 2025, fall 2026) are transcribed in data/manual/us_phd_recent_indicators.csv.",
+    "us_gss_zip_url": "https://ncses.nsf.gov/pubs/nsf27303/assets/data-tables/nsf27303-data-tables-tables-excels.zip",
+    "us_gss_zip": "data/raw/ncses/nsf27303-data-tables-tables-excels.zip",
     "nz_enrolments_url": "https://www.educationcounts.govt.nz/statistics/tertiary-participation/provider-based-enrolments-2025.xlsx",
     "nz_enrolments_file": "data/raw/nz/nz_provider_based_enrolments_2025.xlsx"
   },
@@ -327,6 +327,7 @@
   "source_pages": {
     "_comment": "archived web pages behind data/manual tables (checked offline); NCES page content varies slightly between loads",
     "data/raw/sources/nces_digest_dt24_314.10.html": "https://nces.ed.gov/programs/digest/d24/tables/dt24_314.10.asp",
+    "data/raw/sources/ncses_nsf27307_infobrief.html": "https://ncses.nsf.gov/pubs/nsf27307",
     "data/raw/sources/crs_R43341_2026-05-18.html": "https://www.everycrsreport.com/files/2026-05-18_R43341_3cc14d4f8e161830185f61cc3883386300b058ba.html",
     "data/raw/sources/aas_fy2026_nsf_nasa_doe.html": "https://aas.org/posts/news/2026/01/congress-passes-fiscal-year-2026-spending-bills-nsf-nasa-and-doe"
   },

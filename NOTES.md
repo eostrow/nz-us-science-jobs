@@ -77,7 +77,7 @@ and the input files and scripts behind each figure are in `docs/DATA_BY_ARTICLE_
 
 - **NZ.** Ministry of Education tertiary workforce statistics, Table HNR.2, all eight universities, all fields of study. The
   Ministry rounds every cell to the nearest 5, and notes that the boundary between senior lecturers and lecturers is reported
-  inconsistently. Other teaching staff (assistant lecturers, senior tutors, tutors, visiting academics and teaching fellows) are
+  inconsistently. Other teaching staff (senior tutors, tutors, visiting academics and teaching fellows) are
   defined by role. The Ministry does not record contract type, so this group includes some permanent posts.
 - **US.** IPEDS Human Resources files, counted on 1 November of each year. Institutions are R1 and R2 universities in the 2021
   Carnegie classification (`C21BASIC` 15 or 16). The panel is balanced: 277 of 279 universities reported staff in every year from 2016
@@ -152,7 +152,7 @@ was closed to most new international students from 2020 until 31 July 2022.
   - Official: the agency's or funder's final figure.
   - Preliminary: the agency's or funder's own figure, which may be revised.
   - Announced: a plan not yet carried out, such as a budget, an expected number of grants or a planned cut.
-  - Estimate: data obtained from a university association, an education data organisation, a grant tracker, or a news report, or calculated from their figures.
+  - Estimate: data obtained from a university association, a grant tracker, or a news report, or calculated from their figures.
 - **Funding versus grants.** Annual funding is in real terms (adjusted for inflation), whereas money for new grants is nominal. A new
   grant round can therefore fall more steeply than the annual appropriation that pays for several overlapping rounds.
 - **NZ grant rounds.** The 2026 Marsden round is the last under the Marsden Fund Council, and the Health Research Council is to be

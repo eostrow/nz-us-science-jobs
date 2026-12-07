@@ -6,7 +6,7 @@
 #   official    = the agency's or funder's own final figure (OPM, BLS, Stats NZ, MoE, NIH award counts, MBIE round results)
 #   preliminary = the agency's or funder's own figure, subject to revision (FY2025 obligations, latest BLS months)
 #   announced   = a stated plan or expectation not yet carried out (budgets, expected grant numbers and success rates, cuts)
-#   estimate    = data from a university association, an education data organisation, a grant tracker (Grant Witness), or a news report, or calculated from their figures
+#   estimate    = data from a university association, a grant tracker (Grant Witness), or a news report, or calculated from their figures
 #
 # Inputs : outputs/supporting/tables (steps 1-8), data/processed (BLS, BED),
 #          data/manual/since2025_indicators.csv (researched indicators with sources; fig_key marks those in fig 9)
@@ -37,7 +37,9 @@ phd <- T("step1c_phd_students")
 rec <- read_csv("data/manual/us_phd_recent_indicators.csv", show_col_types = FALSE)
 nzb <- function(cl, y) bud$usd_ppp_m[bud$class == cl & bud$start_year == y]
 usb <- function(s, y) usr$usd_ppp_m[usr$series == s & usr$fiscal_year == y]
-ph <- function(g, y) phd$value[phd$country == "New Zealand" & phd$group == g & phd$year == y]
+ph <- function(g, y, ctry = "New Zealand") phd$value[phd$country == ctry & phd$group == g & phd$year == y]
+phr <- read_csv("data/processed/phd_students.csv", show_col_types = FALSE)   # US first-time full-time doctoral students (GSS Table 1-10)
+ft <- function(y) phr$value[phr$country == "US" & phr$measure == "first-time full-time doctoral students, SEH" & phr$year == y]
 rv <- function(ind, org = NULL) { x <- rec |> filter(indicator == ind); if (!is.null(org)) x <- x |> filter(str_detect(source_org, org)); x$value_pct[1] }
 
 bu <- b_series("CES6561130001"); br <- b_series("CES6054170001")
@@ -60,10 +62,12 @@ comp <- tribble(
      "Health Research Fund, 2024/25 to 2025/26 (Treasury estimated actual), real", "preliminary",   # one year, as the US
   "health", "US", pct(usb("NIH", 2025), usb("NIH", 2024)), "NIH research obligations, FY2024 to FY2025, real", "preliminary",
   "phd_domestic", "NZ", pct(ph("Domestic", 2025), ph("Domestic", 2024)), "Domestic doctoral students, 2024 to 2025 (Education Counts)", "official",
-  "phd_domestic", "US", rv("PhD applications from domestic students"), "Domestic PhD applications, fall 2026 (55 AAU universities)", "estimate",
+  "phd_domestic", "US", pct(ph("Domestic", 2025, "United States"), ph("Domestic", 2024, "United States")),
+     "Domestic doctoral students (citizens and permanent residents), science, engineering and health, fall 2024 to fall 2025 (NCSES GSS)", "official",
   "phd_intl", "NZ", pct(ph("International", 2025), ph("International", 2024)), "International doctoral students, 2024 to 2025 (Education Counts)", "official",
-  "phd_intl", "US", rv("International graduate students (all graduate levels)", "Clearinghouse"),
-     "International graduate students, fall 2025 (National Student Clearinghouse)", "estimate",
+  "phd_intl", "US", pct(ph("International", 2025, "United States"), ph("International", 2024, "United States")),
+     "International doctoral students (temporary visas), science, engineering and health, fall 2024 to fall 2025 (NCSES GSS)", "official",
+  "phd_new", "US", pct(ft(2025), ft(2024)), "First-time full-time doctoral students, science, engineering and health, fall 2024 to fall 2025 (NCSES GSS)", "official",
   "phd_offers", "US", rv("PhD admissions (offers)"), "PhD offers, fall 2026 (55 AAU universities)", "estimate")
 
 man <- read_csv("data/manual/since2025_indicators.csv", show_col_types = FALSE)
@@ -91,23 +95,27 @@ vs_main <- c(
   gov_sci_staff = "US = net staff change at 12 agencies (fig 3b). NZ = one announced cut round at one institute; net change for NZ research organisations is in fig 3c (from June 2023) and fig 1e.",
   rd_services = "NZ industry is broad (incl. legal, accounting, engineering; fig 3); US is scientific R&D services only.",
   uni_staff = "NZ all universities, FTE, annual (fig 1); US private colleges and universities only, monthly BLS (public ones count as state government).",
-  phd_domestic = "Different stages: NZ = enrolled doctoral students (fig 1c); US = applications to 55 AAU universities.",
-  phd_intl = "NZ = enrolled international doctoral students (fig 1c); US = all international graduate students (master's + doctoral).",
+  phd_domestic = "Same measure in both: enrolled doctoral students (NZ all fields, any time in year; US science, engineering and health, fall); also fig 6.",
+  phd_intl = "Same measure in both: enrolled international doctoral students (NZ all fields; US science, engineering and health); also fig 6.",
+  phd_new = "US only; NZ does not publish annual counts of new doctoral students.",
   grants_new_1 = "No main-figure counterpart. Investigator-led funders, as fig 7 pairs Marsden with NSF.",
   grants_new_2 = "No main-figure counterpart. Health research funders, as fig 7 pairs HRC with NIH. NIH fall partly reflects multi-year up-front funding (fewer, larger awards).",
   success_rate = "No main-figure counterpart. NZ 2026 rate derived (76 expected grants / 1,021 EOIs).",
-  phd_offers = "US only; no NZ equivalent published.")
-ind <- ind |> mutate(vs_main = vs_main[key])
+  phd_offers = "US only; no NZ equivalent published; offers for fall 2026, a different year and stage from phd_new.")
+ind <- ind |> mutate(vs_main = vs_main[key],
+                     split_dom = rv("First-time full-time doctoral students, US citizens and permanent residents"),
+                     split_int = rv("First-time full-time doctoral students, temporary visa holders"))
 
 labels <- c(gov_sci_staff = "Government science staff (NZ: one cut round; US: net change)", uni_staff = "University staff (NZ all; US private only)",
             rd_services = "Research & technical services employment (NZ broader)", gov_research = "Government research funding (annual, real)",
             basic_funding = "Basic research: money for new grants", health = "Health research funding (annual, real)",
             grants_new_1 = "New grants: Marsden (NZ), NSF (US)", grants_new_2 = "New health research grants: HRC (NZ), NIH (US)",
-            success_rate = "Grant success rate (relative change)", phd_domestic = "PhD pipeline: domestic (NZ enrolled; US applications)",
-            phd_intl = "PhD pipeline: international (NZ doctoral; US all graduate)", phd_offers = "PhD pipeline: offers / new places")
+            success_rate = "Grant success rate (relative change)", phd_domestic = "PhD pipeline: domestic doctoral students",
+            phd_intl = "PhD pipeline: international doctoral students", phd_new = "PhD pipeline: new doctoral students (US)",
+            phd_offers = "PhD pipeline: offers for fall 2026 (US)")
 grp <- c(gov_sci_staff = "Jobs", uni_staff = "Jobs", rd_services = "Jobs", gov_research = "Funding", basic_funding = "Funding",
          health = "Funding", grants_new_1 = "Grants", grants_new_2 = "Grants", success_rate = "Grants",
-         phd_domestic = "PhD pipeline", phd_intl = "PhD pipeline", phd_offers = "PhD pipeline")
+         phd_domestic = "PhD pipeline", phd_intl = "PhD pipeline", phd_new = "PhD pipeline", phd_offers = "PhD pipeline")
 ind <- ind |> mutate(indicator = labels[key], group = factor(grp[key], levels = c("Jobs", "Funding", "Grants", "PhD pipeline")),
                      country = factor(recode(country, NZ = "New Zealand", US = "United States"), levels = c("New Zealand", "United States")),
                      confidence = factor(confidence, levels = c("official", "preliminary", "announced", "estimate")))
@@ -135,6 +143,9 @@ f9 <- ggplot(fd, aes(pct, indicator)) +
   geom_segment(aes(x = 0, xend = pct, yend = indicator, colour = country), linewidth = 0.6, show.legend = FALSE) +
   geom_point(aes(shape = confidence, colour = country), size = 3) +
   geom_text(aes(label = if_else(abs(pct) < 0.5, "0%", sprintf("%+.0f%%", pct)), hjust = if_else(pct < 0, 1.35, -0.35)), size = 2.9) +
+  geom_text(data = \(x) filter(x, key == "phd_new", country == "United States"),
+            aes(x = pct - 13, label = sprintf("domestic %+.1f%%\ninternational %+.1f%%", split_dom, split_int)),
+            hjust = 1, size = 2.5, lineheight = 0.9, colour = "grey30") +
   facet_grid(group ~ country, scales = "free_y", space = "free_y") +
   scale_shape_manual(values = shp, drop = FALSE, name = NULL) +
   scale_colour_manual(values = c(`New Zealand` = "#2a78d6", `United States` = "#6b6b66"), guide = "none") +
@@ -148,7 +159,7 @@ f9 <- ggplot(fd, aes(pct, indicator)) +
                         "annual Marsden spending (fig 7a) falls more slowly because it also pays grants from earlier rounds, reaching NZ$55.8m (-29%) from 2028/29.\n",
                         "Grants: NZ Marsden 2026 (expected) vs 2025, Endeavour 2025 vs 2024; US NIH competing awards FY2025 vs FY2024, NSF awards FY2026 vs FY2025.\nScience jobs cut since Feb 2025: NZ ", round(tally$per_million_lo[tally$country == "NZ"]),
                         " per million people, US ", round(tally$per_million_lo[tally$country == "US"]), " (fig 1e).\n",
-                        "Sources: OPM, BLS, Stats NZ BED, MoE, Treasury, NCSES, NIH, NSF/AIP, Royal Society Te Aparangi, MBIE, PSA, AAU, National Student Clearinghouse.")) +
+                        "Sources: OPM, BLS, Stats NZ BED, MoE, Treasury, NCSES, NIH, NSF/AIP, Royal Society Te Aparangi, MBIE, PSA, AAU.")) +
   theme_cowplot(10) + background_grid(major = "x", colour.major = "grey92") +
   theme(legend.position = "top", strip.background = element_blank(), strip.text = element_text(face = "bold"),
         strip.text.y = element_text(angle = 0, hjust = 0), plot.title.position = "plot", plot.caption.position = "plot",

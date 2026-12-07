@@ -22,7 +22,7 @@ Full-time employment (Fig. 5, Fig. S3 and Tables S5-S7): NZ university data were
 
 ## fig6_phd_students
 
-PhD students (Fig. 6): NZ PhD enrolments were obtained from the Ministry of Education's provider-based enrolments (https://www.educationcounts.govt.nz/statistics/tertiary-participation), Table ENR.10. US doctoral enrolments were obtained from the National Center for Science and Engineering Statistics (NCSES) Survey of Graduate Students and Postdoctorates in Science and Engineering, Fall 2024, Table 1-7 (https://ncses.nsf.gov/pubs/nsf26307).
+PhD students (Fig. 6): NZ PhD enrolments were obtained from the Ministry of Education's provider-based enrolments (https://www.educationcounts.govt.nz/statistics/tertiary-participation), Table ENR.10. US doctoral enrolments were obtained from the National Center for Science and Engineering Statistics (NCSES) Survey of Graduate Students and Postdoctorates in Science and Engineering, Fall 2025, Table 1-7 (https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2025).
 
 ## fig7_research_funding
 
@@ -30,7 +30,7 @@ Research funding (Fig. 7 and Table S8): NZ government science appropriations wer
 
 ## fig8_since_2025
 
-Recent changes (Fig. 8 and Table S9): Diverse sources were compiled to analyse recent changes. Each data point and its source are listed in Table S9. Each is assigned to a confidence category: "official": the final figure from the agency or funder, "preliminary": the agency's or funder's own figure, which may still be revised, "announced": a plan announced by the agency or funder that has not yet taken effect, "estimated": data obtained from a university association, an education data organisation, a grant tracker, or a news report, or calculated from their figures.
+Recent changes (Fig. 8 and Table S9): Diverse sources were compiled to analyse recent changes. Each data point and its source are listed in Table S9. Each is assigned to a confidence category: "official": the final figure from the agency or funder, "preliminary": the agency's or funder's own figure, which may still be revised, "announced": a plan announced by the agency or funder that has not yet taken effect, "estimated": data obtained from a university association, a grant tracker, or a news report, or calculated from their figures.
 
 ## fig9_government_science_workforce
 

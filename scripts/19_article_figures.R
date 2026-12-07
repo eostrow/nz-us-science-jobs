@@ -52,7 +52,7 @@ SRC <- list(
   moe_staff = "Ministry of Education, Tertiary education workforce statistics (educationcounts.govt.nz/statistics/tertiary-staffing)",
   moe_enrol = "Ministry of Education, Provider-based enrolments (educationcounts.govt.nz/statistics/tertiary-participation)",
   ipeds     = "National Center for Education Statistics, Integrated Postsecondary Education Data System (IPEDS), complete data files (nces.ed.gov/ipeds/datacenter)",
-  gss       = "National Center for Science and Engineering Statistics (NCSES), Survey of Graduate Students and Postdoctorates in Science and Engineering: Fall 2024 (ncses.nsf.gov/pubs/nsf26307)",
+  gss       = "National Center for Science and Engineering Statistics (NCSES), Survey of Graduate Students and Postdoctorates in Science and Engineering: Fall 2025 (ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2025)",
   fedfunds  = "NCSES, Federal Funds for Research and Development: Fiscal Years 2024-25 (ncses.nsf.gov/surveys/federal-funds-research-development/2024-2025)",
   treasury  = "The Treasury, Budget 2023 and Budget 2026 Data from the Estimates of Appropriations, expenditure data workbooks (treasury.govt.nz/publications/data/budget-2023-data-estimates-appropriations-2023-24; treasury.govt.nz/publications/data/budget-2026-data-estimates-appropriations-2026-27)",
   msti      = "OECD, Main Science and Technology Indicators, GDP price index and purchasing power parities (data-explorer.oecd.org)",
@@ -86,8 +86,9 @@ computed_src <- c(
   rd_services = "NZ: Stats NZ, Business employment data (stats.govt.nz); US: Bureau of Labor Statistics, Current Employment Statistics, series CES6054170001 (bls.gov/ces)",
   gov_research = "NZ: The Treasury, Budget expenditure data; US: NCSES, Federal Funds for R&D, Table 77",
   health = "NZ: The Treasury, Budget expenditure data (Health Research Fund); US: NCSES, Federal Funds for R&D, Table 77 (NIH)",
-  phd_domestic = "NZ: Ministry of Education, Provider-based enrolments, ENR.10; US: Association of American Universities data reported by the Washington Post",
-  phd_intl = "NZ: Ministry of Education, Provider-based enrolments, ENR.10; US: National Student Clearinghouse Research Center, fall enrollment trends",
+  phd_domestic = "NZ: Ministry of Education, Provider-based enrolments, ENR.10; US: NCSES, Survey of Graduate Students and Postdoctorates, Fall 2025, Table 1-7",
+  phd_intl = "NZ: Ministry of Education, Provider-based enrolments, ENR.10; US: NCSES, Survey of Graduate Students and Postdoctorates, Fall 2025, Table 1-7",
+  phd_new = "NCSES, Survey of Graduate Students and Postdoctorates, Fall 2025, Table 1-10; domestic and international split from InfoBrief NSF 27-307, Table 1",
   phd_offers = "Association of American Universities data reported by the Washington Post")
 tS2 <- s9 |> left_join(man, by = c("key", "country")) |>
   mutate(source = coalesce(source_title, computed_src[key])) |>
@@ -197,7 +198,7 @@ f2b <- titled(panel4(us4, lab_us, "", "All instructional staff", -1), "US R1 and
 fig3 <- lettered(list(f2a, f2b), ncol = 2, rel_widths = equal_widths(list(f2a, f2b), 13))
 finish(fig3, "fig4_university_staff", paste0(
   "Change in university staff since 2016, all fields. (A) NZ, all eight universities, full-time equivalent (FTE) staff. Other teaching ",
-  "staff = other teaching or combined teaching/research staff (assistant lecturers, senior tutors, tutors, visiting academics, teaching ",
+  "staff = other teaching or combined teaching/research staff (senior tutors, tutors, visiting academics, teaching ",
   "fellows). ", SRC$moe_staff, ", Table HNR.2. (B) US R1 and R2 research universities reporting in every year (N = 277), staff on 1 November; ",
   "research staff = full-time plus one-third of part-time research staff; 2024 provisional. ", SRC$ipeds, ", Human Resources component ",
   "(Employees by Assigned Position, EAP; Fall Staff, S). Thick lines: all academic staff excluding research-only staff (A) and all ",
@@ -273,7 +274,7 @@ finish(fig6, "fig8_since_2025", paste0(
   "Percentage change since January 2025 (or since the last comparable funding round) in jobs, funding, grants and the doctoral pipeline. ",
   "Markers show how firm each number is. Official: the agency's or funder's final figure. Preliminary: its figure, subject to revision. ",
   "Announced: a plan not yet carried out, such as a budget, an expected number of grants or a planned cut. Estimate: data obtained from a ",
-  "university association, an education data organisation, a grant tracker, or a news report, or calculated from their figures. The 2026 Marsden round is the last under the Marsden Fund ",
+  "university association, a grant tracker, or a news report, or calculated from their figures. The 2026 Marsden round is the last under the Marsden Fund ",
   "Council, and the Health Research Council is to be disestablished by 2028, with both funds moving to Research Funding New Zealand; NZ ",
   "grant figures may not indicate future rounds. Annual funding is in real terms (adjusted for inflation), whereas money for new ",
   "grants is not. Details for each point are provided in Table S9."),
@@ -418,7 +419,7 @@ captions[["TableS7_full_time_nz_vs_us"]] <- paste0(
   "salaried staff, is applied to its total headcount of 975). United States: R1 and R2 universities, 1 November 2024 (Table S5; ",
   "full-time on that date) and the USDA Agricultural Research Service, USGS, NOAA, NIST, NIH and CDC, 31 December 2024 (", SRC$opm, "). ",
   "New Zealand lecturers include fixed-term as well as continuing appointments; US tenure-track faculty exclude assistant professors not on ",
-  "the tenure track. New Zealand other teaching staff include teaching fellows, senior tutors, tutors, assistant lecturers and visiting academics.")
+  "the tenure track. New Zealand other teaching staff include teaching fellows, senior tutors, tutors and visiting academics.")
 # Table S4: NZ university staff, headcount and FTE, 2016 and 2025 (the headcount groups of Fig 4A)
 grp9 <- c("Lecturers + senior lecturers", "Professors + associate professors", "Other teaching staff (incl. tutors)", "Research-only staff",
           "All academic staff (excl. research-only)")
@@ -493,7 +494,7 @@ captions[["fig3_government_science_jobs"]] <- paste0(
   "Research Service, USGS, NOAA, NIST, NIH and CDC. Staff counts are full-time equivalents or headcounts, as each institute reports them ",
   "(Table S3); AgResearch from 30 June 2022; NIWA publishes no staff total.")
 captions[["fig4_university_staff"]] <- paste0(
-  "All fields of study. (A) Other teaching staff = assistant lecturers, senior tutors, tutors, visiting academics and teaching fellows. ",
+  "All fields of study. (A) Other teaching staff = senior tutors, tutors, visiting academics and teaching fellows. ",
   "(B) R1 and R2 research universities reporting in every year (N = 277), 1 November; 2024 provisional. Numbers at the end of each line: ",
   "change in number of staff since 2016 (US rounded to the nearest 10). Full-time equivalents for NZ: Table S4.")
 captions[["fig5_full_time_comparison"]] <- paste0(
@@ -568,7 +569,7 @@ sources <- list(
   fig6_phd_students = paste0("PhD students (Fig. 6): NZ PhD enrolments were obtained from the Ministry of Education's provider-based ",
     "enrolments (https://www.educationcounts.govt.nz/statistics/tertiary-participation), Table ENR.10. US doctoral enrolments were obtained ",
     "from the National Center for Science and Engineering Statistics (NCSES) Survey of Graduate Students and Postdoctorates in Science and ",
-    "Engineering, Fall 2024, Table 1-7 (https://ncses.nsf.gov/pubs/nsf26307)."),
+    "Engineering, Fall 2025, Table 1-7 (https://ncses.nsf.gov/surveys/graduate-students-postdoctorates-s-e/2025)."),
   fig7_research_funding = paste0("Research funding (Fig. 7 and Table S8): NZ government science appropriations were obtained from the ",
     "Treasury's Budget 2023 and Budget 2026 expenditure data workbooks (Data from the Estimates of Appropriations; ",
     "https://www.treasury.govt.nz/publications/data/budget-2023-data-estimates-appropriations-2023-24 and ",
@@ -579,7 +580,7 @@ sources <- list(
   fig8_since_2025 = paste0("Recent changes (Fig. 8 and Table S9): Diverse sources were compiled to analyse recent changes. Each data point ",
     "and its source are listed in Table S9. Each is assigned to a confidence category: \"official\": the final figure from the agency or ",
     "funder, \"preliminary\": the agency's or funder's own figure, which may still be revised, \"announced\": a plan announced by the agency ",
-    "or funder that has not yet taken effect, \"estimated\": data obtained from a university association, an education data organisation, a ",
+    "or funder that has not yet taken effect, \"estimated\": data obtained from a university association, a ",
     "grant tracker, or a news report, or calculated from their figures."),
   fig9_government_science_workforce = paste0("Government workforce (Fig. 9 and Fig. S4): NZ data are from the Public Service Commission's ",
     "workforce data (see above) and the research institutes' annual reports (Table S3). Fig. S4 adds government-sector R&D personnel from the ",
@@ -616,7 +617,7 @@ captions[["fig3_government_science_jobs"]] <- paste0(
   "agencies that carry out intramural research (USDA Agricultural Research Service, USGS, NOAA, NIST, NIH and CDC).")
 captions[["fig4_university_staff"]] <- paste0(
   "Figure 4. Change in university staff headcount since 2016, all fields of study. (A) All eight NZ universities. Other teaching staff ",
-  "include assistant lecturers, senior tutors, tutors, visiting academics and teaching fellows. The thick line shows all academic staff and ",
+  "include senior tutors, tutors, visiting academics and teaching fellows. The thick line shows all academic staff and ",
   "excludes research-only staff. (B) US R1 and R2 research universities that reported in every year (N = 277). Staff were counted on 1 ",
   "November, and data for 2024 are provisional. The black line shows all instructional staff. Numbers at the end of each line give the ",
   "change in headcount since 2016. US values are rounded to the nearest 10. NZ full-time equivalents are given in Table S4.")
@@ -642,8 +643,8 @@ captions[["fig8_since_2025"]] <- paste0(
   "Figure 8. Recent changes. Percentage change since January 2025 (or since the last comparable funding round) in jobs, funding, grants and ",
   "the doctoral pipeline. Marker shape and colour indicate the degree of uncertainty. Official numbers are the agency's or funder's final ",
   "figures. Preliminary numbers are the agency's or funder's own figures and may be revised. Announced numbers are plans not yet carried ",
-  "out, such as a budget, an expected number of grants or a planned cut. Estimates are data obtained from a university association, an ",
-  "education data organisation, a grant tracker, or a news report, or calculated from their figures. Annual funding is in real terms (adjusted for inflation), whereas money for new grants is ",
+  "out, such as a budget, an expected number of grants or a planned cut. Estimates are data obtained from a university association, a ",
+  "grant tracker, or a news report, or calculated from their figures. Annual funding is in real terms (adjusted for inflation), whereas money for new grants is ",
   "not. Details for each point are provided in Table S9.")
 captions[["fig9_government_science_workforce"]] <- paste0(
   "Figure 9. Recent changes in staffing at government science institutes, agencies and departments. (A) New Zealand. Changes for ",
@@ -709,7 +710,7 @@ captions[["TableS3_nz_research_institute_staff"]] <- paste0(
 captions[["TableS4_nz_university_staff_headcount_fte"]] <- paste0(
   "Table S4. Staff at NZ universities in 2016 and 2025 as headcounts and full-time equivalents (FTE). Staff groups match Fig. 4A, and all ",
   "fields are included, not only science. The change columns give the 2025 value minus the 2016 value. The pct_change columns give the ",
-  "change as a percentage of the 2016 value. Other teaching staff include assistant lecturers, senior tutors, tutors, visiting academics ",
+  "change as a percentage of the 2016 value. Other teaching staff include senior tutors, tutors, visiting academics ",
   "and teaching fellows. The Ministry of Education rounds counts to the nearest 5. Data are from the ", SRC$moe_staff, ", Table HNR.2.")
 captions[["TableS5_us_instructional_staff_full_time"]] <- paste0(
   "Table S5. Instructional staff at US R1 and R2 research universities (N = 277) on 1 November 2024, by tenure status and contract length ",
@@ -732,7 +733,7 @@ captions[["TableS7_full_time_nz_vs_us"]] <- paste0(
   "applied to its total headcount of 975. US university data are from 1 November 2024 (Table S5). US federal data cover the USDA ",
   "Agricultural Research Service, USGS, NOAA, NIST, NIH and CDC on 31 December 2024 (", SRC$opm, "). NZ lecturers include fixed-term as ",
   "well as continuing appointments. US tenure-track faculty exclude assistant professors who are not on the tenure track. NZ other ",
-  "teaching staff include teaching fellows, senior tutors, tutors, assistant lecturers and visiting academics.")
+  "teaching staff include teaching fellows, senior tutors, tutors and visiting academics.")
 captions[["TableS8_nz_fund_classes"]] <- paste0(
   "Table S8. Classification of NZ Budget science appropriations (Vote Business, Science and Innovation) into the classes of fund used in ",
   "Fig. 7A. Each row is one appropriation or category. The oecd_type_proxy column gives the OECD research type (basic, applied or ",

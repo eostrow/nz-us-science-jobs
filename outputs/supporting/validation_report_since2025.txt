@@ -1,4 +1,4 @@
-Run: 2026-11-16 19:58:45 UTC
+Run: 2026-12-07 07:01:26 UTC
 CHECK S1 every figure row has a value: 0 missing
 CHECK S2 every researched row has a source URL: 0 missing of 103
 CHECK S3 confidence labels valid: TRUE
@@ -12,11 +12,12 @@ Science jobs lost since 2025, per million people: NZ 41; US 149 (step 1d)
   Funding       Government research funding (annual, real)     United States   -6.8%  [preliminary] Federal research obligations, FY2024 to FY2025, real
   Funding       Health research funding (annual, real)         New Zealand    -10.1%  [preliminary] Health Research Fund, 2024/25 to 2025/26 (Treasury estimated actual), real
   Funding       Health research funding (annual, real)         United States   -3.4%  [preliminary] NIH research obligations, FY2024 to FY2025, real
-  PhD pipeline  PhD pipeline: domestic (NZ enrolled; US applications) New Zealand     -4.5%  [official] Domestic doctoral students, 2024 to 2025 (Education Counts)
-  PhD pipeline  PhD pipeline: domestic (NZ enrolled; US applications) United States   +3.0%  [estimate] Domestic PhD applications, fall 2026 (55 AAU universities)
-  PhD pipeline  PhD pipeline: international (NZ doctoral; US all graduate) New Zealand    +14.0%  [official] International doctoral students, 2024 to 2025 (Education Counts)
-  PhD pipeline  PhD pipeline: international (NZ doctoral; US all graduate) United States   -5.9%  [estimate] International graduate students, fall 2025 (National Student Clearinghouse)
-  PhD pipeline  PhD pipeline: offers / new places              United States  -15.0%  [estimate] PhD offers, fall 2026 (55 AAU universities)
+  PhD pipeline  PhD pipeline: domestic doctoral students       New Zealand     -4.5%  [official] Domestic doctoral students, 2024 to 2025 (Education Counts)
+  PhD pipeline  PhD pipeline: domestic doctoral students       United States   +0.6%  [official] Domestic doctoral students (citizens and permanent residents), science, engineering and health, fall 2024 to fall 2025 (NCSES GSS)
+  PhD pipeline  PhD pipeline: international doctoral students  New Zealand    +14.0%  [official] International doctoral students, 2024 to 2025 (Education Counts)
+  PhD pipeline  PhD pipeline: international doctoral students  United States   +1.5%  [official] International doctoral students (temporary visas), science, engineering and health, fall 2024 to fall 2025 (NCSES GSS)
+  PhD pipeline  PhD pipeline: new doctoral students (US)       United States   -9.9%  [official] First-time full-time doctoral students, science, engineering and health, fall 2024 to fall 2025 (NCSES GSS)
+  PhD pipeline  PhD pipeline: offers for fall 2026 (US)        United States  -15.0%  [estimate] PhD offers, fall 2026 (55 AAU universities)
   Grants        Grant success rate (relative change)           New Zealand    -32.1%  [announced] Marsden Fund expected success rate, 2026 round (outcome due ~Nov 2026) vs 2025: 10.9%
   Funding       Basic research: money for new grants           New Zealand    -30.5%  [announced] Marsden Fund money for NEW grants (3-year contract value), 2026 round vs 2025 round (~NZ$80.3m), nominal
   Grants        New grants: Marsden (NZ), NSF (US)             New Zealand    -29.0%  [announced] Marsden Fund expected number of grants, 2026 round vs 2025: 107

@@ -57,13 +57,13 @@ f <- ggplot(tab, aes(year, pct_since_base, colour = group)) +
   scale_x_continuous(breaks = base:2025, limits = c(base, 2027.6)) +
   scale_y_continuous(labels = \(x) sprintf("%+.0f%%", x)) +
   labs(title = "Doctoral students, change since 2017: domestic vs international",
-       subtitle = "NZ: doctoral students in all fields at universities (to 2025). US: science, engineering & health doctoral students, fall headcount (data end fall 2024).\nThick black line = total.",
+       subtitle = "NZ: doctoral students in all fields at universities (to 2025). US: science, engineering & health doctoral students, fall headcount (data end fall 2025).\nThick black line = total.",
        x = NULL, y = paste("% change since", base),
-       caption = paste0("After fall 2024 (US, not on this chart): international graduate students fall 2025 ", sprintf("%+.1f%%", rec$value_pct[rec$indicator == "International graduate students (all graduate levels)" & str_detect(rec$source_org, "Clearinghouse")]),
+       caption = paste0("After fall 2025 (US, not on this chart): international graduate students fall 2025 ", sprintf("%+.1f%%", rec$value_pct[rec$indicator == "International graduate students (all graduate levels)" & str_detect(rec$source_org, "Clearinghouse")]),
                         " (National Student Clearinghouse); PhD admissions fall 2026 ", sprintf("%+.0f%%", rec$value_pct[rec$indicator == "PhD admissions (offers)"]),
                         " at 55 AAU universities,\nwith international applications ", sprintf("%+.0f%%", rec$value_pct[rec$indicator == "PhD applications from international students"]),
                         " and domestic ", sprintf("%+.0f%%", rec$value_pct[rec$indicator == "PhD applications from domestic students"]), ". NZ border closed to most new international students from 2020 until 31 July 2022.\n",
-                        "Sources: NCSES Survey of Graduate Students and Postdoctorates 2024 (table 1-7); Education Counts provider-based enrolments 2025 (ENR.10).")) +
+                        "Sources: NCSES Survey of Graduate Students and Postdoctorates 2025 (table 1-7); Education Counts provider-based enrolments 2025 (ENR.10).")) +
   theme_cowplot(10) + background_grid(major = "y", colour.major = "grey92") +
   theme(legend.position = "top", strip.background = element_blank(), strip.text = element_text(face = "bold"),
         plot.title.position = "plot", plot.caption.position = "plot", plot.caption = element_text(hjust = 0, size = 8),
@@ -91,11 +91,11 @@ one <- function(cn, ttl, sub, cap) {
 }
 p_nz <- one("New Zealand", "NZ doctoral students, change since 2017", "All fields, universities; students enrolled at any time in the year. Thick line = total.",
             "NZ border closed to most new international students from 2020 until 31 July 2022.\nSource: Education Counts provider-based enrolments 2025 (ENR.10).")
-p_us <- one("United States", "US doctoral students, change since 2017", "Science, engineering & health; fall headcount (data end fall 2024). Thick line = total.",
-            paste0("After fall 2024: international graduate students fall 2025 ",
+p_us <- one("United States", "US doctoral students, change since 2017", "Science, engineering & health; fall headcount (data end fall 2025). Thick line = total.",
+            paste0("After fall 2025: international graduate students fall 2025 ",
                    sprintf("%+.1f%%", rec$value_pct[rec$indicator == "International graduate students (all graduate levels)" & str_detect(rec$source_org, "Clearinghouse")]),
                    " (Clearinghouse); PhD offers fall 2026 ", sprintf("%+.0f%%", rec$value_pct[rec$indicator == "PhD admissions (offers)"]),
-                   " (55 AAU universities).\nSource: NCSES Survey of Graduate Students and Postdoctorates 2024 (table 1-7)."))
+                   " (55 AAU universities).\nSource: NCSES Survey of Graduate Students and Postdoctorates 2025 (table 1-7)."))
 # panels for the article figures (fig 3 assembled in 19_article_figures.R)
 saveRDS(list(nz = p_nz, us = p_us), "data/processed/ggplot_phd_panels.rds")
 message("Done (PhD).")
