@@ -14,7 +14,7 @@
 # "Before" = 30 June 2023 (before the November 2023 election and the 2024 savings targets).
 # All counts are NET: positions disestablished and staff later rehired both net out.
 #
-# Run from the repository root:  Rscript scripts/11_nz_workforce_analysis.R
+# Run from the repository root:  Rscript scripts/10_nz_workforce_analysis.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot) })
 log_lines <- character(); note <- function(...) { s <- paste0(...); message(s); log_lines <<- c(log_lines, s) }

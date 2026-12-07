@@ -1,6 +1,6 @@
 # Step 1c: PhD pipeline, US vs NZ, domestic vs international. All statistics here.
 #
-# Inputs : data/processed/phd_students.csv (scripts/14_extract_phd.py)
+# Inputs : data/processed/phd_students.csv (scripts/18_extract_phd.py)
 #          data/manual/us_phd_recent_indicators.csv (fall 2025 / fall 2026 indicators, transcribed with sources)
 # Outputs: outputs/supporting/tables/step1c_phd_students.csv, outputs/supporting/figures/fig1c_phd_pipeline.png,
 #          data/processed/ggplot_phd_panels.rds (NZ and US panels for article fig 3; was part of fig_combined: C NZ PhD, D US PhD),
@@ -9,7 +9,7 @@
 # NZ = doctoral students in all fields enrolled at any time in the year (Education Counts). Compare % change.
 # Trends are indexed to 2017, the first year both series cover.
 #
-# Run from the repository root:  Rscript scripts/15_phd_pipeline.R
+# Run from the repository root:  Rscript scripts/19_phd_pipeline.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot) })
 log_lines <- character(); note <- function(...) { s <- paste0(...); message(s); log_lines <<- c(log_lines, s) }
@@ -96,6 +96,6 @@ p_us <- one("United States", "US doctoral students, change since 2017", "Science
                    sprintf("%+.1f%%", rec$value_pct[rec$indicator == "International graduate students (all graduate levels)" & str_detect(rec$source_org, "Clearinghouse")]),
                    " (Clearinghouse); PhD offers fall 2026 ", sprintf("%+.0f%%", rec$value_pct[rec$indicator == "PhD admissions (offers)"]),
                    " (55 AAU universities).\nSource: NCSES Survey of Graduate Students and Postdoctorates 2025 (table 1-7)."))
-# panels for the article figures (fig 3 assembled in 19_article_figures.R)
+# panels for the article figures (fig 3 assembled in 24_article_figures.R)
 saveRDS(list(nz = p_nz, us = p_us), "data/processed/ggplot_phd_panels.rds")
 message("Done (PhD).")

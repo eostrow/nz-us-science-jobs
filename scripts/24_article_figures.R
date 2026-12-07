@@ -9,7 +9,7 @@
 # Outputs: outputs/article/figures/fig*.png, outputs/article/figures/captions.md,
 #          outputs/article/tables/TableS1-S4*.csv
 #
-# Run from the repository root:  Rscript scripts/19_article_figures.R
+# Run from the repository root:  Rscript scripts/24_article_figures.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot) })
 OUT <- "outputs/article/figures"; TOUT <- "outputs/article/tables"

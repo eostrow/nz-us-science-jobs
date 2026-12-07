@@ -3,14 +3,14 @@
 # Seattle), life sciences (Massachusetts, California biotech) or defense/aerospace (Virginia, Maryland,
 # Alabama). All statistics here.
 #
-# Input : data/processed/qcew_rd_by_area.csv (scripts/12_extract_qcew.py), data/processed/bls_ces_rd_detail.csv
+# Input : data/processed/qcew_rd_by_area.csv (scripts/11_extract_qcew.py), data/processed/bls_ces_rd_detail.csv
 # Output: outputs/supporting/tables/step2b_qcew_rd_by_state.csv, outputs/supporting/figures/fig3d_rd_jobs_by_state.png,
 #         outputs/supporting/validation_report_qcew.txt
 # Levels: states, because metro-area cells are mostly suppressed for confidentiality (most large metros
 # are missing in 2019 or 2024). Private ownership only. QCEW counts jobs covered by unemployment insurance
 # at each establishment; an establishment is coded to the industry of its own main activity.
 #
-# Run from the repository root:  Rscript scripts/13_rd_geography.R
+# Run from the repository root:  Rscript scripts/12_rd_geography.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot) })
 log_lines <- character(); note <- function(...) { s <- paste0(...); message(s); log_lines <<- c(log_lines, s) }

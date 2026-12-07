@@ -1,6 +1,6 @@
 """Step 2: flatten the saved BLS API response into a tidy monthly CSV.
 
-Input : data/raw/bls/bls_ces_2019_2026.json  (written by 01_download.py)
+Input : data/raw/bls/bls_ces_2019_2026.json  (written by 00_download.py)
         data/raw/bls/bls_ces_rd_detail_2019_2026.json  (NAICS 5417 by detailed industry)
 Output: data/processed/bls_ces_monthly.csv, data/processed/bls_ces_rd_detail.csv
         columns: series_id, label, date (first of month), value (thousands, SA), preliminary

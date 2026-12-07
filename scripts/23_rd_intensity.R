@@ -11,7 +11,7 @@
 #         outputs/supporting/tables/step12_rd_funder_split.csv        funder split, figure countries, split year
 #         outputs/supporting/tables/step12_rd_government_financed.csv
 #         outputs/article/tables/TableS1_oecd_rd_intensity.csv  all members, latest year, ranks
-#         data/processed/ggplot_rd_intensity.rds           panels for Fig 1 (19_article_figures.R)
+#         data/processed/ggplot_rd_intensity.rds           panels for Fig 1 (24_article_figures.R)
 #         outputs/supporting/validation_report_rd_intensity.txt
 # Two OECD references:
 #   OECD total  = OECD's own aggregate: members' total GERD / total GDP (both at PPP), i.e. weighted by economy size;
@@ -20,9 +20,9 @@
 #                 different years, so each country's missing years between two reported years are filled by straight-
 #                 line interpolation (never extrapolated); the median is shown only for years with at least
 #                 rd_intensity.median_min_countries members.
-# Note  : fig 5B (08_funding_analysis.R) plots only the government-financed part (G_FG).
+# Note  : fig 5B (14_funding_analysis.R) plots only the government-financed part (G_FG).
 #
-# Run from the repository root:  Rscript scripts/22_rd_intensity.R
+# Run from the repository root:  Rscript scripts/23_rd_intensity.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot) })
 log_lines <- character(); note <- function(...) { s <- paste0(...); message(s); log_lines <<- c(log_lines, s) }

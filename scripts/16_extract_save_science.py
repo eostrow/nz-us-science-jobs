@@ -5,7 +5,7 @@ Inputs : data/raw/nz/save_science/save_science_report_2024-07.pdf          Table
          data/manual/science_job_losses_nz.csv   cuts announced after 12 Feb 2025 (researched, one source per row)
 Output : data/processed/science_job_losses_nz.csv   all NZ rows (Save Science lines parsed here + later cuts)
 Checks : parsed totals equal the totals printed in the PDFs (349-359 roles; 211 roles).
-Requires pdftotext (poppler). Run from the repository root:  python3 scripts/17a_extract_save_science.py
+Requires pdftotext (poppler). Run from the repository root:  python3 scripts/16_extract_save_science.py
 """
 import pathlib, re, subprocess, sys
 import pandas as pd

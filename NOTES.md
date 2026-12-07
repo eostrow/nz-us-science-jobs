@@ -50,7 +50,7 @@ and the input files and scripts behind each figure are in `docs/DATA_BY_ARTICLE_
   - `broad only` rows are counted under the broad definition only.
   - `excluded` rows are listed but not counted, for example because they overlap another row or fall outside the scope rule.
 - **NZ counts.** The Save Science Coalition's tables (July 2024 report and 12 February 2025 update) are parsed from the archived
-  PDFs by `17a_extract_save_science.py`, and the parsed totals are checked against the totals printed in the PDFs. Cuts announced
+  PDFs by `16_extract_save_science.py`, and the parsed totals are checked against the totals printed in the PDFs. Cuts announced
   after 12 February 2025 are in `data/manual/science_job_losses_nz.csv`. The Save Science counts are cuts announced and are not
   net of hiring, so the US university and laboratory counts are not netted either.
 - **Periods (Fig 2B).** The Save Science lines are undated, so they are assigned to mid-2023 to 2024. US federal losses are split
@@ -181,7 +181,7 @@ Each script writes its checks to `outputs/supporting/validation_report*.txt` and
   - Stats NZ total R&D equals OECD NZ GERD for 2018–2024.
   - The two Treasury workbooks agree on the 2021/22 actuals.
   - Every NZ Budget line is classified.
-- **Inputs.** `scripts/00_check_inputs.py` confirms that every downloaded file and every archived source matches its recorded
+- **Inputs.** `scripts/01_check_inputs.py` confirms that every downloaded file and every archived source matches its recorded
   SHA-256 checksum, and that every URL cited in `data/manual/` has an archived copy.
 
 ## Hand-built inputs (`data/manual/`)

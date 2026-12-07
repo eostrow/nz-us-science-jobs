@@ -12,7 +12,7 @@
 #          outputs/supporting/validation_report_composition.txt
 # Shares are price-free; level changes for US federal obligations are in constant 2020 PPP $.
 #
-# Run from the repository root:  Rscript scripts/16_composition.R
+# Run from the repository root:  Rscript scripts/15_composition.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot) })
 log_lines <- character(); note <- function(...) { s <- paste0(...); message(s); log_lines <<- c(log_lines, s) }

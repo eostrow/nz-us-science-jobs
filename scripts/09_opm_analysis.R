@@ -1,6 +1,6 @@
 # Step 3b: where the US federal science workforce stands now vs before 2025 (OPM data). All statistics here.
 #
-# Input : data/processed/opm_workforce_counts.csv (scripts/09_extract_opm.py)
+# Input : data/processed/opm_workforce_counts.csv (scripts/08_extract_opm.py)
 # Output: outputs/supporting/tables/step3b_opm_science_agencies.csv   headcount before/now by agency, all staff,
 #                                                          STEM occupations, health occupations, doctorates
 #         outputs/supporting/figures/fig3b_opm_science_agencies.png
@@ -11,7 +11,7 @@
 # rolls by 30 Sep 2025. STEM occupations = OPM's stem_occupation_type Science + Engineering + Technology +
 # Mathematics; health occupations counted separately. Doctorates = education_level_bracket "DOCTORATE DEGREE".
 #
-# Run from the repository root:  Rscript scripts/10_opm_analysis.R
+# Run from the repository root:  Rscript scripts/09_opm_analysis.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot); library(jsonlite) })
 cfg <- fromJSON("config.json")$opm

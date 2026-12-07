@@ -1,6 +1,6 @@
 """Step 11 (extraction): full-time / part-time status of university and government science staff.
 
-No statistics here (done in 21_fractional_appointments.R); this script selects and stacks rows.
+No statistics here (done in 22_fractional_appointments.R); this script selects and stacks rows.
 
 Inputs
   data/raw/nz/2025-Human-Resources-July-2026.xlsx   MoE HNR.3: all university staff by staff group

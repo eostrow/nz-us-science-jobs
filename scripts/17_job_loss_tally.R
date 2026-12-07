@@ -1,6 +1,6 @@
 # Step 1d: how many science jobs have been lost, NZ vs US, on one definition. All statistics here.
 #
-# Inputs : data/processed/science_job_losses_nz.csv     Save Science tables parsed from the PDFs (17a_extract_save_science.py)
+# Inputs : data/processed/science_job_losses_nz.csv     Save Science tables parsed from the PDFs (16_extract_save_science.py)
 #                                                       + cuts announced after 12 Feb 2025, each with source
 #          data/manual/science_job_losses_us_nonfederal.csv  US university / lab / contractor cuts since Jan 2025
 #          data/processed/opm_workforce_counts.csv      US federal headcount, Dec 2024 vs latest (step 3b)
@@ -298,5 +298,5 @@ ps2 <- s1_plot(s2, "Government research-organisation staff lost", paste0(
   "US: ", s2$orgs[2], " (USDA ARS, USGS, NOAA, NIST, NIH, CDC), ", s2$window[2], " (OPM); no later cuts counted.\n", popcap))
 ggsave("outputs/supporting/figures/figS2_net_staff_change_research_orgs.png", ps2, width = 9, height = 3.8, dpi = 300, bg = "white")
 writeLines(log_lines, "outputs/supporting/validation_report_tally.txt")
-# panels for the article figures (assembled in 19_article_figures.R)
+# panels for the article figures (assembled in 24_article_figures.R)
 saveRDS(list(by_sector = p, by_period = pe, s1 = ps1, s2 = ps2, wk = wk), "data/processed/ggplot_job_losses.rds")

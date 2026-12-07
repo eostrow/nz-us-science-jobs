@@ -33,15 +33,20 @@ Rscript -e 'install.packages(c("tidyverse", "cowplot", "jsonlite", "scales"))'
 ./run_all.sh
 ```
 
-The raw data (about 650 MB) are not stored in this repository. `run_all.sh` first runs `scripts/01_download.py`, which
+The raw data (about 650 MB) are not stored in this repository. `run_all.sh` first runs `scripts/00_download.py`, which
 downloads every input into `data/raw/`. That includes the archived copies of cited web pages, fetched from the Internet Archive.
-`scripts/00_check_inputs.py` then compares each file with the checksum recorded in the manifests and stops if any file is missing
-or different.
+`scripts/01_check_inputs.py` then compares each file with the checksum recorded in the manifests and stops if any file is missing
+or different. The recorded checksums are those of the files used for the published results. The download script never
+overwrites them: it checks each new download against them and warns if a publisher has changed a file since.
 
 - `./run_all.sh --offline` uses only files already in `data/raw/`.
-- `./run_all.sh --refresh` downloads everything again. Publishers revise some series (for example BLS employment and
-  provisional IPEDS files), so a refreshed download can fail the checksum check and give slightly different numbers.
+- `./run_all.sh --refresh` downloads everything again and records the new checksums (`00_download.py --update-manifest`).
+  Publishers revise some series (for example BLS employment and provisional IPEDS files), so refreshed data can give
+  slightly different numbers. Use it only to update the analysis deliberately.
 - `SOURCES_OPTIONAL=1 ./run_all.sh` reports missing archived web pages without stopping.
+
+The scripts in `scripts/` are numbered in the order they run (`00_download.py` to `24_article_figures.R`), so they can also be
+run one at a time in that order instead of through `run_all.sh`. Unnumbered scripts are helpers.
 
 Each analysis script writes a validation report to `outputs/supporting/` and stops if a check fails.
 
@@ -49,17 +54,17 @@ Each analysis script writes a validation report to `outputs/supporting/` and sto
 
 | Output | Scripts |
 |---|---|
-| Fig 1, Fig S1, Table S1 (R&D spending as % of GDP) | `22_rd_intensity.R` |
-| Fig 2, Table S2 (science job losses) | `17a_extract_save_science.py`, `09_extract_opm.py`, `17_job_loss_tally.R` |
-| Fig 3, Table S3 (government science jobs) | `09_extract_opm.py`, `17_job_loss_tally.R` |
-| Fig 4, Table S4, Fig S2 (university staff) | `02_extract_nz.py`, `03_extract_us_ipeds.py`, `05_analysis.R` |
-| Fig 5, Fig S3, Tables S5–S7 (full-time employment) | `20_extract_fractional.py`, `21_fractional_appointments.R` |
-| Fig 6 (doctoral students) | `14_extract_phd.py`, `15_phd_pipeline.R` |
-| Fig 7, Table S8 (research funding) | `07a_filter_nz_budget.py`, `06_extract_funding.py`, `08_funding_analysis.R` |
-| Fig 8, Table S9 (changes since January 2025) | `18_since_2025.R` |
-| Fig 9, Fig S4 (government science workforce) | `09_extract_opm.py`, `10_opm_analysis.R`, `11_nz_workforce_analysis.R` |
+| Fig 1, Fig S1, Table S1 (R&D spending as % of GDP) | `23_rd_intensity.R` |
+| Fig 2, Table S2 (science job losses) | `16_extract_save_science.py`, `08_extract_opm.py`, `17_job_loss_tally.R` |
+| Fig 3, Table S3 (government science jobs) | `08_extract_opm.py`, `17_job_loss_tally.R` |
+| Fig 4, Table S4, Fig S2 (university staff) | `02_extract_nz.py`, `03_extract_us_ipeds.py`, `07_staff_analysis.R` |
+| Fig 5, Fig S3, Tables S5–S7 (full-time employment) | `21_extract_fractional.py`, `22_fractional_appointments.R` |
+| Fig 6 (doctoral students) | `18_extract_phd.py`, `19_phd_pipeline.R` |
+| Fig 7, Table S8 (research funding) | `05_filter_nz_budget.py`, `06_extract_funding.py`, `14_funding_analysis.R` |
+| Fig 8, Table S9 (changes since January 2025) | `20_since_2025.R` |
+| Fig 9, Fig S4 (government science workforce) | `08_extract_opm.py`, `09_opm_analysis.R`, `10_nz_workforce_analysis.R` |
 
-`scripts/19_article_figures.R` assembles the article figures from panels saved by these scripts and writes the captions.
+`scripts/24_article_figures.R` assembles the article figures from panels saved by these scripts and writes the captions.
 `scripts/make_tables_docx.js` builds the Word version of Tables S5–S7 (needs Node.js and the `docx` package; not run by `run_all.sh`).
 `docs/DATA_BY_ARTICLE_FIGURE.md` lists the input files for each figure and table.
 

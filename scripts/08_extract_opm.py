@@ -2,10 +2,10 @@
 
 Input : data/raw/opm/employment_{yyyymm}_{version}.parquet  (config: opm.snapshots)
         OPM EHRI "status" snapshot: every active federal civilian employee on the last day of the month,
-        one row per person (column `count` is always 1). Downloaded from data.opm.gov (01_download.py).
+        one row per person (column `count` is always 1). Downloaded from data.opm.gov (00_download.py).
 Output: data/processed/opm_workforce_counts.csv
         headcount by snapshot x department x agency_subelement x occupation type x education bracket
-Requires pyarrow. Aggregation only; percentages are computed in R (10_opm_analysis.R).
+Requires pyarrow. Aggregation only; percentages are computed in R (09_opm_analysis.R).
 """
 import json, pathlib
 import pandas as pd, pyarrow.parquet as pq

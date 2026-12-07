@@ -6,13 +6,15 @@ Downloads
   * BLS Current Employment Statistics series (public API v2)
 
 Every file is logged in data/raw/MANIFEST.csv with URL, UTC retrieval time,
-size and SHA-256, so a later run can confirm it used identical inputs.
+size and SHA-256, so a later run can confirm it used identical inputs. Recorded rows are the
+reference and are not overwritten: a new download is checked against them. Use --update-manifest
+to adopt newer versions deliberately.
 
 Files already present in data/raw are NOT re-downloaded (use --force to refresh).
 BLS data are revised monthly; the raw JSON is kept so analyses are pinned to
 the vintage actually used.
 
-Usage:  python scripts/01_download.py [--force] [--skip-bls]
+Usage:  python scripts/00_download.py [--force] [--skip-bls] [--update-manifest] [--manifest-only]
 Optional: export BLS_API_KEY=...  (raises the API's daily limits)
 """
 import argparse, csv, datetime as dt, hashlib, json, os, pathlib, sys
@@ -33,16 +35,35 @@ def sha256(p):
     return h.hexdigest()
 
 
-def log(path, url):
-    rows = []
-    if MANIFEST.exists():
-        rows = [r for r in csv.DictReader(open(MANIFEST)) if r["file"] != str(path.relative_to(ROOT))]
-    rows.append({"file": str(path.relative_to(ROOT)), "url": url,
-                 "retrieved_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-                 "bytes": path.stat().st_size, "sha256": sha256(path)})
+UPDATE = False          # set by --update-manifest: replace recorded checksums with those of new downloads
+MISMATCH = []           # files whose new download differs from the recorded checksum
+
+
+def log(path, url, manual=False):
+    """Record a downloaded file in MANIFEST.csv.
+
+    The checksums already in MANIFEST.csv are the reference for this analysis. A row that exists is never
+    replaced unless --update-manifest is given: a new download is checked against it instead, and a
+    difference is reported (01_check_inputs.py then fails). Files not yet in the manifest are appended."""
+    rel = str(path.relative_to(ROOT))
+    rows = list(csv.DictReader(open(MANIFEST))) if MANIFEST.exists() else []
+    new = {"file": rel, "url": url, "retrieved_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+           "bytes": path.stat().st_size, "sha256": sha256(path)}
+    old = next((r for r in rows if r["file"] == rel), None)
+    if old is not None and not UPDATE:
+        if old["sha256"] == new["sha256"]:
+            print(f"        matches recorded version")
+        else:
+            MISMATCH.append(rel)
+            print(f"  WARNING {rel} differs from the recorded version (recorded {old['retrieved_utc']}); "
+                  f"MANIFEST.csv not changed", file=sys.stderr)
+        return
+    if manual and old is not None:      # --manifest-only --update-manifest: keep the recorded source details
+        new.update(url=old["url"], retrieved_utc=old["retrieved_utc"])
+    rows = [new if r["file"] == rel else r for r in rows] if old is not None else rows + [new]
     with open(MANIFEST, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["file", "url", "retrieved_utc", "bytes", "sha256"])
-        w.writeheader(); w.writerows(sorted(rows, key=lambda r: r["file"]))
+        w.writeheader(); w.writerows(rows)
 
 
 def fetch(urls, dest, force):
@@ -52,8 +73,8 @@ def fetch(urls, dest, force):
         r = requests.get(u, headers=UA, timeout=120)
         if r.status_code == 200 and len(r.content) > 2000:   # IPEDS returns a small HTML page on 404
             dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(r.content); log(dest, u)
-            print(f"  got   {dest.relative_to(ROOT)}  <- {u}"); return True
+            dest.write_bytes(r.content)
+            print(f"  got   {dest.relative_to(ROOT)}  <- {u}"); log(dest, u); return True
     print(f"  FAILED {dest.name}: tried {urls}", file=sys.stderr); return False
 
 
@@ -61,13 +82,16 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--force", action="store_true")
     ap.add_argument("--skip-bls", action="store_true")
     ap.add_argument("--manifest-only", action="store_true",
-                    help="no downloads: checksum every file already in data/raw (for files obtained by hand)")
+                    help="no downloads: record files in data/raw that are missing from MANIFEST.csv (for files obtained by hand)")
+    ap.add_argument("--update-manifest", action="store_true",
+                    help="replace recorded checksums with those of the files now downloaded (use only when moving to newer data)")
     a = ap.parse_args()
+    global UPDATE; UPDATE = a.update_manifest
     if a.manifest_only:
         for p in sorted(RAW.rglob("*")):
-            if p.is_file() and p.name != "MANIFEST.csv":
-                log(p, "provided manually (see README for source URL)")
-        print(f"wrote {MANIFEST.relative_to(ROOT)}"); return
+            if p.is_file() and p.name != "MANIFEST.csv" and "/sources/_incoming/" not in str(p):
+                log(p, "provided manually (see README for source URL)", manual=True)
+        print(f"checked {MANIFEST.relative_to(ROOT)}"); return
     ok = True
 
     print("NZ Education Counts workbook")
@@ -108,7 +132,7 @@ def main():
         for t in f["ncses"][key + "_tables"]:
             u = f["ncses"][key].format(t=t)
             ok &= fetch([u], RAW / "ncses" / u.rsplit("/", 1)[1], a.force)
-    print("NZ Treasury Budget expenditure workbooks (full; rows filtered by 07a)")
+    print("NZ Treasury Budget expenditure workbooks (full; rows filtered by 05_filter_nz_budget.py)")
     for wb, u in f["nz_budget_workbooks"].items():
         ok &= fetch([u], RAW / "nzbudget" / f"{wb}-expenditure-data.xlsx", a.force)
 
@@ -159,8 +183,12 @@ def main():
                 r["retrieved_utc"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
                 r["request"] = {k: v for k, v in body.items() if k != "registrationkey"}
                 dest.parent.mkdir(parents=True, exist_ok=True)
-                dest.write_text(json.dumps(r, indent=1)); log(dest, b["api_url"])
-                print(f"  got   {dest.relative_to(ROOT)}")
+                dest.write_text(json.dumps(r, indent=1))
+                print(f"  got   {dest.relative_to(ROOT)}"); log(dest, b["api_url"])
+    if MISMATCH:
+        print(f"\n{len(MISMATCH)} file(s) differ from the versions recorded in MANIFEST.csv (the publisher has changed them):",
+              *[f"  {m}" for m in MISMATCH], "Results may differ from the published ones. "
+              "Rerun with --update-manifest only to adopt the new versions deliberately.", sep="\n", file=sys.stderr)
     sys.exit(0 if ok else 1)
 
 

@@ -3,7 +3,7 @@
 # Reads only data/processed/*.csv (written by the Python scripts) and data/manual/*.csv.
 # Writes outputs/supporting/tables/*.csv, outputs/supporting/figures/*.png and outputs/supporting/validation_report.txt.
 #
-# Run from the repository root:  Rscript scripts/05_analysis.R
+# Run from the repository root:  Rscript scripts/07_staff_analysis.R
 
 suppressPackageStartupMessages({
   library(tidyverse); library(cowplot); library(jsonlite); library(scales)
@@ -440,7 +440,7 @@ ggsave("outputs/supporting/figures/fig1_nz_university_fte.png", f1, width = 6.5,
 ggsave("outputs/supporting/figures/fig2_us_r1r2_staff.png", f2, width = 6.5, height = 5.2, dpi = 300, bg = "white")
 ggsave("outputs/supporting/figures/fig3_bls_employment.png", f3, width = 11, height = 5.6, dpi = 300, bg = "white")
 ggsave("outputs/supporting/figures/fig4_nz_us_2023_2024.png", f4, width = 7.5, height = 4.5, dpi = 300, bg = "white")
-# NZ and US staff panels are reused for article fig 2 (19_article_figures.R)
+# NZ and US staff panels are reused for article fig 2 (24_article_figures.R)
 saveRDS(list(nz_staff = f1, us_staff = f2), "data/processed/ggplot_university_staff_panels.rds")
 
 writeLines(c(paste("Run:", format(Sys.time(), tz = "UTC", usetz = TRUE)), R.version.string, log_lines),

@@ -13,7 +13,7 @@
 # Outputs: outputs/supporting/tables/step9_since2025_fig.csv (indicators in fig 9), outputs/supporting/tables/step9_since2025_all.csv,
 #          outputs/supporting/figures/fig9_since_2025.png, outputs/supporting/validation_report_since2025.txt
 #
-# Run from the repository root:  Rscript scripts/18_since_2025.R
+# Run from the repository root:  Rscript scripts/20_since_2025.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot) })
 log_lines <- character(); note <- function(...) { s <- paste0(...); message(s); log_lines <<- c(log_lines, s) }

@@ -13,7 +13,7 @@
 # (2025/26 -> 2025). US federal fiscal years (1 Oct - 30 Sep) are labelled by the year they END and
 # are deflated with that calendar year's price index.
 #
-# Run from the repository root:  Rscript scripts/08_funding_analysis.R
+# Run from the repository root:  Rscript scripts/14_funding_analysis.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot); library(jsonlite); library(scales) })
 P   <- function(f) file.path("data/processed", f)

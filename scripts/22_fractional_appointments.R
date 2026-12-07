@@ -5,7 +5,7 @@
 #   data/processed/nz_staff_by_designation.csv MoE HNR.2: headcount and FTE by designation
 #   data/processed/nz_staff_group_ftpt.csv    MoE HNR.3: academic / research / other staff x FT/PT (headcount, FTE)
 #   data/processed/us_eap_fractional.csv      IPEDS EAP: headcount by occupation x tenure/contract x FT/PT
-#   outputs/supporting/tables/step1b_us_panel_institutions.csv  R1/R2 balanced panel (05_analysis.R)
+#   outputs/supporting/tables/step1b_us_panel_institutions.csv  R1/R2 balanced panel (07_staff_analysis.R)
 #   data/processed/opm_work_schedule.csv      OPM: work schedule at the six research-performing agencies
 #   data/manual/nz_cri_parttime.csv           CRI annual reports: full-time / part-time counts, headcount and FTE
 # Outputs
@@ -26,7 +26,7 @@
 # Break-even turnover: if part-year staff (hires + leavers, each counted once) were the whole NZ-US gap, the share
 #   of a group that must leave each year (with as many hired) is about (NZ share - US share) / 2.
 #
-# Run from the repository root:  Rscript scripts/21_fractional_appointments.R
+# Run from the repository root:  Rscript scripts/22_fractional_appointments.R
 
 suppressPackageStartupMessages({ library(tidyverse); library(cowplot) })
 log_lines <- character(); note <- function(...) { s <- paste0(...); message(s); log_lines <<- c(log_lines, s) }
@@ -184,7 +184,7 @@ t2 <- s8 |> filter(comparison %in% c("Professors to lecturers", "Other teaching 
 TAB(t2, "step11_fig5_full_time_comparison.csv")
 note("Table S7 (headcount-weighted % full-time, NZ vs US): ", paste(sprintf("%s %.1f vs %.1f", s8$comparison, s8$pct_full_time_nz, s8$pct_full_time_us), collapse = "; "))
 
-# ---- figure panels (assembled in 19_article_figures.R) -----------------------------------------------------
+# ---- figure panels (assembled in 24_article_figures.R) -----------------------------------------------------
 grp_lv <- c("University academic staff", "University instructional staff", "University research and other staff",
             "Government research organisations")
 bars <- function(d, fill) {

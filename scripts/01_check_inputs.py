@@ -7,7 +7,7 @@ Checks
   * every source_url cited in data/manual/*.csv has a row in SOURCES.csv
 
 Stops with a list of problems if anything is missing or altered.
-Usage:  python3 scripts/00_check_inputs.py [--sources-optional]
+Usage:  python3 scripts/01_check_inputs.py [--sources-optional]
   --sources-optional  report missing cited-source copies but do not fail
                       (for a public clone, where data/raw/sources/ is not distributed)
 """
