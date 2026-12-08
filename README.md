@@ -35,7 +35,7 @@ Rscript -e 'install.packages(c("tidyverse", "cowplot", "jsonlite", "scales"))'
 
 The raw data (about 650 MB) are not stored in this repository. `run_all.sh` first runs `scripts/00_download.py`, which
 downloads every input into `data/raw/`. That includes the archived copies of cited web pages, fetched from the Internet Archive.
-scripts/01_check_inputs.py compares each file with the checksum recorded in the manifests. It stops if a data file is missing or 
+`scripts/01_check_inputs.py` compares each file with the checksum recorded in the manifests. It stops if a data file is missing or 
 differs from the recorded version, unless the pipeline is run with --accept-changed. Archived web pages that differ are reported 
 but do not stop the run. The recorded checksums are those of the files used for the published results.
 
